@@ -15,4 +15,5 @@
     app_function_service
     virtual_fingerprint
     virtual_fingerprint_exec
+    wallpaper_config_prop
   ))
