@@ -37,3 +37,5 @@ binder_call(evsmanagerd, appdomain)
 # For HIDL evs manager implementation
 allow evsmanagerd hal_evs_hwservice:hwservice_manager add;
 allow evsmanagerd hidl_base_hwservice:hwservice_manager add;
+
+read_all_cgroup_descriptor_files(evsmanagerd)
