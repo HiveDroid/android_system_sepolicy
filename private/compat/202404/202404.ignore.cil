@@ -19,4 +19,5 @@
     virtual_fingerprint_exec
     virtual_face
     virtual_face_exec
+    wifi_mainline_supplicant_service
   ))
