@@ -286,3 +286,20 @@ filegroup {
         "com.android.telephonymodules-file_contexts",
     ],
 }
+<<<<<<< HEAD   (c29233 Allow additional domains to set rkp properties)
+=======
+
+filegroup {
+    name: "com.android.configinfrastructure-file_contexts",
+    srcs: [
+        "com.android.configinfrastructure-file_contexts",
+    ],
+}
+
+filegroup {
+    name: "com.android.biometrics.virtual.fingerprint-file_contexts",
+    srcs: [
+        "com.android.biometrics.virtual.fingerprint-file_contexts",
+    ],
+}
+>>>>>>> CHANGE (89eb05 Add sepolicy for biometric fingerprint virtual hal)

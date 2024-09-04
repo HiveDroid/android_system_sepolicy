@@ -14,4 +14,10 @@
     proc_compaction_proactiveness
     proc_cgroups
     sysfs_udc
+<<<<<<< HEAD   (c29233 Allow additional domains to set rkp properties)
+=======
+    app_function_service
+    virtual_fingerprint
+    virtual_fingerprint_exec
+>>>>>>> CHANGE (89eb05 Add sepolicy for biometric fingerprint virtual hal)
   ))
