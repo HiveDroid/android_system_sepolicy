@@ -87,6 +87,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1d8e817e_87904200",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1480715
+      },
+      "writtenOn": "2024-09-17T17:32:53Z",
+      "side": 1,
+      "message": "Added in the commit message. PTAL, thanks!",
+      "parentUuid": "cbd2973a_82006590",
+      "revId": "8d462c475b8f9de3ed7151ee068f045228cfbf7a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "cd20adec_fa7d743d",
@@ -100,6 +118,30 @@
       "writtenOn": "2024-09-16T07:29:23Z",
       "side": 1,
       "message": "Isn\u0027t this already allowed in line 9?",
+      "range": {
+        "startLine": 27,
+        "startChar": 0,
+        "endLine": 27,
+        "endChar": 53
+      },
+      "revId": "8d462c475b8f9de3ed7151ee068f045228cfbf7a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4feace42_82952ae6",
+        "filename": "private/profman.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1480715
+      },
+      "writtenOn": "2024-09-17T17:32:53Z",
+      "side": 1,
+      "message": "Line#9 is for `:file` while this change is for `:dir`",
+      "parentUuid": "cd20adec_fa7d743d",
       "range": {
         "startLine": 27,
         "startChar": 0,
