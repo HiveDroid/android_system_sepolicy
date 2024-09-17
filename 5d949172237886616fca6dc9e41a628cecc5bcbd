@@ -121,6 +121,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "dd32a574_0281f103",
+        "filename": "private/cameraserver.te",
+        "patchSetId": 5
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1930620
+      },
+      "writtenOn": "2024-09-17T13:03:11Z",
+      "side": 1,
+      "message": "This just allows reading the cgroup descriptor files. Nobody should *ever* be writing to these files. The perms to allow writing of other cgroup files necessary for adjusting task profiles are not granted in this file, but at the locations linked above. What about changing the comment to, \"Read cgroup descriptors so task profiles can be set\"?",
+      "parentUuid": "56f56464_a7650f3e",
+      "range": {
+        "startLine": 73,
+        "startChar": 0,
+        "endLine": 74,
+        "endChar": 46
+      },
+      "revId": "5d949172237886616fca6dc9e41a628cecc5bcbd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "c619a9b2_421c0931",
         "filename": "public/te_macros",
         "patchSetId": 5
