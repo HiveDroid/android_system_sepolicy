@@ -22,6 +22,30 @@
       },
       "revId": "a7c9203e12ba8ad6d28ee9ebe4eb78875d49cb9a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e028b635_6fc301c2",
+        "filename": "private/cameraserver.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1937485
+      },
+      "writtenOn": "2024-09-17T17:07:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d6aaaf67_1db6fa2f",
+      "range": {
+        "startLine": 10,
+        "startChar": 0,
+        "endLine": 10,
+        "endChar": 52
+      },
+      "revId": "a7c9203e12ba8ad6d28ee9ebe4eb78875d49cb9a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
