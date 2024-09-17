@@ -33,6 +33,41 @@
       "message": "https://android-review.googlesource.com/c/platform/system/sepolicy/+/3215901/comments/aa160344_b96a6778",
       "revId": "9568c1657a9ab32b5fcfaa0652ad7bba72f439f4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8621b1a4_ad753eb2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3543679
+      },
+      "writtenOn": "2024-09-17T16:39:54Z",
+      "side": 1,
+      "message": "https://android-review.googlesource.com/c/platform/system/sepolicy/+/3215901/comments/aa160344_b96a6778",
+      "parentUuid": "d5096533_a79dc751",
+      "revId": "9568c1657a9ab32b5fcfaa0652ad7bba72f439f4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8160161e_20510570",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3543679
+      },
+      "writtenOn": "2024-09-17T16:39:54Z",
+      "side": 1,
+      "message": "https://android-review.googlesource.com/c/platform/system/sepolicy/+/3215901/comments/aa160344_b96a6778",
+      "revId": "9568c1657a9ab32b5fcfaa0652ad7bba72f439f4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
