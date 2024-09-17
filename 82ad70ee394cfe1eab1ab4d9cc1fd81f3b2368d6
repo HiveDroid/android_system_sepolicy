@@ -88,6 +88,24 @@
       "parentUuid": "c37c6ac7_46881379",
       "revId": "82ad70ee394cfe1eab1ab4d9cc1fd81f3b2368d6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f5ebc59b_5e48b90e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 2005646
+      },
+      "writtenOn": "2024-09-17T16:39:30Z",
+      "side": 1,
+      "message": "Thank you for the detailed response @primiano@google.com! The perfetto-perf-sigfree doc was a great read too.\n\nI think running as root (e.g. via tracebox) if this functionality is needed is a reasonable compromise. I don\u0027t feel strongly about this, but just wanted to touch on a few things:\n\n\u003e the attack surface is too high and there\u0027s the risk that a remote execution exploit could turn perfetto into a convenient debugger.\n\nUnlike traced_perf (which requires PTRACE_MODE_ATTACH to read /proc/\u003cpid\u003e/mem), reading smaps only requires the weaker read mode check. This CL only grants the latter, so it allows traced_probes to read the\tlist of VMAs of arbitrary processes, but not read/write process memory or use ptrace(). That said, I understand that even PTHREAD_MODE_READ may be considered too broad.\n\n\u003e I was also generally opposed to the feature [...] as that is very expensive\n\nPros/cons of PSS aside, reading smaps_rollup indeed isn\u0027t cheap since it requires iterating over all VMAs.\n\nRe: \"pagefaults in the process will be stalled because of the map_sem\" (from [issue #258](https://github.com/google/perfetto/issues/258)): IIRC the page fault codepath locks mmap_sem for reading (same as the maps code) so one doesn\u0027t block the other, although reading maps can block operations that modify VMAs like mprotect(). However, I believe ~recent kernels have CONFIG_SPECULATIVE_PAGE_FAULT enabled by default so this is presumably less of an issue.",
+      "parentUuid": "c66c80c1_e486b224",
+      "revId": "82ad70ee394cfe1eab1ab4d9cc1fd81f3b2368d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
