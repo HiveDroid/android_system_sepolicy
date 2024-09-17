@@ -70,6 +70,24 @@
       "parentUuid": "4b9994bb_c54a9d53",
       "revId": "82ad70ee394cfe1eab1ab4d9cc1fd81f3b2368d6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c66c80c1_e486b224",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1040443
+      },
+      "writtenOn": "2024-09-17T12:33:26Z",
+      "side": 1,
+      "message": "Some context here:\n- So far we avoided having CAP_SYS_PTRACE on our daemons, because it\u0027s a very wide permission and allows R/W access to processes\u0027 memory, which is scary (specifically the part where we could alter the execution flow of the profiled process).\n- traced_perf and heapprofd get around this by using signal handlers to ask the profiled process to send back the FD to their mem and smaps (https://perfetto.dev/docs/design-docs/heapprofd-design).\n- Frankly that is a design decision that we regretted because it\u0027s very brittle and caused several bugs. However, so far we never invested in a better solution\n- As you say, traced_probes (which is !\u003d\u003d traced_perf and heapprof) today has no way to get ahold of/proc/pid/mem,smaps even using sighandlers.\n\nWe have an ongoing proposal to address that: go/perfetto-perf-sigfree (for non-Googlers, I copied it over to https://github.com/google/perfetto/issues/892) but we never prioritized that, so it\u0027s still pending.\n\nThe summary of that proposal is to create a broker mini-process, ~200 LOC, which has the ptrace capability and does \"open /proc/pid/{mem,maps} in read-only mode as a service\".\nThat IMHO would be the best of both worlds.\n\n\u003e I mainly wanted to flag that not having the capability causes Perfetto with scan_smaps_rollup enabled to silently fail on Android, which seems like a bug.\n\nThis is WAI. I think we had a conversation about this back then (on discord? can\u0027t remember) and telling y\u0027all this would have worked only when running perfetto as root, which back then seemed an acceptable compromise (there\u0027s some note also on https://github.com/google/perfetto/issues/490).\n\nI was also generally opposed to the feature (https://github.com/google/perfetto/issues/258) as that is very expensive and there are IMHO better alternatives (like the rss_stat ftrace event or /proc/pic/statm). I accepted  contributions for smaps_rollup that would have worked when sideloading perfetto and runnig as root, on on other linux systems where people have full control of whichever ACLs they want to give to perfetto daemons (my team is only responsible of the end-to-end security model for Android, security model on Linux distros is left to system admins).\n\nMaybe there has been some miscommunication, but at present state, I don\u0027t like to have a blanket CAP_SYS_PTRACE to traced_probes. the attack surface is too high and there\u0027s the risk that a remote execution exploit could turn perfetto into a convenient debugger.\n\nI think the right mitigation is to have a broker process that is super dumb and auditable which guarantees that we only obtain read-only copies of the FDs, without requiring CAP_SYS_PTRACE to the whole traced_probes\n\n\nTL;DR if we want to support this properly, I think we should prioritize go/perfetto-perf-sigfree (https://github.com/google/perfetto/issues/892), which would solve many other profilters problem. This CL as-is is too much and cannot be accepted, sorry.",
+      "parentUuid": "c37c6ac7_46881379",
+      "revId": "82ad70ee394cfe1eab1ab4d9cc1fd81f3b2368d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
