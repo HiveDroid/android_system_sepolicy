@@ -22,6 +22,30 @@
       },
       "revId": "3e5e1613a2f2ab2a413dc21274f707599fff564e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3d3d9149_ceed0407",
+        "filename": "public/property.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 276,
+      "author": {
+        "id": 1951990
+      },
+      "writtenOn": "2024-09-17T20:40:53Z",
+      "side": 0,
+      "message": "the old face virtual hal was not usable until 2023. AFAIK: only few biometric e2e tests use it.",
+      "parentUuid": "517b861c_7fc47285",
+      "range": {
+        "startLine": 276,
+        "startChar": 0,
+        "endLine": 276,
+        "endChar": 43
+      },
+      "revId": "3e5e1613a2f2ab2a413dc21274f707599fff564e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
