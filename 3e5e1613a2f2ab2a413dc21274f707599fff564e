@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "517b861c_7fc47285",
+        "filename": "public/property.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 276,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-09-17T19:23:09Z",
+      "side": 0,
+      "message": "this was added in 2022. Could it break existing vendor services? If any production vendor images use this, we should make it globally visible or make a new one for the new HAL?",
+      "range": {
+        "startLine": 276,
+        "startChar": 0,
+        "endLine": 276,
+        "endChar": 43
+      },
+      "revId": "3e5e1613a2f2ab2a413dc21274f707599fff564e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
