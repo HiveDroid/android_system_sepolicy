@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "89a856ff_66de2f3f",
+        "filename": "private/property_contexts",
+        "patchSetId": 1
+      },
+      "lineNbr": 591,
+      "author": {
+        "id": 2027455
+      },
+      "writtenOn": "2024-09-18T09:28:03Z",
+      "side": 1,
+      "message": "Why \"pof\" and not \"finder\" as we had before? Both options are not completely self-explanatory, but I think that very few people will understand \"pof\".",
+      "range": {
+        "startLine": 591,
+        "startChar": 18,
+        "endLine": 591,
+        "endChar": 21
+      },
+      "revId": "48b915c978fa982e4487654dabe0154b702b5af6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
