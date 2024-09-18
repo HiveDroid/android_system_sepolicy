@@ -22,6 +22,30 @@
       },
       "revId": "48b915c978fa982e4487654dabe0154b702b5af6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3d64610d_7c9562c5",
+        "filename": "private/property_contexts",
+        "patchSetId": 1
+      },
+      "lineNbr": 591,
+      "author": {
+        "id": 1320788
+      },
+      "writtenOn": "2024-09-18T09:39:01Z",
+      "side": 1,
+      "message": "POFs primarily emphasize powered-off states. However, for consistency with our previous property, adjustments have been made.",
+      "parentUuid": "89a856ff_66de2f3f",
+      "range": {
+        "startLine": 591,
+        "startChar": 18,
+        "endLine": 591,
+        "endChar": 21
+      },
+      "revId": "48b915c978fa982e4487654dabe0154b702b5af6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
