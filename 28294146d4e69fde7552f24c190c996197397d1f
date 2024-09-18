@@ -16,6 +16,24 @@
       "message": "usually we add it here, e.g. aosp/2929415, but I am not that sure for chromebook, so I only plus 1",
       "revId": "28294146d4e69fde7552f24c190c996197397d1f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b6d99d1e_d190d5b7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1079709
+      },
+      "writtenOn": "2024-09-18T04:03:17Z",
+      "side": 1,
+      "message": "Thanks for the pointer.\nI read the guideline again https://source.android.com/docs/core/architecture/configuration/add-system-properties and feel I should follow the same practice. \n\n- renamed property name to end by \".enabled\" in new patchset\n- Upload aosp/3268574 for libsysprop",
+      "parentUuid": "9eb5f53c_29dd4b48",
+      "revId": "28294146d4e69fde7552f24c190c996197397d1f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
