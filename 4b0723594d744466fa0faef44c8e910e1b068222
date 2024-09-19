@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "baf58c11_46f23948",
+        "filename": "public/property.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 215,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-09-19T23:14:13Z",
+      "side": 1,
+      "message": "do you get an error if you remove this?\n\nIt may also be possible to remove the board API check, and move the system_public_prop bit to private/properties.te.\n\n---\n\nHowever, Inseob, I\u0027m curious how this should work if we do want to export the property on new devices.",
+      "range": {
+        "startLine": 215,
+        "startChar": 0,
+        "endLine": 215,
+        "endChar": 31
+      },
+      "revId": "4b0723594d744466fa0faef44c8e910e1b068222",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
