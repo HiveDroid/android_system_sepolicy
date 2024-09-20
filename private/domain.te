@@ -815,7 +815,7 @@ neverallow { domain -init } userdebug_or_eng_prop:property_service set;
 # a few allowed domains.
 neverallow {
   domain
-  -adbd
+  -adbd_common
   -dumpstate
   -fastbootd
   -hal_camera_server
@@ -2150,7 +2150,7 @@ neverallow {
 # dex files.
 neverallow {
   domain
-  -adbd
+  -adbd_common
   -appdomain
   -artd
   -dumpstate
@@ -2171,7 +2171,7 @@ neverallow {
 # dex files.
 neverallow {
   domain
-  -adbd
+  -adbd_common
   -artd
   -dumpstate
   -installd
@@ -2182,7 +2182,7 @@ neverallow {
 
 neverallow {
   domain
-  -adbd
+  -adbd_common
   -appdomain
   -artd
   -dumpstate
@@ -2195,7 +2195,7 @@ neverallow {
 
 neverallow {
   domain
-  -adbd
+  -adbd_common
   -appdomain
   -artd
   -dumpstate

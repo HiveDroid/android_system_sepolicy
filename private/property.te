@@ -500,7 +500,7 @@ neverallow {
   domain
   -init
   -vendor_init
-  -adbd
+  -adbd_common
   -system_server
 } {
   adbd_config_prop
@@ -510,7 +510,7 @@ neverallow {
   # Only allow init and adbd to set adbd_prop
   domain
   -init
-  -adbd
+  -adbd_common
 } {
   adbd_prop
 }:property_service set;
