@@ -16,6 +16,23 @@
       "message": "This looks promising :) !\n\nI am confused by the name though. `adbd_common` doesn\u0027t mean much. That could be only me but `adbd_base` does carry the notion that other modules are being built **upon** it.",
       "revId": "0d5bbc1ca33de162c2dbcfb6cc1c10a5e69386bd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3fbde906_f15e9353",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1290458
+      },
+      "writtenOn": "2024-09-20T20:36:14Z",
+      "side": 1,
+      "message": "I modeled this after update_engine_common. Let\u0027s see what the selinux folks say.",
+      "revId": "0d5bbc1ca33de162c2dbcfb6cc1c10a5e69386bd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
