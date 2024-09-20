@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d4d65519_e4fb2574",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1083168
+      },
+      "writtenOn": "2024-09-20T20:18:41Z",
+      "side": 1,
+      "message": "This looks promising :) !\n\nI am confused by the name though. `adbd_common` doesn\u0027t mean much. That could be only me but `adbd_base` does carry the notion that other modules are being built **upon** it.",
+      "revId": "0d5bbc1ca33de162c2dbcfb6cc1c10a5e69386bd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
