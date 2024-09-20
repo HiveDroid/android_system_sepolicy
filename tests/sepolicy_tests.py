@@ -211,6 +211,8 @@ def TestIsolatedAttributeConsistency(test_policy):
         "nnapi_ext_deny_product_prop":["file"],
         "servicemanager":["fd"],
         "toolbox_exec": ["file"],
+        "gpu_device": ["dir"],
+        "sysfs_gpu": ["file"],
         # extra types being granted to isolated_compute_app
         "isolated_compute_allowed":["service_manager", "chr_file"],
     }
