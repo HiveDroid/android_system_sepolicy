@@ -44,6 +44,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "aa7db21d_4f2fd24a",
+        "filename": "tests/sepolicy_tests.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 214,
+      "author": {
+        "id": 2066782
+      },
+      "writtenOn": "2024-09-20T14:57:00Z",
+      "side": 1,
+      "message": "You mean `chr_file` ? That is handled using the checks allowlist under #217 since we have marked the `gpu_device` as `isolated_compute_allowed_device`",
+      "parentUuid": "86f35c98_7f1d772c",
+      "range": {
+        "startLine": 214,
+        "startChar": 24,
+        "endLine": 214,
+        "endChar": 27
+      },
+      "revId": "f83ad7e762be01c3320e515ee94de604bf79e007",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "1b81718b_7189781c",
         "filename": "tests/sepolicy_tests.py",
         "patchSetId": 2
@@ -55,6 +79,30 @@
       "writtenOn": "2024-09-20T14:53:34Z",
       "side": 1,
       "message": "this list was previously alphabetical.",
+      "range": {
+        "startLine": 214,
+        "startChar": 1,
+        "endLine": 215,
+        "endChar": 29
+      },
+      "revId": "f83ad7e762be01c3320e515ee94de604bf79e007",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4aadc208_31c8d810",
+        "filename": "tests/sepolicy_tests.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 215,
+      "author": {
+        "id": 2066782
+      },
+      "writtenOn": "2024-09-20T14:57:00Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "1b81718b_7189781c",
       "range": {
         "startLine": 214,
         "startChar": 1,
