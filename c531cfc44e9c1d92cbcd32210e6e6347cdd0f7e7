@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "551e16ef_cf068607",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1320788
+      },
+      "writtenOn": "2024-09-20T09:48:14Z",
+      "side": 1,
+      "message": "Thanks Steven and Inseob.\n\nPlease help to review the latest patch set.",
+      "revId": "c531cfc44e9c1d92cbcd32210e6e6347cdd0f7e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
