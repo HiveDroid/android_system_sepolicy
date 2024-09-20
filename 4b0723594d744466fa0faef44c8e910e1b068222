@@ -72,6 +72,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a9753b12_7dff887b",
+        "filename": "public/property.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 215,
+      "author": {
+        "id": 1320788
+      },
+      "writtenOn": "2024-09-20T09:05:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "277be192_d99217b4",
+      "range": {
+        "startLine": 215,
+        "startChar": 0,
+        "endLine": 215,
+        "endChar": 31
+      },
+      "revId": "4b0723594d744466fa0faef44c8e910e1b068222",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "428c2e01_a41b10e8",
@@ -157,6 +181,30 @@
       "side": 1,
       "message": "I mean we need both.",
       "parentUuid": "74d5bf17_a0ce046f",
+      "range": {
+        "startLine": 216,
+        "startChar": 0,
+        "endLine": 216,
+        "endChar": 45
+      },
+      "revId": "4b0723594d744466fa0faef44c8e910e1b068222",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "01cbe769_f2ac1ef5",
+        "filename": "public/property.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 216,
+      "author": {
+        "id": 1320788
+      },
+      "writtenOn": "2024-09-20T09:05:39Z",
+      "side": 1,
+      "message": "Thanks, resolved.",
+      "parentUuid": "da47717f_7e84df41",
       "range": {
         "startLine": 216,
         "startChar": 0,
