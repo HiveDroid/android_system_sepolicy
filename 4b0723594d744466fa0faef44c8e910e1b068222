@@ -22,6 +22,53 @@
       },
       "revId": "4b0723594d744466fa0faef44c8e910e1b068222",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2b00abba_98be398e",
+        "filename": "public/property.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 215,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-09-20T05:55:36Z",
+      "side": 1,
+      "message": "Moving this to `system/sepolicy/private` will be fine as long as we grant permissions only to `system/sepolicy`-defined types. But if vendor-defined domains outside `system/sepolicy` wants to read this property, we must add the API guard.",
+      "parentUuid": "baf58c11_46f23948",
+      "range": {
+        "startLine": 215,
+        "startChar": 0,
+        "endLine": 215,
+        "endChar": 31
+      },
+      "revId": "4b0723594d744466fa0faef44c8e910e1b068222",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "428c2e01_a41b10e8",
+        "filename": "public/property.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 216,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-09-20T05:55:36Z",
+      "side": 1,
+      "message": "please add\n\n```\nuntil_board_api(202504, `system_public_prop(bluetooth_finder_prop)\u0027) to `private/property.te`.\n```\n\nto fix the build breakage.",
+      "range": {
+        "startLine": 216,
+        "startChar": 0,
+        "endLine": 216,
+        "endChar": 45
+      },
+      "revId": "4b0723594d744466fa0faef44c8e910e1b068222",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
