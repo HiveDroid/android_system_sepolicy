@@ -106,6 +106,24 @@
       "parentUuid": "c66c80c1_e486b224",
       "revId": "82ad70ee394cfe1eab1ab4d9cc1fd81f3b2368d6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a788ac43_c98be88e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-09-20T10:20:56Z",
+      "side": 1,
+      "message": "Thanks for the discussion on this. I agree with Primiano\u0027s proposed way forward, which is that if we want this information, we need to do it in a way that\u0027s less risky. I\u0027d be happy to help review designs, changes, etc.",
+      "parentUuid": "f5ebc59b_5e48b90e",
+      "revId": "82ad70ee394cfe1eab1ab4d9cc1fd81f3b2368d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
