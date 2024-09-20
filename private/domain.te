@@ -816,6 +816,7 @@ neverallow { domain -init } userdebug_or_eng_prop:property_service set;
 neverallow {
   domain
   -adbd
+  -adbd_tradeinmode
   -dumpstate
   -fastbootd
   -hal_camera_server
@@ -2151,6 +2152,7 @@ neverallow {
 neverallow {
   domain
   -adbd
+  -adbd_tradeinmode
   -appdomain
   -artd
   -dumpstate
@@ -2172,6 +2174,7 @@ neverallow {
 neverallow {
   domain
   -adbd
+  -adbd_tradeinmode
   -artd
   -dumpstate
   -installd
@@ -2183,6 +2186,7 @@ neverallow {
 neverallow {
   domain
   -adbd
+  -adbd_tradeinmode
   -appdomain
   -artd
   -dumpstate
@@ -2196,6 +2200,7 @@ neverallow {
 neverallow {
   domain
   -adbd
+  -adbd_tradeinmode
   -appdomain
   -artd
   -dumpstate
