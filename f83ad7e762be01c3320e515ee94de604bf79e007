@@ -1,0 +1,68 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "86f35c98_7f1d772c",
+        "filename": "tests/sepolicy_tests.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 214,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-09-20T14:53:34Z",
+      "side": 1,
+      "message": "don\u0027t you also need \"file\" here?",
+      "range": {
+        "startLine": 214,
+        "startChar": 24,
+        "endLine": 214,
+        "endChar": 27
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "25315868_0cc5dad9",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "tests/sepolicy_tests.py",
+              "range": {
+                "startLine": 214,
+                "startChar": 0,
+                "endLine": 215,
+                "endChar": 0
+              },
+              "replacement": "        \"gpu_device\": [\"dir\", \"file\"],\n"
+            }
+          ]
+        }
+      ],
+      "revId": "f83ad7e762be01c3320e515ee94de604bf79e007",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1b81718b_7189781c",
+        "filename": "tests/sepolicy_tests.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 215,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-09-20T14:53:34Z",
+      "side": 1,
+      "message": "this list was previously alphabetical.",
+      "range": {
+        "startLine": 214,
+        "startChar": 1,
+        "endLine": 215,
+        "endChar": 29
+      },
+      "revId": "f83ad7e762be01c3320e515ee94de604bf79e007",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
