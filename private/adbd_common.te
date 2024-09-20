@@ -11,6 +11,10 @@ dontaudit adbd_common self:{ socket vsock_socket } create;
 # Allow adbd inside vm to forward vm's vsock.
 allow adbd_common self:vsock_socket { create_socket_perms_no_ioctl listen accept };
 
+# Set/get service.adb.tradeinmode.
+get_prop(adbd_common, adbd_tradeinmode_prop)
+set_prop(adbd_common, adbd_tradeinmode_prop)
+
 # Access device logging gating property
 get_prop(adbd_common, device_logging_prop)
 
