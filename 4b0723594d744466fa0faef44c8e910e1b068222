@@ -69,6 +69,30 @@
       },
       "revId": "4b0723594d744466fa0faef44c8e910e1b068222",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "32b657e8_15587da3",
+        "filename": "public/property.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 216,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-09-20T05:55:58Z",
+      "side": 1,
+      "message": "```\nuntil_board_api(202504, `system_public_prop(bluetooth_finder_prop)\u0027)\n```\n\nto `private/property.te`.",
+      "parentUuid": "428c2e01_a41b10e8",
+      "range": {
+        "startLine": 216,
+        "startChar": 0,
+        "endLine": 216,
+        "endChar": 45
+      },
+      "revId": "4b0723594d744466fa0faef44c8e910e1b068222",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
