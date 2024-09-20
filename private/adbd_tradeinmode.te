@@ -1,0 +1,16 @@
+### ADB in trade-in mode
+type adbd_tradeinmode, domain;
+typeattribute adbd_tradeinmode coredomain;
+
+# Create and use network sockets.
+net_domain(adbd_tradeinmode)
+
+allow adbd_tradeinmode adbd:unix_stream_socket {
+    rw_socket_perms_no_ioctl
+    listen
+    accept
+};
+
+allow adbd_tradeinmode proc_uptime:file r_file_perms;
+
+allow adbd_tradeinmode rootfs:dir r_dir_perms;
