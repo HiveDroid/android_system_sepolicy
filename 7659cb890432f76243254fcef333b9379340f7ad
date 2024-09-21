@@ -455,6 +455,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "14f0c519_ce0cbea8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-09-21T04:03:03Z",
+      "side": 1,
+      "message": "Labelling /proc/self/ns either here or in cf_auto has a non-zero side effect, though it\u0027s smaller if done in cf_auto; problems (if any) will arise only on cf_auto.\n\nwhat will happen if you don\u0027t label /proc/self/ns anywhere? \n\n\u003e How could I check that?\n\nWell, by looking at the log and via code search? :(\n\nThere seems to be quite a lot. https://cs.android.com/search?q\u003dproc%5C%2F.*%5C%2Fns%20-f:ltp\u0026ss\u003dandroid%2Fplatform%2Fsuperproject%2Fmain\u0026start\u003d11",
+      "parentUuid": "2cb1c4fa_ca43b2ac",
+      "revId": "7659cb890432f76243254fcef333b9379340f7ad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "1d27397d_eb05ed0d",
         "filename": "public/file.te",
         "patchSetId": 2
