@@ -50,6 +50,24 @@
       "message": "copy-pasting what I said to David on the chat.\n\nsince adbd_common.te is not so huge, how about moving it back to adbd.te and duplicating it for adbd_tradeinmode? Everyone hates duplication, but it will look better than the build-time macros.\n\nor you can write adbd_common.te without introducing the adbd_common attribute. ex:\n\n```\nallow { adbd adbd_tradeinmode } self:vsock_socket { create_socket_perms_no_ioctl listen accept };\n...\n```\n\nor this could be implemented without using sepolicy, right? adbd can have an internal state telling whether it\u0027s in trade-in mode or not. While in that mode, it refuses to handle any command other than the allowed ones.",
       "revId": "0d5bbc1ca33de162c2dbcfb6cc1c10a5e69386bd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3e37ebc0_b7e00489",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1290458
+      },
+      "writtenOn": "2024-09-21T03:06:27Z",
+      "side": 1,
+      "message": "Thanks, I think the path of not introducing the type is probably the quickest answer here...",
+      "parentUuid": "37ec2667_73fda9e1",
+      "revId": "0d5bbc1ca33de162c2dbcfb6cc1c10a5e69386bd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
