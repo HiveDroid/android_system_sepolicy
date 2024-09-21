@@ -96,6 +96,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9c7605d3_ee541a63",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1219061
+      },
+      "writtenOn": "2024-09-21T01:01:16Z",
+      "side": 1,
+      "message": "we are using it in See https://android-review.git.corp.google.com/c/device/google/cuttlefish/+/3180844",
+      "parentUuid": "89aa22d4_add1c539",
+      "range": {
+        "startLine": 13,
+        "startChar": 18,
+        "endLine": 13,
+        "endChar": 52
+      },
+      "revId": "7659cb890432f76243254fcef333b9379340f7ad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "57ece29b_e9b2508f",
@@ -395,6 +419,42 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "2cb1c4fa_ca43b2ac",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1219061
+      },
+      "writtenOn": "2024-09-21T01:01:16Z",
+      "side": 1,
+      "message": "So after removing nsfs from goldfish target, we could define the nsfs rule in cf_auto\u0027s system_ext sepolicy or define it here and use it at our side.\n\nSee https://android-review.git.corp.google.com/c/device/google/cuttlefish/+/3180844\n\nWhich way do you prefer?\n\nIf we define the nsfs here, it is possible that some current clients accessing /proc/self/ns might lose access unless we add allow rule. How could I check that?",
+      "parentUuid": "0a964679_04011c36",
+      "revId": "7659cb890432f76243254fcef333b9379340f7ad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "02759dbd_374a5a82",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1219061
+      },
+      "writtenOn": "2024-09-21T01:01:16Z",
+      "side": 1,
+      "message": "nsfs is removed from goldfish.",
+      "parentUuid": "83e42a29_cc77e1ab",
+      "revId": "7659cb890432f76243254fcef333b9379340f7ad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "1d27397d_eb05ed0d",
         "filename": "public/file.te",
         "patchSetId": 2
@@ -550,6 +610,30 @@
       "side": 1,
       "message": "Goldfish engineer replies that they might not need the selinux rule at all. So I will try remove it and see.",
       "parentUuid": "f2254184_009ad8cc",
+      "range": {
+        "startLine": 204,
+        "startChar": 0,
+        "endLine": 204,
+        "endChar": 19
+      },
+      "revId": "7659cb890432f76243254fcef333b9379340f7ad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "af8ba697_d0d32261",
+        "filename": "public/file.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 204,
+      "author": {
+        "id": 1219061
+      },
+      "writtenOn": "2024-09-21T01:01:16Z",
+      "side": 1,
+      "message": "nsfs is removed from goldfish target.",
+      "parentUuid": "5d682856_916c2a47",
       "range": {
         "startLine": 204,
         "startChar": 0,
