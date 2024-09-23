@@ -66,6 +66,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2ab2d05a_1f822e0b",
+        "filename": "tests/sepolicy_tests.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 214,
+      "author": {
+        "id": 2066782
+      },
+      "writtenOn": "2024-09-23T09:16:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "aa7db21d_4f2fd24a",
+      "range": {
+        "startLine": 214,
+        "startChar": 24,
+        "endLine": 214,
+        "endChar": 27
+      },
+      "revId": "f83ad7e762be01c3320e515ee94de604bf79e007",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "1b81718b_7189781c",
