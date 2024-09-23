@@ -473,6 +473,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "ebaf997a_b9bff645",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1219061
+      },
+      "writtenOn": "2024-09-23T17:52:42Z",
+      "side": 1,
+      "message": "I need to label it so that I could allow my setup script to access /proc/self/ns, is there other way to do so without labeling? I could certainly label it in cf_auto, however, in the future if another team decide to label/proc/self/ns, then we would have a conflict.",
+      "parentUuid": "14f0c519_ce0cbea8",
+      "revId": "7659cb890432f76243254fcef333b9379340f7ad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "1d27397d_eb05ed0d",
         "filename": "public/file.te",
         "patchSetId": 2
