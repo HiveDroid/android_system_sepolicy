@@ -33,6 +33,23 @@
       "message": "@smoreland@google.com Note that this also includes aosp/3232960.",
       "revId": "d0de9b8f6a7ea748346288a49f8f47c13a5766c0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d1737a53_509ee31a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-09-24T23:49:49Z",
+      "side": 1,
+      "message": "This shouldn\u0027t matter, as the framework-side test components wouldn\u0027t work with this HAL here? Is someone also backporting the tests here? I thought it would only matter for new CTS releases.",
+      "revId": "d0de9b8f6a7ea748346288a49f8f47c13a5766c0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
