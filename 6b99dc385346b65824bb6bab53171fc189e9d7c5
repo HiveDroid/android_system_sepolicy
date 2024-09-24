@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "de2e448e_b6505627",
+        "filename": "tools/checkfc.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 334,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2024-09-24T00:28:14Z",
+      "side": 1,
+      "message": "Instead of bailing at the first error, I would recommend processing the entire file and, only after the entire file has been processed, error out. Bailing at the first error will make development for others more difficult.",
+      "revId": "6b99dc385346b65824bb6bab53171fc189e9d7c5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
