@@ -3,6 +3,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "0a78062a_5c8e620c",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 960,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-09-24T01:26:52Z",
+      "side": 1,
+      "message": "nit; can we move these to other Android.bp file?",
+      "range": {
+        "startLine": 956,
+        "startChar": 0,
+        "endLine": 960,
+        "endChar": 34
+      },
+      "revId": "26c6838bf666193d3c5fa523963495123ecae461",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "7ed12045_2c6e8c2c",
         "filename": "Android.bp",
         "patchSetId": 2
@@ -14,6 +37,30 @@
       "writtenOn": "2024-09-23T10:59:24Z",
       "side": 1,
       "message": "@inseob@google.com,\n\nCould you please give some comments?\nIs it my misunderstanding to use like this way?\n\nerror: system/sepolicy/Android.bp:1312:1: module \"202404.combined.cil.srcs\": module \"plat_202404.cil\" is not a SourceFileProducer or having valid output file for tag \"\"\nerror: system/sepolicy/Android.bp:1312:1: module \"202404.combined.cil.srcs\": module \"202404.ignore.cil\" is not a SourceFileProducer or having valid output file for tag \"\"\nfatal errors encountered\n\nhttps://android-review.git.corp.google.com/c/platform/system/sepolicy/+/3274613?tab\u003dchecks#message-eab9dd8b8b33aa902e5ce3315f8348c20bfffa28",
+      "range": {
+        "startLine": 1315,
+        "startChar": 8,
+        "endLine": 1316,
+        "endChar": 29
+      },
+      "revId": "26c6838bf666193d3c5fa523963495123ecae461",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d470aad3_9c0214bf",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 1316,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-09-24T01:26:52Z",
+      "side": 1,
+      "message": "I suspect this happens only on -next builds (202404). It\u0027s probably due to [`shouldSkipBuild`](https://cs.android.com/android/platform/superproject/main/+/main:system/sepolicy/build/soong/compat_cil.go;l\u003d70;drc\u003d10f045066c8b9d1f9632f57c39396e34b167918c) which skips if the version is the same as the platform.\n\nWe don\u0027t need to run 202404 tests on 202404, so I think we should disable 202404 test modules on 202404 builds.",
+      "parentUuid": "7ed12045_2c6e8c2c",
       "range": {
         "startLine": 1315,
         "startChar": 8,
