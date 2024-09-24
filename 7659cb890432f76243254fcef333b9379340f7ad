@@ -491,6 +491,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "ed4e74f7_945cf5c1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-09-24T00:48:32Z",
+      "side": 1,
+      "message": "I guess a process already has access to its own ns `/proc/self/ns`, because it is labeled the same as the process. See below.\n\n```\n# ls -alZ /proc/$(pgrep gnssd)/ns\ntotal 0\ndr-x--x--x 2 gps system u:r:gnssd:s0  0 2024-09-24 09:14 .\ndr-xr-xr-x 9 gps system u:r:gnssd:s0  0 2024-09-24 09:14 ..\nlrwxrwxrwx 1 gps system u:r:gnssd:s0  0 2024-09-24 09:32 cgroup -\u003e cgroup:[4026531835]\nlrwxrwxrwx 1 gps system u:r:gnssd:s0  0 2024-09-24 09:14 mnt -\u003e mnt:[4026535183]\nlrwxrwxrwx 1 gps system u:r:gnssd:s0  0 2024-09-24 09:32 net -\u003e net:[4026531840]\nlrwxrwxrwx 1 gps system u:r:gnssd:s0  0 2024-09-24 09:32 time -\u003e time:[4026531834]\nlrwxrwxrwx 1 gps system u:r:gnssd:s0  0 2024-09-24 09:32 time_for_children -\u003e time:[4026531834]\nlrwxrwxrwx 1 gps system u:r:gnssd:s0  0 2024-09-24 09:32 uts -\u003e uts:[4026531838]\n\n# ls -alZ /proc/$(pgrep clatd)/ns\ntotal 0\ndr-x--x--x 2 root root u:r:clatd:s0  0 2024-09-24 09:27 .\ndr-xr-xr-x 9 clat clat u:r:clatd:s0  0 2024-09-16 23:35 ..\nlrwxrwxrwx 1 root root u:r:clatd:s0  0 2024-09-24 09:27 cgroup -\u003e cgroup:[4026531835]\nlrwxrwxrwx 1 root root u:r:clatd:s0  0 2024-09-24 09:27 mnt -\u003e mnt:[4026536580]\nlrwxrwxrwx 1 root root u:r:clatd:s0  0 2024-09-24 09:27 net -\u003e net:[4026531840]\nlrwxrwxrwx 1 root root u:r:clatd:s0  0 2024-09-24 09:27 time -\u003e time:[4026531834]\nlrwxrwxrwx 1 root root u:r:clatd:s0  0 2024-09-24 09:27 time_for_children -\u003e time:[4026531834]\nlrwxrwxrwx 1 root root u:r:clatd:s0  0 2024-09-24 09:27 uts -\u003e uts:[4026531838]\n```\n\nWhat selinux denials are you looking at with your script?",
+      "parentUuid": "ebaf997a_b9bff645",
+      "revId": "7659cb890432f76243254fcef333b9379340f7ad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "1d27397d_eb05ed0d",
         "filename": "public/file.te",
         "patchSetId": 2
