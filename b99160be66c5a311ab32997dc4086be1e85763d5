@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0c1ae76a_7fa8172a",
+        "filename": "Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 1042,
+      "author": {
+        "id": 1317851
+      },
+      "writtenOn": "2024-09-24T06:21:18Z",
+      "side": 1,
+      "message": "Suggest to order it with nessary modules + select modules.\n```\n    [\n        \"product_mapping_file\",\n        \"product_sepolicy.cil\",\n        \"product_file_contexts\",\n        \"product_file_contexts_test\",\n        \"product_keystore2_key_contexts\",\n        \"product_hwservice_contexts\",\n        \"product_hwservice_contexts_test\",\n        \"product_property_contexts\",\n        \"product_property_contexts_test\",\n        \"product_seapp_contexts\",\n        \"product_service_contexts\",\n        \"product_service_contexts_test\",\n        \"product_mac_permissions.xml\",\n        //\"ifdef HAS_PRODUCT_PUBLIC_SEPOLICY\" check included in .cil\n        \"product_29.0.cil\",\n        \"product_30.0.cil\",\n        \"product_31.0.cil\",\n        \"product_32.0.cil\",\n        \"product_33.0.cil\",\n        \"product_34.0.cil\",\n    ] + select ...",
+      "range": {
+        "startLine": 1011,
+        "startChar": 0,
+        "endLine": 1042,
+        "endChar": 6
+      },
+      "revId": "b99160be66c5a311ab32997dc4086be1e85763d5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
