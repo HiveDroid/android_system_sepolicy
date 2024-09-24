@@ -69,6 +69,30 @@
       },
       "revId": "26c6838bf666193d3c5fa523963495123ecae461",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cc37b934_f059d224",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 1316,
+      "author": {
+        "id": 1308036
+      },
+      "writtenOn": "2024-09-24T06:02:00Z",
+      "side": 1,
+      "message": "Thanks Inseob! I moved this part to aosp/3172679. After remove 202404 test, it can build pass. Please help review aosp/3172679, thanks.",
+      "parentUuid": "d470aad3_9c0214bf",
+      "range": {
+        "startLine": 1315,
+        "startChar": 8,
+        "endLine": 1316,
+        "endChar": 29
+      },
+      "revId": "26c6838bf666193d3c5fa523963495123ecae461",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
