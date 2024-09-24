@@ -331,6 +331,7 @@ static void do_test_data_and_die_on_error(struct selinux_opt opts[], unsigned in
         if (strcmp(found_type, expected_type)) {
             fprintf(stderr, "Incorrect type for %s: resolved to %s, expected %s\n",
                     path, found_type, expected_type);
+            exit(1);
         }
 
         free(found_context);
