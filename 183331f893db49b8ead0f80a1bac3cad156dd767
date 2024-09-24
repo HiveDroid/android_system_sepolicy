@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f2171570_8906a30d",
+        "filename": "Android.bp",
+        "patchSetId": 11
+      },
+      "lineNbr": 1448,
+      "author": {
+        "id": 1308036
+      },
+      "writtenOn": "2024-09-24T06:06:17Z",
+      "side": 1,
+      "message": "Post the comments for records:\n\nInseob Kim\nPatchset 2\n9:26 AM\nI suspect this happens only on -next builds (202404). It\u0027s probably due to [shouldSkipBuild](https://cs.android.com/android/platform/superproject/main/+/main:system/sepolicy/build/soong/compat_cil.go;l\u003d70;drc\u003d10f045066c8b9d1f9632f57c39396e34b167918c) which skips if the version is the same as the platform.\n\nWe don\u0027t need to run 202404 tests on 202404, so I think we should disable 202404 test modules on 202404 builds",
+      "range": {
+        "startLine": 1448,
+        "startChar": 12,
+        "endLine": 1448,
+        "endChar": 43
+      },
+      "revId": "183331f893db49b8ead0f80a1bac3cad156dd767",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
