@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a282c504_71c6a6b6",
+        "filename": "private/apexd.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 99,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-09-25T04:48:57Z",
+      "side": 1,
+      "message": "please fix the build error by relaxing the problematic neverallow rule.",
+      "range": {
+        "startLine": 99,
+        "startChar": 0,
+        "endLine": 99,
+        "endChar": 42
+      },
+      "revId": "4fb05f8d5793e618e4a894e93f2bf6bee8fd5380",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
