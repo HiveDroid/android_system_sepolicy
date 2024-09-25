@@ -22,6 +22,30 @@
       },
       "revId": "c5498c55eee6ad7767ae6c268ea2dd749e603751",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "75a73e7c_15907771",
+        "filename": "private/domain.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 1782,
+      "author": {
+        "id": 1415877
+      },
+      "writtenOn": "2024-09-25T06:36:25Z",
+      "side": 1,
+      "message": "Good catch! added -installd and -apexd for all w/x permissions\u0027 neverallow. And additionally, apexd is not allowed to use more than necessary.",
+      "parentUuid": "9791de39_194c022f",
+      "range": {
+        "startLine": 1779,
+        "startChar": 0,
+        "endLine": 1782,
+        "endChar": 62
+      },
+      "revId": "c5498c55eee6ad7767ae6c268ea2dd749e603751",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
