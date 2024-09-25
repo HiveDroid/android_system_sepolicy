@@ -50,6 +50,24 @@
       "message": "This shouldn\u0027t matter, as the framework-side test components wouldn\u0027t work with this HAL here? Is someone also backporting the tests here? I thought it would only matter for new CTS releases.",
       "revId": "d0de9b8f6a7ea748346288a49f8f47c13a5766c0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "278b8f39_784cc927",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1951990
+      },
+      "writtenOn": "2024-09-25T00:16:47Z",
+      "side": 1,
+      "message": "I think that the CTS app is built from this branch, but run on device built from git_main. The sepolicy difference on two branches caused the CTS Selinux tests (not biometrics CTS) to fail.",
+      "parentUuid": "d1737a53_509ee31a",
+      "revId": "d0de9b8f6a7ea748346288a49f8f47c13a5766c0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
