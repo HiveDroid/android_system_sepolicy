@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9791de39_194c022f",
+        "filename": "private/domain.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 1782,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-09-25T05:18:12Z",
+      "side": 1,
+      "message": "why don\u0027t we two separate neverallow rules? this relaxes neverallow rules even for other domains than apexd.",
+      "range": {
+        "startLine": 1779,
+        "startChar": 0,
+        "endLine": 1782,
+        "endChar": 62
+      },
+      "revId": "c5498c55eee6ad7767ae6c268ea2dd749e603751",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
