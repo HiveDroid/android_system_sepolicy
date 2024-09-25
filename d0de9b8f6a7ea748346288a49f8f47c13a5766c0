@@ -86,6 +86,24 @@
       "parentUuid": "d1737a53_509ee31a",
       "revId": "d0de9b8f6a7ea748346288a49f8f47c13a5766c0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "941c803c_6a6c1e49",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-09-25T16:09:00Z",
+      "side": 1,
+      "message": "Could we avoid moving the property to system instead, create a new system property, and leave the vendor property alone? We would also need to do that if any vendor actually used the virtual fingerprint interface, so since we\u0027ve run into one problem now, it\u0027s better if we can avoid moving the property vendor-\u003esystem, which is not really supported (but we tried it anyway).",
+      "parentUuid": "3375f3fc_72091ddb",
+      "revId": "d0de9b8f6a7ea748346288a49f8f47c13a5766c0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
