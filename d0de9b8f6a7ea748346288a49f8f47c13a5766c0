@@ -68,6 +68,24 @@
       "parentUuid": "d1737a53_509ee31a",
       "revId": "d0de9b8f6a7ea748346288a49f8f47c13a5766c0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3375f3fc_72091ddb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1899520
+      },
+      "writtenOn": "2024-09-25T00:25:20Z",
+      "side": 1,
+      "message": "This is needed to pass `CtsSecurityHostTestCases#testNeverallowRules`, since the CTS branch otherwise reflects that `virtual_fingerprint_hal_prop` is a `vendor_internal_prop`. This type of property comes with a neverallow rule, `neverallow { coredomain -init -dumpstate } $1:file no_rw_file_perms;`, which is violated when this commit exists in the device\u0027s policy:\n```\ntypeattribute virtual_fingerprint coredomain;\n...\nset_prop(virtual_fingerprint, virtual_fingerprint_hal_prop)\n```",
+      "parentUuid": "d1737a53_509ee31a",
+      "revId": "d0de9b8f6a7ea748346288a49f8f47c13a5766c0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
