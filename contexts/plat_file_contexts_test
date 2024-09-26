@@ -188,7 +188,14 @@
 /dev/socket                                                       socket_device
 /dev/socket/does_not_exist                                        socket_device
 /dev/socket/adbd                                                  adbd_socket
+<<<<<<< HEAD   (5bec58 Merge "Sepolicy setting for crosvm virtiofs mounts" into and)
 /dev/socket/aconfigd                                              aconfigd_socket
+||||||| BASE
+/dev/socket/aconfigd_system                                       aconfigd_socket
+=======
+/dev/socket/aconfigd_mainline                                     aconfigd_mainline_socket
+/dev/socket/aconfigd_system                                       aconfigd_socket
+>>>>>>> CHANGE (277836 SELinux update to support aconfigd_mainline process)
 /dev/socket/dnsproxyd                                             dnsproxyd_socket
 /dev/socket/dumpstate                                             dumpstate_socket
 /dev/socket/fwmarkd                                               fwmarkd_socket
