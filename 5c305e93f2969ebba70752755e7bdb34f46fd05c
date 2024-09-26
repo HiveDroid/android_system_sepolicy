@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1b419226_d3b7574c",
+        "filename": "public/property.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 282,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-09-26T04:17:12Z",
+      "side": 1,
+      "message": "nit; I think you can remove this.",
+      "range": {
+        "startLine": 282,
+        "startChar": 0,
+        "endLine": 282,
+        "endChar": 50
+      },
+      "revId": "5c305e93f2969ebba70752755e7bdb34f46fd05c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f36b234b_8503d6b9",
+        "filename": "public/property.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 284,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-09-26T04:17:12Z",
+      "side": 1,
+      "message": "you need to add\n\n```\nuntil_board_api(202504, `\n    system_public_prop(virtual_fingerprint_prop)\n\u0027)\n```\n\nto `private/property.te`.",
+      "range": {
+        "startLine": 284,
+        "startChar": 0,
+        "endLine": 284,
+        "endChar": 48
+      },
+      "revId": "5c305e93f2969ebba70752755e7bdb34f46fd05c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
