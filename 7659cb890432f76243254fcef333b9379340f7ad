@@ -509,6 +509,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "9e7e5c1d_b3dcba8b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1219061
+      },
+      "writtenOn": "2024-09-26T01:11:56Z",
+      "side": 1,
+      "message": "The setup script need to create network namespace and enter network namespace. without the rule, i get the following error:\n\n```\navc:  denied  { read } for  dev\u003d\"nsfs\" ino\u003d4026531840 scontext\u003du:r:auto_ethernet_setup:s0 tcontext\u003du:object_r:unlabeled:s0 tclass\u003dfile permissive\u003d0\n```",
+      "parentUuid": "ed4e74f7_945cf5c1",
+      "revId": "7659cb890432f76243254fcef333b9379340f7ad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "1d27397d_eb05ed0d",
         "filename": "public/file.te",
         "patchSetId": 2
