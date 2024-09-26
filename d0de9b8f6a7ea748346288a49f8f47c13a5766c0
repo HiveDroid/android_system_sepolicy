@@ -121,6 +121,24 @@
       "message": "Previously `virtual_fingerprint_hal_prop` was `vendor_internal_prop` but it was changed to `system_public_prop`. Actually `vendor_internal_prop` should not be used under `system/sepolicy` at the first place, but once it\u0027s defined as `vendor_internal_prop` we can\u0027t move it to `system_public_prop`. Especially when the property is prefixed with `vendor.`.\n\nI suggest that we revert aosp/3256116, abandon this, and find another way (e.g. adding a new set of system properties not prefixed with `vendor.` and replacing the sysprop usage to new ones, using a new label other than `virtual_fingerprint_hal_prop` and adding permissions for backwards compatibility, etc.). Landing this might solve our CTS failures, but it will still cause CTS failures on partner devices if they used the previous releases (e.g. 24Q2).",
       "revId": "d0de9b8f6a7ea748346288a49f8f47c13a5766c0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "48117bd1_df1009c6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1769470
+      },
+      "writtenOn": "2024-09-26T01:23:38Z",
+      "side": 1,
+      "message": "Do we have an ETA for a fix?",
+      "parentUuid": "941c803c_6a6c1e49",
+      "revId": "d0de9b8f6a7ea748346288a49f8f47c13a5766c0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
