@@ -22,6 +22,30 @@
       },
       "revId": "b53f9b81f015ab7c79a34fb470b144bcb25fe42a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "349a5474_63a73903",
+        "filename": "private/adbd_common.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1290458
+      },
+      "writtenOn": "2024-09-26T19:41:08Z",
+      "side": 1,
+      "message": "Thanks, this worked nicely!",
+      "parentUuid": "8800cc73_a260e390",
+      "range": {
+        "startLine": 6,
+        "startChar": 20,
+        "endLine": 6,
+        "endChar": 36
+      },
+      "revId": "b53f9b81f015ab7c79a34fb470b144bcb25fe42a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
