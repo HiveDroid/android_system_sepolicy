@@ -1,0 +1,28 @@
+### ADB in trade-in mode
+type adbd_tradeinmode, domain;
+typeattribute adbd_tradeinmode coredomain;
+
+# Run /system/bin/tradeinmode
+domain_auto_trans(adbd_tradeinmode, tradeinmode_exec, tradeinmode)
+
+# Create and use network sockets.
+net_domain(adbd_tradeinmode)
+
+allow adbd_tradeinmode adbd:unix_stream_socket {
+    rw_socket_perms_no_ioctl
+    listen
+    accept
+};
+
+allow adbd_tradeinmode adbd:fd use;
+allow adbd_tradeinmode adbd:unix_dgram_socket { connect write };
+
+allow adbd_tradeinmode functionfs:dir r_dir_perms;
+allow adbd_tradeinmode functionfs:file rw_file_perms;
+get_prop(adbd_tradeinmode, ffs_control_prop)
+
+allow adbd_tradeinmode proc_uptime:file r_file_perms;
+allow adbd_tradeinmode rootfs:dir r_dir_perms;
+
+# Allow "adb root" out of TIM for testing.
+userdebug_or_eng(`set_prop(adbd_tradeinmode, shell_prop)')

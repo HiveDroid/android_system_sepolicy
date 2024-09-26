@@ -1,0 +1,10 @@
+### trade-in mode executable
+
+type tradeinmode, domain;
+type tradeinmode_exec, exec_type, file_type, system_file_type;
+typeattribute tradeinmode coredomain;
+
+allow tradeinmode adbd_tradeinmode:fd use;
+
+allow tradeinmode adbd_tradeinmode:unix_stream_socket { read write };
+allow tradeinmode devpts:chr_file rw_file_perms;
