@@ -1,0 +1,47 @@
+# aconfigd_mainline -- manager for mainline aconfig flags
+type aconfigd_mainline, domain;
+type aconfigd_mainline_exec, exec_type, file_type, system_file_type;
+
+typeattribute aconfigd_mainline coredomain;
+
+init_daemon_domain(aconfigd_mainline)
+
+allow aconfigd_mainline metadata_file:dir search;
+
+allow aconfigd_mainline {
+    aconfig_storage_metadata_file
+    aconfig_storage_flags_metadata_file
+}:dir create_dir_perms;
+
+allow aconfigd_mainline {
+    aconfig_storage_metadata_file
+    aconfig_storage_flags_metadata_file
+}:file create_file_perms;
+
+allow aconfigd_mainline aconfigd_mainline_socket:unix_stream_socket { accept listen getattr read write };
+allow aconfigd_mainline aconfigd_mainline_socket:sock_file rw_file_perms;
+
+# allow write to aconfigd socket
+allow gmscore_app aconfigd_socket:sock_file {read write};
+allow gmscore_app aconfigd:unix_stream_socket connectto;
+
+# allow aconfigd_mainline to access shell_data_file for atest
+userdebug_or_eng(`
+    allow aconfigd_mainline shell_data_file:dir search;
+    allow aconfigd_mainline shell_data_file:file { getattr read open map };
+')
+
+# allow aconfigd_mainline to log to the kernel.
+allow aconfigd_mainline kmsg_device:chr_file w_file_perms;
+
+# allow aconfigd_mainline to read vendor partition storage files
+allow aconfigd_mainline vendor_aconfig_storage_file:file r_file_perms;
+allow aconfigd_mainline vendor_aconfig_storage_file:dir r_dir_perms;
+
+# allow aconfigd_mainline to read /apex dir
+allow aconfigd_mainline apex_mnt_dir:dir r_dir_perms;
+allow aconfigd_mainline apex_mnt_dir:file r_file_perms;
+
+# only init is allowed to enter the aconfigd_mainline domain
+neverallow { domain -init } aconfigd_mainline:process transition;
+neverallow * aconfigd_mainline:process dyntransition;
