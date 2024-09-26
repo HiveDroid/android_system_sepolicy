@@ -190,7 +190,14 @@
 /dev/socket                                                       socket_device
 /dev/socket/does_not_exist                                        socket_device
 /dev/socket/adbd                                                  adbd_socket
+<<<<<<< PATCH SET (e99404 SELinux update to support aconfigd_mainline process)
+/dev/socket/aconfigd                                              aconfigd_socket
+/dev/socket/aconfigd_mainline                                     aconfigd_mainline_socket
+||||||| BASE
+/dev/socket/aconfigd                                              aconfigd_socket
+=======
 /dev/socket/aconfigd_system                                       aconfigd_socket
+>>>>>>> BASE      (43ce26 Merge "Allow init to write to /sys/module/dm_bufio/parameter)
 /dev/socket/dnsproxyd                                             dnsproxyd_socket
 /dev/socket/dumpstate                                             dumpstate_socket
 /dev/socket/fwmarkd                                               fwmarkd_socket
