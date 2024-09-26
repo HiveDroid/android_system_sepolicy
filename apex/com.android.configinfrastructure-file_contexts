@@ -1,0 +1,7 @@
+<<<<<<< HEAD   (5bec58 Merge "Sepolicy setting for crosvm virtiofs mounts" into and)
+||||||| BASE
+(/.*)?                   u:object_r:system_file:s0
+=======
+(/.*)?                   u:object_r:system_file:s0
+/bin/aconfigd-mainline   u:object_r:aconfigd_mainline_exec:s0
+>>>>>>> CHANGE (277836 SELinux update to support aconfigd_mainline process)
