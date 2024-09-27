@@ -22,6 +22,30 @@
       },
       "revId": "8e0c765dc0ae40835f3a8107925d2bf78b144637",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9ce86767_0cb74f45",
+        "filename": "treble_sepolicy_tests_for_release/Android.bp",
+        "patchSetId": 13
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1308036
+      },
+      "writtenOn": "2024-09-27T03:17:29Z",
+      "side": 1,
+      "message": "Hi Inseob,\n\nMaybe its my misunderstanding, in patchset#11, I met errors:\n```\nerror: system/sepolicy/Android.bp:1312:1: module \"202404_mapping.combined.cil\": module \"plat_202404.cil\" is not a SourceFileProducer or having valid output file for tag \"\"\nerror: system/sepolicy/Android.bp:1312:1: module \"202404_mapping.combined.cil\": module \"202404.ignore.cil\" is not a SourceFileProducer or having valid output file for tag \"\"\nerror: system/sepolicy/Android.bp:1335:8: module \"202404_mapping.combined.cil\": cmd: label \":plat_202404.cil\" has no files\nerror: system/sepolicy/Android.bp:1335:8: module \"202404_mapping.combined.cil\": cmd: label \":202404.ignore.cil\" has no files\n```\nhttps://android-review.git.corp.google.com/c/platform/system/sepolicy/+/3172679/11?checksPatchset\u003d11\u0026tab\u003dchecks\n\nI thought this 202404 test can removed?",
+      "parentUuid": "78e1c7ac_b6de6177",
+      "range": {
+        "startLine": 22,
+        "startChar": 0,
+        "endLine": 25,
+        "endChar": 34
+      },
+      "revId": "8e0c765dc0ae40835f3a8107925d2bf78b144637",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
