@@ -16,6 +16,24 @@
       "message": "sys_admin privilege is too extreme; unless there is a strong justification, this is a no.\n\nBefore we get to sepolicy lets review the other two CL\u0027s in this stack before we arrive here to justify if this is really required.",
       "revId": "04a0dbbc5a50ae34c9f072cf50246c8b5a1f274e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bcf62ed1_c9826bef",
+        "filename": "private/snapuserd.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1956343
+      },
+      "writtenOn": "2024-09-27T01:31:27Z",
+      "side": 1,
+      "message": "Any suggestions for the other two submissions?",
+      "parentUuid": "934c20eb_e9a64177",
+      "revId": "04a0dbbc5a50ae34c9f072cf50246c8b5a1f274e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
