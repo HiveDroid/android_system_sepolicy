@@ -46,6 +46,30 @@
       },
       "revId": "8e0c765dc0ae40835f3a8107925d2bf78b144637",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a027d579_9255d982",
+        "filename": "treble_sepolicy_tests_for_release/Android.bp",
+        "patchSetId": 13
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-09-27T04:15:53Z",
+      "side": 1,
+      "message": "As trunk_staging is 202504, we should also run 202404 test and keep the modules. Of course the build fails on aosp_current builds, so what I suggested was that we disable the 202404 tests when board api level is 202404.\n\n```\nenabled: select(soong_config_variable(\"ANDROID\", \"PLATFORM_SEPOLICY_VERSION\"), {\n    \"202404\": false,\n    default: true,\n},\n```",
+      "parentUuid": "9ce86767_0cb74f45",
+      "range": {
+        "startLine": 22,
+        "startChar": 0,
+        "endLine": 25,
+        "endChar": 34
+      },
+      "revId": "8e0c765dc0ae40835f3a8107925d2bf78b144637",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
