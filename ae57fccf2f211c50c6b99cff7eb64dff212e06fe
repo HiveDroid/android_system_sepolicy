@@ -16,6 +16,24 @@
       "message": "Why are create a whole new domain, aconfigd_mainline, instead of just using the existing aconfigd? Isn\u0027t this supposed to be the replacement? It certainly looks like the policy is just a copy-paste of the existing aconfigd policy.",
       "revId": "ae57fccf2f211c50c6b99cff7eb64dff212e06fe",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d885348a_acacd5c0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1882770
+      },
+      "writtenOn": "2024-09-30T18:40:15Z",
+      "side": 1,
+      "message": "In the future there will two daemons:\n\none from /system that corresponds to aconfigd.te\n\none from mainline config infra module that corresponds to aconfigd_main.te\n\nEventually they will have different policies (therefore different domain and policies). We are in the process migrating certain functionalities (managing mainline storage files and start a socket) from the /system one to the mainline one.",
+      "parentUuid": "3cb2945f_bdf5191c",
+      "revId": "ae57fccf2f211c50c6b99cff7eb64dff212e06fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
