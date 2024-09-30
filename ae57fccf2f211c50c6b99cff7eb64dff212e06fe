@@ -52,6 +52,24 @@
       "parentUuid": "d885348a_acacd5c0",
       "revId": "ae57fccf2f211c50c6b99cff7eb64dff212e06fe",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ebcb5a27_3cb4e13b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1882770
+      },
+      "writtenOn": "2024-09-30T18:53:20Z",
+      "side": 1,
+      "message": "The plan is to keep two forever.\n\nThe /system one will be responsible for initializing storage files for platform partitions (/system, /product and /vendor). This aconfigd needs to have read write access of persistent/boot storage files located at /metadata/aconfig/flags|maps|boot dir. This is a one shot process, the process returns once the task is done.\n\nThe /mainline one will be (1) responsible for initialization mainline storage files. and (2) launch a persist process that hosts a socket to serve flag overrides. Both tasks are being performed by the /system one today.\n\nThe idea is that we want to allow better future updatability, when we evolve the storage mechanisms, the mainline modules can quickly have the support. The reason we still need the /system one is because: (1) it is not very easy to update platform partitions compare to mainline, so aconfigd on /system should be relatively stable, (2) on platform we need to support flag reads early in the boot process, mainline module does not start early enough for some of the native processes.",
+      "parentUuid": "2fd7b3cc_1ffd0dc4",
+      "revId": "ae57fccf2f211c50c6b99cff7eb64dff212e06fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
