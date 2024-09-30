@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3cb2945f_bdf5191c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-09-30T18:05:14Z",
+      "side": 1,
+      "message": "Why are create a whole new domain, aconfigd_mainline, instead of just using the existing aconfigd? Isn\u0027t this supposed to be the replacement? It certainly looks like the policy is just a copy-paste of the existing aconfigd policy.",
+      "revId": "ae57fccf2f211c50c6b99cff7eb64dff212e06fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
