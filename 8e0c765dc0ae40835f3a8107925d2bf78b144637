@@ -94,6 +94,30 @@
       },
       "revId": "8e0c765dc0ae40835f3a8107925d2bf78b144637",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8dacc5e1_d120210b",
+        "filename": "treble_sepolicy_tests_for_release/Android.bp",
+        "patchSetId": 13
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1308036
+      },
+      "writtenOn": "2024-09-30T23:59:16Z",
+      "side": 1,
+      "message": "Done, PTAL.\n\nUsing enabled property directly make failed:\n```\nFAILED: \nbuild/make/core/main.mk:509: warning: Missing required dependencies:\nTARGET module selinux_policy_system requires non-existent TARGET module: treble_sepolicy_tests_202404\nbuild/make/core/main.mk:514: warning: Set BUILD_BROKEN_MISSING_REQUIRED_MODULES :\u003d true to bypass this check if this is intentional\nbuild/make/core/main.mk:518: error: Build failed.\n07:43:13 ckati failed with: exit status 1\n```\nTo avoid this, I put select in srcs and cmd.",
+      "parentUuid": "05467078_dc617ce0",
+      "range": {
+        "startLine": 22,
+        "startChar": 0,
+        "endLine": 25,
+        "endChar": 34
+      },
+      "revId": "8e0c765dc0ae40835f3a8107925d2bf78b144637",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
