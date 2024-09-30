@@ -34,6 +34,24 @@
       "parentUuid": "3cb2945f_bdf5191c",
       "revId": "ae57fccf2f211c50c6b99cff7eb64dff212e06fe",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2fd7b3cc_1ffd0dc4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-09-30T18:44:03Z",
+      "side": 1,
+      "message": "What are the security properties of each? How are they different? Is one going away, and being subsumed by the other, or is the plan to have two for forever?",
+      "parentUuid": "d885348a_acacd5c0",
+      "revId": "ae57fccf2f211c50c6b99cff7eb64dff212e06fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
