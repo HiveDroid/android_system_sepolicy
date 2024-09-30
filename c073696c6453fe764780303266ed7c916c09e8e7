@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "34d1b037_479788c4",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1937166
+      },
+      "writtenOn": "2024-09-30T19:17:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a055b0dd_2fef6994",
+      "revId": "c073696c6453fe764780303266ed7c916c09e8e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "852ac2f7_6bdf63f6",
@@ -31,6 +49,30 @@
       "writtenOn": "2024-09-29T23:37:01Z",
       "side": 1,
       "message": "This is deprecated. You should be able to just remove it, otherwise, please grant the exact permission you need. Thanks",
+      "range": {
+        "startLine": 8,
+        "startChar": 0,
+        "endLine": 8,
+        "endChar": 14
+      },
+      "revId": "c073696c6453fe764780303266ed7c916c09e8e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d2d54c2a_efbd2ef6",
+        "filename": "private/rkp_cert_processor.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1937166
+      },
+      "writtenOn": "2024-09-30T19:17:17Z",
+      "side": 1,
+      "message": "Done. Added binder_call to keystore to make sure we can actually call the service.",
+      "parentUuid": "852ac2f7_6bdf63f6",
       "range": {
         "startLine": 8,
         "startChar": 0,
@@ -58,6 +100,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6ef34770_87ae7914",
+        "filename": "private/rkp_cert_processor.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1937166
+      },
+      "writtenOn": "2024-09-30T19:17:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "85256b90_aad8c7f7",
+      "revId": "c073696c6453fe764780303266ed7c916c09e8e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3a7a6bfc_4653719c",
@@ -71,6 +131,24 @@
       "writtenOn": "2024-09-29T23:37:01Z",
       "side": 1,
       "message": "Why is this rule needed? What is the processor doing with the shell context?",
+      "revId": "c073696c6453fe764780303266ed7c916c09e8e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3a64890e_270cf95b",
+        "filename": "private/rkp_cert_processor.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1937166
+      },
+      "writtenOn": "2024-09-30T19:17:17Z",
+      "side": 1,
+      "message": "Cleaned up now. This is not needed. This was added for testing and I missed cleaning this up.",
+      "parentUuid": "3a7a6bfc_4653719c",
       "revId": "c073696c6453fe764780303266ed7c916c09e8e7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
