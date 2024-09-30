@@ -95,6 +95,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "442f9a47_be80dfb3",
+        "filename": "private/aconfigd_mainline.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1882770
+      },
+      "writtenOn": "2024-09-30T23:33:11Z",
+      "side": 1,
+      "message": "the storage files are stored under /metadata/aconfig/flags|boot|map dirs, so it needs search access for /metadata dir.",
+      "parentUuid": "231aecb5_72af0ea0",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 49
+      },
+      "revId": "ae57fccf2f211c50c6b99cff7eb64dff212e06fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8b46e9a6_c4da20a4",
@@ -108,6 +132,30 @@
       "writtenOn": "2024-09-30T22:24:31Z",
       "side": 1,
       "message": "is this interface fuzzed? what code implements it?",
+      "range": {
+        "startLine": 21,
+        "startChar": 0,
+        "endLine": 22,
+        "endChar": 64
+      },
+      "revId": "ae57fccf2f211c50c6b99cff7eb64dff212e06fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9aff2ccd_18f8e298",
+        "filename": "private/aconfigd_mainline.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1882770
+      },
+      "writtenOn": "2024-09-30T23:33:11Z",
+      "side": 1,
+      "message": "We do have some unit tests on aconfigd socket to ensure that when an invalid request message is provided, it reject the request properly. Right now, it is defined in the aconfigd_socket_test target, we would expand it once we migrate the socket from aconfigd to aconfigd_mainline.",
+      "parentUuid": "8b46e9a6_c4da20a4",
       "range": {
         "startLine": 21,
         "startChar": 0,
@@ -143,6 +191,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "ebe25ecf_b42692f4",
+        "filename": "private/aconfigd_mainline.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1882770
+      },
+      "writtenOn": "2024-09-30T23:33:11Z",
+      "side": 1,
+      "message": "aconfigd_mainline is aconfigd daemon in config infra module. This mainline module will contain read/write libs to interface all versions of storage files. The policy will be before config infra module is released with a higher version of storage files, no containers (including vendor partition) can use the new version of storage files.",
+      "parentUuid": "0bb8e317_0dbd1ac9",
+      "range": {
+        "startLine": 33,
+        "startChar": 0,
+        "endLine": 35,
+        "endChar": 68
+      },
+      "revId": "ae57fccf2f211c50c6b99cff7eb64dff212e06fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "aeda5d46_cddbd9ef",
         "filename": "private/aconfigd_mainline.te",
         "patchSetId": 2
@@ -154,6 +226,30 @@
       "writtenOn": "2024-09-30T22:24:31Z",
       "side": 1,
       "message": "what are these used for? it seems like it may be implementation details of APEX. Is there an apexd API you could ask instead to get the same info, without having multiple things read the data here?",
+      "range": {
+        "startLine": 37,
+        "startChar": 0,
+        "endLine": 39,
+        "endChar": 55
+      },
+      "revId": "ae57fccf2f211c50c6b99cff7eb64dff212e06fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a0fd4516_27317bf4",
+        "filename": "private/aconfigd_mainline.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1882770
+      },
+      "writtenOn": "2024-09-30T23:33:11Z",
+      "side": 1,
+      "message": "They are used to access built in storage files reside under /etc/aconfig dir in each mainline module.\n\nNo, it needs to done outside of apexd. If we need it to be done inside apexd, then apexd need to understand storage file format. But apexd is not inside any mainline module, thus is not very updatable compared with a mainline module. The key here is the have aconfigd on a mainline module, so we can update it easily.",
+      "parentUuid": "aeda5d46_cddbd9ef",
       "range": {
         "startLine": 37,
         "startChar": 0,
