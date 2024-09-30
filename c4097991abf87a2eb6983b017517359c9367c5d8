@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f6219729_7272a150",
+        "filename": "Android.mk",
+        "patchSetId": 5
+      },
+      "lineNbr": 330,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-09-30T14:18:00Z",
+      "side": 0,
+      "message": "Can we copy this comment too?",
+      "range": {
+        "startLine": 330,
+        "startChar": 0,
+        "endLine": 330,
+        "endChar": 64
+      },
+      "revId": "c4097991abf87a2eb6983b017517359c9367c5d8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
