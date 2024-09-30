@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "74cf549f_372b63f4",
+        "filename": "private/aconfigd_mainline.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-09-30T14:07:59Z",
+      "side": 1,
+      "message": "we normally put neverallow rules at the end.",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 12,
+        "endChar": 0
+      },
+      "revId": "2fb45ef972a5e845e5f176b5eccaa5b778eca2ac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
