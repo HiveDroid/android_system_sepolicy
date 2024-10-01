@@ -16,6 +16,29 @@
       "message": "Note, there is a significant amount of device-specific sepolicy against adbd [1], so if you do want this, you might keep what is here \u0027adbd_common\u0027 called \u0027adbd\u0027 but then add \u0027adbd_main\u0027 as what is \u0027adbd\u0027 here. Otherwise, tradeinmode may be missing many important device-specific attributes.\n\nThat being said, can you share a little bit more details about the security design here or why adbd is split into two domains? I don\u0027t understand why adbd itself couldn\u0027t transition to tradeinmode itself. I\u0027m also curious if init could start tradeinmode via .rc file rule (e.g. property trigger). This avoids problems like adbd accidentally leaking open FDs into the tradeinmode domain, and it\u0027s the preferred way to start a process in Android.\n\n[1] https://cs.android.com/search?q\u003df:te$%20adbd%20-f:%5Esystem%2Fsepolicy\u0026ss\u003dandroid%2Fplatform%2Fsuperproject%2Fmain",
       "revId": "bbfbfc5f4824caac826e9e4e587a04871bbccecf",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fe0bfc64_69280922",
+        "filename": "private/tradeinmode.te",
+        "patchSetId": 6
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-10-01T00:43:20Z",
+      "side": 1,
+      "message": "note - this should not be needed if you have `domain_auto_trans(adbd_tradeinmode, tradeinmode_exec, tradeinmode)`, but  I think you should remove the domain_auto_trans and use this one.",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 31
+      },
+      "revId": "bbfbfc5f4824caac826e9e4e587a04871bbccecf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
