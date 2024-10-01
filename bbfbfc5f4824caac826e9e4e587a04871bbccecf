@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "bc3ce8b3_c5e827cb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1290458
+      },
+      "writtenOn": "2024-10-01T03:56:33Z",
+      "side": 1,
+      "message": "If I\u0027m understanding correctly, you\u0027re saying \"/system/bin/adbd\" should have the adbd_main policy, and that should inherit from adbd? I like that quite a bit, as long as it doesn\u0027t anger the trunk stable scripts. I\u0027ll give it a try.\n\nadbd is split into two domains so that TIM is run in a much lower privilege level. Or, did you mean \"adbd_tradeinmode\" vs \"tradeinmode\"? There\u0027s no reason they can\u0027t be merged. I do like that it\u0027s clear there are two separate binaries involved doing separate things.\n\nWe don\u0027t want to do this in init because \"start adbd\" is all over the place, including vendor code. We\u0027d need conditional code in the service definition which isn\u0027t a thing.",
+      "parentUuid": "747a4c5c_0a554d91",
+      "revId": "bbfbfc5f4824caac826e9e4e587a04871bbccecf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "fe0bfc64_69280922",
         "filename": "private/tradeinmode.te",
         "patchSetId": 6
@@ -31,6 +49,30 @@
       "writtenOn": "2024-10-01T00:43:20Z",
       "side": 1,
       "message": "note - this should not be needed if you have `domain_auto_trans(adbd_tradeinmode, tradeinmode_exec, tradeinmode)`, but  I think you should remove the domain_auto_trans and use this one.",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 31
+      },
+      "revId": "bbfbfc5f4824caac826e9e4e587a04871bbccecf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "49f4b366_048af2cf",
+        "filename": "private/tradeinmode.te",
+        "patchSetId": 6
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1290458
+      },
+      "writtenOn": "2024-10-01T03:56:33Z",
+      "side": 1,
+      "message": "This unfortunately does not work.",
+      "parentUuid": "fe0bfc64_69280922",
       "range": {
         "startLine": 7,
         "startChar": 0,
