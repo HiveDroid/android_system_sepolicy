@@ -192,6 +192,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "91ec4c8c_9512ff46",
+        "filename": "private/aconfigd_mainline.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1882770
+      },
+      "writtenOn": "2024-10-01T12:41:22Z",
+      "side": 1,
+      "message": "Yes, the commitment to move to rust is still there. The corresponding bug is still open and in our planning. The plan is to do the migration once the functionalities are settled down. Right now, we are still moving things around and updating the code for Barklava release. The c++ implementation allows to do a lot of test and experimentation in trunkfood population.",
+      "parentUuid": "2a792fab_30cd0a40",
+      "range": {
+        "startLine": 21,
+        "startChar": 0,
+        "endLine": 22,
+        "endChar": 64
+      },
+      "revId": "ae57fccf2f211c50c6b99cff7eb64dff212e06fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "0bb8e317_0dbd1ac9",
         "filename": "private/aconfigd_mainline.te",
         "patchSetId": 2
