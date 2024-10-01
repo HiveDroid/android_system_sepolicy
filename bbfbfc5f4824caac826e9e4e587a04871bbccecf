@@ -36,6 +36,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f9a69d1f_e485449d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1290458
+      },
+      "writtenOn": "2024-10-01T16:01:19Z",
+      "side": 1,
+      "message": "I don\u0027t think this works either, unfortunately. adbd_common is a macro, not an attribute. And we can\u0027t change the top-level type of adbd because the policy is public.",
+      "parentUuid": "bc3ce8b3_c5e827cb",
+      "revId": "bbfbfc5f4824caac826e9e4e587a04871bbccecf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "fe0bfc64_69280922",
