@@ -214,6 +214,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ca933fb6_ce5f282b",
+        "filename": "private/aconfigd_mainline.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1882770
+      },
+      "writtenOn": "2024-10-01T19:31:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "91ec4c8c_9512ff46",
+      "range": {
+        "startLine": 21,
+        "startChar": 0,
+        "endLine": 22,
+        "endChar": 64
+      },
+      "revId": "ae57fccf2f211c50c6b99cff7eb64dff212e06fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0bb8e317_0dbd1ac9",
