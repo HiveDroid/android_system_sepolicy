@@ -168,6 +168,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "2a792fab_30cd0a40",
+        "filename": "private/aconfigd_mainline.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-10-01T10:39:42Z",
+      "side": 1,
+      "message": "Why is any of this happening in C++? I thought you committed to fixing that months ago.",
+      "parentUuid": "9aff2ccd_18f8e298",
+      "range": {
+        "startLine": 21,
+        "startChar": 0,
+        "endLine": 22,
+        "endChar": 64
+      },
+      "revId": "ae57fccf2f211c50c6b99cff7eb64dff212e06fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "0bb8e317_0dbd1ac9",
         "filename": "private/aconfigd_mainline.te",
         "patchSetId": 2
