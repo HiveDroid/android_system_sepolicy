@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "57db7833_48ef8dd6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1368430
+      },
+      "writtenOn": "2024-10-02T21:34:37Z",
+      "side": 1,
+      "message": "Seems reasonable, assuming it works, but I\u0027m far from an expert here.",
+      "revId": "a63cad0bf5ae53e541ffed03b971b6ba1099f48d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3cad23d3_2175af77",
+        "filename": "private/genfs_contexts",
+        "patchSetId": 1
+      },
+      "lineNbr": 154,
+      "author": {
+        "id": 1368430
+      },
+      "writtenOn": "2024-10-02T21:34:37Z",
+      "side": 1,
+      "message": "nit: alphabetize",
+      "revId": "a63cad0bf5ae53e541ffed03b971b6ba1099f48d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
