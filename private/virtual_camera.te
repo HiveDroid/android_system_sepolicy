@@ -28,6 +28,13 @@ binder_call(virtual_camera, appdomain)
 # Allow virtual_camera to use fd from apps
 allow virtual_camera { appdomain -isolated_app }:fd use;
 
+<<<<<<< HEAD   (d5f1d0 Allow virtual camera binder call to surface flinger)
+||||||| BASE
+# Allow virtual_camera to use fd from surface flinger
+=======
+# Allow virtual_camera to use fd from surface flinger
+allow virtual_camera surfaceflinger:fd use;
+>>>>>>> BRANCH (5c9041 Allow virtual camera binder call to surface flinger)
 binder_call(virtual_camera, surfaceflinger);
 
 # Only allow virtual_camera to add a virtual_camera_service and no one else.
