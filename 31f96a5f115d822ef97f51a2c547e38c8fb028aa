@@ -16,6 +16,24 @@
       "message": "The change itself looks good to me. However, a big chunk of understanding security policy is understanding *why* something was added, not just *what* was done. \n\nCan you please update the commit message to indicate why this is needed, perhaps something like:\n\n\"\"\"\naconfigd is the daemon which is responsible for handling Android flags. Currently, this daemon is not accessed by Android applications.\n\nThis change adds mlstrustedobject and mlstrustedsubject to the aconfigd process and socket, respectively. These attributes indicate that aconfigd can cross a multi-user boundary, eg, changes to flags in code run by one human user may affect all other human users of the same device. These attributes are needed so that an Android app, running with levelFrom\u003dall, can access aconfigd. Normally Android apps are isolated per-user, but by using aconfigd, one app may affect other apps or the entire system across the multi-user boundary.\n\"\"\"\n\nThank you for making this change. Future code archaeologists digging through git history will appreciate this extra work.",
       "revId": "31f96a5f115d822ef97f51a2c547e38c8fb028aa",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9fd8f09b_4bddb73d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1981530
+      },
+      "writtenOn": "2024-10-03T19:02:31Z",
+      "side": 1,
+      "message": "Thank you for this summary!!! Seriously appreciate it. Added to commit.",
+      "parentUuid": "1d18d1d3_ef800a6d",
+      "revId": "31f96a5f115d822ef97f51a2c547e38c8fb028aa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
