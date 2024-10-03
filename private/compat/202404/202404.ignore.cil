@@ -19,5 +19,12 @@
     virtual_fingerprint_exec
     virtual_face
     virtual_face_exec
+<<<<<<< PATCH SET (9c4236 Sepolicy rules for initial media quality framework.)
+    hal_mediaquality_hwservice
+    hal_mediaquality_service
+    media_quality_service
+||||||| BASE
+=======
     advanced_protection_service
+>>>>>>> BASE      (052a4c Merge "Revert "Convert selinux_policy_system to Android.bp"")
   ))
