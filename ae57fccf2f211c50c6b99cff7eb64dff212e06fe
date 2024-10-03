@@ -312,6 +312,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "a4412b8c_385f35ac",
+        "filename": "private/aconfigd_mainline.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-10-03T16:01:22Z",
+      "side": 1,
+      "message": "If it\u0027s internal to the APEX, it\u0027s not a stability concern, so socket is okay. It\u0027s hard to review the socket as the protocol hasn\u0027t been written yet (from looking at the other CL). Can you add a fuzzer as well if there\u0027s any chance it\u0027s complicated at all?",
+      "parentUuid": "9fbe972f_3a7ad8fa",
+      "range": {
+        "startLine": 21,
+        "startChar": 0,
+        "endLine": 22,
+        "endChar": 64
+      },
+      "revId": "ae57fccf2f211c50c6b99cff7eb64dff212e06fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "0bb8e317_0dbd1ac9",
         "filename": "private/aconfigd_mainline.te",
         "patchSetId": 2
