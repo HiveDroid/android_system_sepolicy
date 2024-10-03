@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "37ce8d4f_46a805f7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-10-03T22:15:46Z",
+      "side": 1,
+      "message": "Note b/370499640#comment3 should be fixed before expanding policy of this service.",
+      "revId": "17db0d8c27569fd42b13bf8e3f7131bcbea5850d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
