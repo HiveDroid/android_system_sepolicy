@@ -72,6 +72,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4802ada4_e00e3573",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1290458
+      },
+      "writtenOn": "2024-10-03T02:22:06Z",
+      "side": 1,
+      "message": "We will have tests, yes, since this will be a required feature.",
+      "parentUuid": "259a812b_c9266c5d",
+      "revId": "bbfbfc5f4824caac826e9e4e587a04871bbccecf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "fe0bfc64_69280922",
@@ -133,6 +151,30 @@
       "side": 1,
       "message": "Can you share the audit logs for this case? It\u0027s probably something within the macro that\u0027s needed, but the init-\u003etradeinmode transition shouldn\u0027t be required in addition to the adbd_tradeinmode-\u003etradeinmode transition.",
       "parentUuid": "49f4b366_048af2cf",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 31
+      },
+      "revId": "bbfbfc5f4824caac826e9e4e587a04871bbccecf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e0805f2d_89c17fb8",
+        "filename": "private/tradeinmode.te",
+        "patchSetId": 6
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1290458
+      },
+      "writtenOn": "2024-10-03T02:22:06Z",
+      "side": 1,
+      "message": "I retested and it does seem to work (not sure what happened before).",
+      "parentUuid": "80ed11e1_04cf0bb3",
       "range": {
         "startLine": 7,
         "startChar": 0,
