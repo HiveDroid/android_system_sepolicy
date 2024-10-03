@@ -336,6 +336,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "b62768ab_c465962d",
+        "filename": "private/aconfigd_mainline.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-10-03T22:09:51Z",
+      "side": 1,
+      "message": "(e.g. see b/371079743#comment8)",
+      "parentUuid": "a4412b8c_385f35ac",
+      "range": {
+        "startLine": 21,
+        "startChar": 0,
+        "endLine": 22,
+        "endChar": 64
+      },
+      "revId": "ae57fccf2f211c50c6b99cff7eb64dff212e06fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "0bb8e317_0dbd1ac9",
         "filename": "private/aconfigd_mainline.te",
         "patchSetId": 2
