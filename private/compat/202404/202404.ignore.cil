@@ -19,4 +19,7 @@
     virtual_fingerprint_exec
     virtual_face
     virtual_face_exec
+    hal_mediaquality_hwservice
+    hal_mediaquality_service
+    media_quality_service
   ))
