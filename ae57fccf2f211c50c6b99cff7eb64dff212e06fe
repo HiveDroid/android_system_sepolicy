@@ -264,6 +264,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "2b067dba_27c4728c",
+        "filename": "private/aconfigd_mainline.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-10-03T01:37:35Z",
+      "side": 1,
+      "message": "Can you share what the client and server of this unix socket is? Any reason to write custom parceling code even in Rust (as opposed to AIDL)?\n\nCan you confirm that it\u0027s not used across the APEX boundary? (the code talking to both ends of the socket is in the same mainline module, if so where?)",
+      "parentUuid": "41566eb2_0e33c70f",
+      "range": {
+        "startLine": 21,
+        "startChar": 0,
+        "endLine": 22,
+        "endChar": 64
+      },
+      "revId": "ae57fccf2f211c50c6b99cff7eb64dff212e06fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "0bb8e317_0dbd1ac9",
         "filename": "private/aconfigd_mainline.te",
         "patchSetId": 2
