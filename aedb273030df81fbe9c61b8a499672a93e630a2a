@@ -1,0 +1,206 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b68b589f_ca721a36",
+        "filename": "build/soong/service_fuzzer_bindings.go",
+        "patchSetId": 3
+      },
+      "lineNbr": 510,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-10-03T07:44:08Z",
+      "side": 1,
+      "message": "IIUC, this is based on wpa_supplicant which is in C/C++, and thus must come with a fuzzer.",
+      "range": {
+        "startLine": 510,
+        "startChar": 44,
+        "endLine": 510,
+        "endChar": 63
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "9ff3e555_b47885e5",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "build/soong/service_fuzzer_bindings.go",
+              "range": {
+                "startLine": 510,
+                "startChar": 0,
+                "endLine": 511,
+                "endChar": 0
+              },
+              "replacement": "\t\t\"wifi_mainline_supplicant\":               []string{\"wpa_supplicant_fuzzer\"},\n"
+            }
+          ]
+        }
+      ],
+      "revId": "aedb273030df81fbe9c61b8a499672a93e630a2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "31a64e89_6a47091b",
+        "filename": "private/service_contexts",
+        "patchSetId": 3
+      },
+      "lineNbr": 501,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-10-03T07:44:08Z",
+      "side": 1,
+      "message": "I don\u0027t think we want or need the flagging in sepolicy. Having additional permissions that are unused due to the code itself being flagged off has no risk.\n\nThe policy flagging is intended to be used in cases where policy changes introduce risk, which is almost exclusively caused by removing permissions, not adding them.\n\nSo overall, I would recommend simplifying this change by removing all the flag gating in sepolicy since you\u0027re flagging the code itself.",
+      "range": {
+        "startLine": 501,
+        "startChar": 0,
+        "endLine": 501,
+        "endChar": 31
+      },
+      "revId": "aedb273030df81fbe9c61b8a499672a93e630a2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0fa88044_1f232c15",
+        "filename": "private/wifi_mainline_supplicant.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-10-03T07:44:08Z",
+      "side": 1,
+      "message": "is there an opportunity to just start the service with the right UID? As opposed to way back in the when we had to start all processes that needed root capabilities as root, that\u0027s not longer the case. We can have init grant the appropriate capabilities, and just start the process in the proper uid.",
+      "range": {
+        "startLine": 9,
+        "startChar": 70,
+        "endLine": 9,
+        "endChar": 76
+      },
+      "revId": "aedb273030df81fbe9c61b8a499672a93e630a2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6cd3ee6b_f5c9632d",
+        "filename": "private/wifi_mainline_supplicant.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-10-03T07:44:08Z",
+      "side": 1,
+      "message": "rw_file_perms",
+      "range": {
+        "startLine": 10,
+        "startChar": 49,
+        "endLine": 10,
+        "endChar": 68
+      },
+      "revId": "aedb273030df81fbe9c61b8a499672a93e630a2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5db01a96_e6eb6f76",
+        "filename": "private/wifi_mainline_supplicant.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-10-03T07:44:08Z",
+      "side": 1,
+      "message": "This permission isn\u0027t meaningful by itself. It allows directory traversal in /sys, but then you don\u0027t appear to be accessing any files there?",
+      "range": {
+        "startLine": 11,
+        "startChar": 0,
+        "endLine": 11,
+        "endChar": 56
+      },
+      "revId": "aedb273030df81fbe9c61b8a499672a93e630a2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f29274ae_544d71c4",
+        "filename": "private/wifi_mainline_supplicant.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-10-03T07:44:08Z",
+      "side": 1,
+      "message": "I would recommend giving this a separate data type than wifi_data_file. It\u0027s not just a good security practice, it\u0027s a nice property to have for things that are shipping via mainline because you can assert with high confidence that no other part of the system, no vendor code, etc, are also able to invalidate any assumptions that you have about object ownership. e.g. imagine some OEM code deleted this socket.",
+      "range": {
+        "startLine": 13,
+        "startChar": 39,
+        "endLine": 13,
+        "endChar": 74
+      },
+      "revId": "aedb273030df81fbe9c61b8a499672a93e630a2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "31dfce2a_445738b6",
+        "filename": "private/wifi_mainline_supplicant.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-10-03T07:44:08Z",
+      "side": 1,
+      "message": "You could combine lines 20-21:\n\nallowxperm wifi_mainline_supplicant self:udp_socket ioctl { priv_sock_ioctls SIOCSIFFLAGS SIOCSIFHWADDR }",
+      "range": {
+        "startLine": 20,
+        "startChar": 64,
+        "endLine": 20,
+        "endChar": 76
+      },
+      "revId": "aedb273030df81fbe9c61b8a499672a93e630a2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f08f94e7_3abef164",
+        "filename": "private/wifi_mainline_supplicant.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-10-03T07:44:08Z",
+      "side": 1,
+      "message": "is this still needed? Seems like a potential relic from old kernels that we\u0027re copying over. In general, netlink sockets should now have a more specific label (like netlink_route_socket).",
+      "range": {
+        "startLine": 30,
+        "startChar": 40,
+        "endLine": 30,
+        "endChar": 62
+      },
+      "revId": "aedb273030df81fbe9c61b8a499672a93e630a2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
