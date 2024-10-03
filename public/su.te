@@ -8,6 +8,8 @@ type su, domain;
 # File types must be defined for file_contexts.
 type su_exec, system_file_type, exec_type, file_type;
 
+typeattribute su hal_mediaquality_client;
+
 # system/sepolicy/public is for vendor-facing type and attribute definitions.
 # DO NOT ADD allow, neverallow, or dontaudit statements here.
 # Instead, add such policy rules to system/sepolicy/private/*.te.
