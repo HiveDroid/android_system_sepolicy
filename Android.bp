@@ -1088,6 +1088,23 @@ phony {
 }
 
 phony {
+<<<<<<< PATCH SET (0e9097 Convert selinux_policy to Android.bp)
+    name: "selinux_policy",
+    required: [
+        // Runs checkfc against merged service_contexts files
+        "merged_hwservice_contexts_test",
+        "merged_service_contexts_test",
+        "selinux_policy_nonsystem",
+        "selinux_policy_system",
+    ],
+    // selinux_policy is a main goal and triggers lots of tests.
+    // Most tests are FAKE modules, so aren'triggered on normal builds. (e.g. 'm')
+    // By setting as droidcore's dependency, tests will run on normal builds.
+    dist: {
+        targets: ["droidcore"],
+    },
+||||||| BASE
+=======
     name: "selinux_policy_system",
     required: [
         "29.0.compat.cil",
@@ -1161,4 +1178,5 @@ phony {
         true: ["se_freeze_test"],
         default: [],
     }),
+>>>>>>> BASE      (fa4156 Merge "Convert selinux_policy_system to Android.bp" into mai)
 }
