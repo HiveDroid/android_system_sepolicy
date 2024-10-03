@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f0435787_b1e57314",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1882601
+      },
+      "writtenOn": "2024-10-03T21:47:50Z",
+      "side": 1,
+      "message": "db a",
+      "revId": "aedb273030df81fbe9c61b8a499672a93e630a2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b68b589f_ca721a36",
@@ -44,6 +61,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "1b5f4893_24fa7ad0",
+        "filename": "build/soong/service_fuzzer_bindings.go",
+        "patchSetId": 3
+      },
+      "lineNbr": 510,
+      "author": {
+        "id": 1882601
+      },
+      "writtenOn": "2024-10-03T21:47:50Z",
+      "side": 1,
+      "message": "Would it be possible to add a TODO to add a fuzzer later?\n\nWe were hoping to complete the main infrastructure to send the feature for early regression testing.",
+      "parentUuid": "b68b589f_ca721a36",
+      "range": {
+        "startLine": 510,
+        "startChar": 44,
+        "endLine": 510,
+        "endChar": 63
+      },
+      "revId": "aedb273030df81fbe9c61b8a499672a93e630a2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "31a64e89_6a47091b",
         "filename": "private/service_contexts",
         "patchSetId": 3
@@ -55,6 +96,30 @@
       "writtenOn": "2024-10-03T07:44:08Z",
       "side": 1,
       "message": "I don\u0027t think we want or need the flagging in sepolicy. Having additional permissions that are unused due to the code itself being flagged off has no risk.\n\nThe policy flagging is intended to be used in cases where policy changes introduce risk, which is almost exclusively caused by removing permissions, not adding them.\n\nSo overall, I would recommend simplifying this change by removing all the flag gating in sepolicy since you\u0027re flagging the code itself.",
+      "range": {
+        "startLine": 501,
+        "startChar": 0,
+        "endLine": 501,
+        "endChar": 31
+      },
+      "revId": "aedb273030df81fbe9c61b8a499672a93e630a2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f8713925_754999b9",
+        "filename": "private/service_contexts",
+        "patchSetId": 3
+      },
+      "lineNbr": 501,
+      "author": {
+        "id": 1882601
+      },
+      "writtenOn": "2024-10-03T21:47:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "31a64e89_6a47091b",
       "range": {
         "startLine": 501,
         "startChar": 0,
@@ -90,6 +155,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "835a273a_d2816ce6",
+        "filename": "private/wifi_mainline_supplicant.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1882601
+      },
+      "writtenOn": "2024-10-03T21:47:50Z",
+      "side": 1,
+      "message": "We are planning to start the service lazily after initialization.\n\nJust to check, is there a way to start the service with the correct UID in that case? If there is, do you have an example I could follow?",
+      "parentUuid": "0fa88044_1f232c15",
+      "range": {
+        "startLine": 9,
+        "startChar": 70,
+        "endLine": 9,
+        "endChar": 76
+      },
+      "revId": "aedb273030df81fbe9c61b8a499672a93e630a2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "6cd3ee6b_f5c9632d",
         "filename": "private/wifi_mainline_supplicant.te",
         "patchSetId": 3
@@ -101,6 +190,30 @@
       "writtenOn": "2024-10-03T07:44:08Z",
       "side": 1,
       "message": "rw_file_perms",
+      "range": {
+        "startLine": 10,
+        "startChar": 49,
+        "endLine": 10,
+        "endChar": 68
+      },
+      "revId": "aedb273030df81fbe9c61b8a499672a93e630a2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "074f1876_58af96ac",
+        "filename": "private/wifi_mainline_supplicant.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1882601
+      },
+      "writtenOn": "2024-10-03T21:47:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6cd3ee6b_f5c9632d",
       "range": {
         "startLine": 10,
         "startChar": 49,
@@ -124,6 +237,30 @@
       "writtenOn": "2024-10-03T07:44:08Z",
       "side": 1,
       "message": "This permission isn\u0027t meaningful by itself. It allows directory traversal in /sys, but then you don\u0027t appear to be accessing any files there?",
+      "range": {
+        "startLine": 11,
+        "startChar": 0,
+        "endLine": 11,
+        "endChar": 56
+      },
+      "revId": "aedb273030df81fbe9c61b8a499672a93e630a2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8729951d_bb1e7bb7",
+        "filename": "private/wifi_mainline_supplicant.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1882601
+      },
+      "writtenOn": "2024-10-03T21:47:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5db01a96_e6eb6f76",
       "range": {
         "startLine": 11,
         "startChar": 0,
@@ -159,6 +296,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "55b1cc99_3319846b",
+        "filename": "private/wifi_mainline_supplicant.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1882601
+      },
+      "writtenOn": "2024-10-03T21:47:50Z",
+      "side": 1,
+      "message": "I might need a little help with setting this up. When I created a separate data type [like this](https://android-review.git.corp.google.com/c/platform/system/sepolicy/+/3291987), the process receives `EACCES` when it tries to create the directory.\n\nI\u0027m using the same directory as before, so I\u0027m not totally sure what the issue might be. Do you happen to have any tips to debug this error?",
+      "parentUuid": "f29274ae_544d71c4",
+      "range": {
+        "startLine": 13,
+        "startChar": 39,
+        "endLine": 13,
+        "endChar": 74
+      },
+      "revId": "aedb273030df81fbe9c61b8a499672a93e630a2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "31dfce2a_445738b6",
         "filename": "private/wifi_mainline_supplicant.te",
         "patchSetId": 3
@@ -170,6 +331,30 @@
       "writtenOn": "2024-10-03T07:44:08Z",
       "side": 1,
       "message": "You could combine lines 20-21:\n\nallowxperm wifi_mainline_supplicant self:udp_socket ioctl { priv_sock_ioctls SIOCSIFFLAGS SIOCSIFHWADDR }",
+      "range": {
+        "startLine": 20,
+        "startChar": 64,
+        "endLine": 20,
+        "endChar": 76
+      },
+      "revId": "aedb273030df81fbe9c61b8a499672a93e630a2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d2139f46_35aadba0",
+        "filename": "private/wifi_mainline_supplicant.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1882601
+      },
+      "writtenOn": "2024-10-03T21:47:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "31dfce2a_445738b6",
       "range": {
         "startLine": 20,
         "startChar": 64,
@@ -193,6 +378,30 @@
       "writtenOn": "2024-10-03T07:44:08Z",
       "side": 1,
       "message": "is this still needed? Seems like a potential relic from old kernels that we\u0027re copying over. In general, netlink sockets should now have a more specific label (like netlink_route_socket).",
+      "range": {
+        "startLine": 30,
+        "startChar": 40,
+        "endLine": 30,
+        "endChar": 62
+      },
+      "revId": "aedb273030df81fbe9c61b8a499672a93e630a2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "237c8b34_85051e95",
+        "filename": "private/wifi_mainline_supplicant.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1882601
+      },
+      "writtenOn": "2024-10-03T21:47:50Z",
+      "side": 1,
+      "message": "Yes, without this permission the program fails with message:\n\n```\nwpa_supplicant: nl80211: Failed to connect to generic netlink (nl)\n```\n\nWe have the [same permission](https://source.corp.google.com/h/googleplex-android/platform/superproject/main/+/main:system/sepolicy/private/hal_wifi_supplicant.te;l\u003d19) in the policy for the existing supplicant.",
+      "parentUuid": "f08f94e7_3abef164",
       "range": {
         "startLine": 30,
         "startChar": 40,
