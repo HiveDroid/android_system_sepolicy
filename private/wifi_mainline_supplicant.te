@@ -9,9 +9,9 @@ allow wifi_mainline_supplicant self:global_capability_class_set { setuid setgid 
 allow wifi_mainline_supplicant proc_net:file rw_file_perms;
 
 # Create temporary socket files in /data/misc/wifi/mainline_supplicant
-allow wifi_mainline_supplicant wifi_data_file:dir create_dir_perms;
-allow wifi_mainline_supplicant wifi_data_file:file create_file_perms;
-allow wifi_mainline_supplicant wifi_data_file:sock_file { create setattr unlink };
+allow wifi_mainline_supplicant mainline_supplicant_data_file:dir create_dir_perms;
+allow wifi_mainline_supplicant mainline_supplicant_data_file:file create_file_perms;
+allow wifi_mainline_supplicant mainline_supplicant_data_file:sock_file { create setattr unlink };
 
 # UDP sockets
 allow wifi_mainline_supplicant self:udp_socket create_socket_perms;

@@ -1067,6 +1067,7 @@
 /data/misc/wifi/sockets/test                                      wpa_socket
 /data/misc/wifi/sockets/wpa_ctrl_test                             system_wpa_socket
 /data/misc/wifi/sockets/wpa_ctrl.rc                               system_wpa_socket
+/data/misc/wifi/mainline_supplicant                               mainline_supplicant_data_file
 /data/misc/vold                                                   vold_data_file
 /data/misc/vold/test                                              vold_data_file
 /data/misc/update_engine                                          update_engine_data_file
