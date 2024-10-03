@@ -56,6 +56,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "259a812b_c9266c5d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-10-03T00:44:31Z",
+      "side": 1,
+      "message": "Do we have tests to cover this case on partner devices? I\u0027m most concerned about permissions that are added to adbd from vendor (it really should be a system-only type IMO)",
+      "parentUuid": "f9a69d1f_e485449d",
+      "revId": "bbfbfc5f4824caac826e9e4e587a04871bbccecf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "fe0bfc64_69280922",
         "filename": "private/tradeinmode.te",
         "patchSetId": 6
@@ -91,6 +109,30 @@
       "side": 1,
       "message": "This unfortunately does not work.",
       "parentUuid": "fe0bfc64_69280922",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 31
+      },
+      "revId": "bbfbfc5f4824caac826e9e4e587a04871bbccecf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "80ed11e1_04cf0bb3",
+        "filename": "private/tradeinmode.te",
+        "patchSetId": 6
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-10-03T00:44:31Z",
+      "side": 1,
+      "message": "Can you share the audit logs for this case? It\u0027s probably something within the macro that\u0027s needed, but the init-\u003etradeinmode transition shouldn\u0027t be required in addition to the adbd_tradeinmode-\u003etradeinmode transition.",
+      "parentUuid": "49f4b366_048af2cf",
       "range": {
         "startLine": 7,
         "startChar": 0,
