@@ -288,6 +288,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "9fbe972f_3a7ad8fa",
+        "filename": "private/aconfigd_mainline.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1882770
+      },
+      "writtenOn": "2024-10-03T12:38:10Z",
+      "side": 1,
+      "message": "The socket server is in config infra mainline module. The client will be a system public API, such that OEM (including google) can send flag override requests to storage. Another client will be aflags binary which is used by adb for debugging purposes. \n\nWhat is the concern of it being across APEX boundary? Config infra module always has latest version of storage file support, so it is a guarantee that it can work with any storage files on the device. We will not allow any other container using a storage file format until it is rolled out in config infra module. \n\nAIDL uses binder, but we are using raw unix domain socket here.",
+      "parentUuid": "2b067dba_27c4728c",
+      "range": {
+        "startLine": 21,
+        "startChar": 0,
+        "endLine": 22,
+        "endChar": 64
+      },
+      "revId": "ae57fccf2f211c50c6b99cff7eb64dff212e06fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "0bb8e317_0dbd1ac9",
         "filename": "private/aconfigd_mainline.te",
         "patchSetId": 2
