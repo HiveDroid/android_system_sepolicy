@@ -22,6 +22,30 @@
       },
       "revId": "d38119602106c9d48a2bf786baf08e6866ea0e5f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "578f7cdf_c5dcba7d",
+        "filename": "public/service.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 1946972
+      },
+      "writtenOn": "2024-10-03T17:47:40Z",
+      "side": 1,
+      "message": "The implementation is here: ag/28821096\n\nThe short version is that the service allows users to enroll into \u0027advanced protection\u0027 via Settings, and for apps to check if the user is enrolled, via the \u0027AdvancedProtectionManager#isAdvancedProtectionEnabled()` api.\n\n(go/aapm-blue-doc)",
+      "parentUuid": "67044706_499bb236",
+      "range": {
+        "startLine": 70,
+        "startChar": 38,
+        "endLine": 70,
+        "endChar": 53
+      },
+      "revId": "d38119602106c9d48a2bf786baf08e6866ea0e5f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
