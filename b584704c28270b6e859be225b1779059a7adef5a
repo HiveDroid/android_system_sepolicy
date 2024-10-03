@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "05bf593f_76acc614",
+        "filename": "private/system_server.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 262,
+      "author": {
+        "id": 3659290
+      },
+      "writtenOn": "2024-10-03T04:26:46Z",
+      "side": 0,
+      "message": "[Allow system_server to call ISecretKeeper.deleteAll()](https://android-review.googlesource.com/c/platform/system/sepolicy/+/3009933)\n```suggestion\nunix_socket_connect(system_server, lmkd, lmkd)\n``",
+      "revId": "b584704c28270b6e859be225b1779059a7adef5a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
