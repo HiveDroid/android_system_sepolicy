@@ -33,6 +33,9 @@ type hal_ir_hwservice, hwservice_manager_type, protected_hwservice;
 type hal_keymaster_hwservice, hwservice_manager_type, protected_hwservice;
 type hal_light_hwservice, hwservice_manager_type, protected_hwservice;
 type hal_lowpan_hwservice, hwservice_manager_type, protected_hwservice;
+starting_at_board_api(202504, `
+    type hal_mediaquality_hwservice, hwservice_manager_type, protected_hwservice;
+')
 type hal_memtrack_hwservice, hwservice_manager_type, protected_hwservice;
 type hal_nfc_hwservice, hwservice_manager_type, protected_hwservice;
 type hal_oemlock_hwservice, hwservice_manager_type, protected_hwservice;
