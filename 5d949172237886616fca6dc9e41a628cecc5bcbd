@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a883f62c_752f3be8",
+        "filename": "private/artd.te",
+        "patchSetId": 5
+      },
+      "lineNbr": 184,
+      "author": {
+        "id": 1930620
+      },
+      "writtenOn": "2024-10-03T18:35:25Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "15be6d23_bf8f6364",
+      "range": {
+        "startLine": 183,
+        "startChar": 2,
+        "endLine": 184,
+        "endChar": 4
+      },
+      "revId": "5d949172237886616fca6dc9e41a628cecc5bcbd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d56e9c1b_95efe019",
@@ -157,6 +181,30 @@
       "side": 1,
       "message": "+1 (or remove comment) sgtm!",
       "parentUuid": "dd32a574_0281f103",
+      "range": {
+        "startLine": 73,
+        "startChar": 0,
+        "endLine": 74,
+        "endChar": 46
+      },
+      "revId": "5d949172237886616fca6dc9e41a628cecc5bcbd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5472366d_06ae155e",
+        "filename": "private/cameraserver.te",
+        "patchSetId": 5
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1930620
+      },
+      "writtenOn": "2024-10-03T18:35:25Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "281de6be_3a435b46",
       "range": {
         "startLine": 73,
         "startChar": 0,
