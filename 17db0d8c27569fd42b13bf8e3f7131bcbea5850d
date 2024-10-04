@@ -16,6 +16,24 @@
       "message": "Note b/370499640#comment3 should be fixed before expanding policy of this service.",
       "revId": "17db0d8c27569fd42b13bf8e3f7131bcbea5850d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ba6ba810_6b5b79ec",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1981530
+      },
+      "writtenOn": "2024-10-04T20:33:15Z",
+      "side": 1,
+      "message": "Ack. Removed shell permissions in this CL.",
+      "parentUuid": "37ce8d4f_46a805f7",
+      "revId": "17db0d8c27569fd42b13bf8e3f7131bcbea5850d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
