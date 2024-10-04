@@ -46,6 +46,30 @@
       },
       "revId": "d38119602106c9d48a2bf786baf08e6866ea0e5f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a562289f_ea7b6f57",
+        "filename": "public/service.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 1115498
+      },
+      "writtenOn": "2024-10-04T15:29:24Z",
+      "side": 1,
+      "message": "Perfect, thanks for the tl;dr",
+      "parentUuid": "578f7cdf_c5dcba7d",
+      "range": {
+        "startLine": 70,
+        "startChar": 38,
+        "endLine": 70,
+        "endChar": 53
+      },
+      "revId": "d38119602106c9d48a2bf786baf08e6866ea0e5f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
