@@ -16,6 +16,23 @@
       "message": "xmpEz2qt3-7-pUXYbBkq",
       "revId": "051406bedd55e2b80d8d89561a3bf9df9661dd98",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "44fa24f0_042c96ab",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-10-04T02:32:20Z",
+      "side": 1,
+      "message": "Please also make sure there is a VTS test which verifies the file formats. We have to maintain this format for a long time (e.g. test JSON has only known fields of the right types).",
+      "revId": "051406bedd55e2b80d8d89561a3bf9df9661dd98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
