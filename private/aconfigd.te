@@ -1,5 +1,5 @@
 # aconfigd -- manager for aconfig flags
-type aconfigd, domain;
+type aconfigd, domain, mlstrustedsubject;
 type aconfigd_exec, exec_type, file_type, system_file_type;
 
 typeattribute aconfigd coredomain;
