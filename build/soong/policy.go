@@ -91,8 +91,15 @@ type policyConfProperties struct {
 	// Desired number of MLS categories. Defaults to 1024
 	Mls_cats *int64
 
+<<<<<<< HEAD   (f62726 [automerger skipped] Add compat plat_pub_versioned.cil modul)
 	// Board api level of policy files. Set "current" for RELEASE_BOARD_API_LEVEL, or a direct
 	// version string (e.g. "202404"). Defaults to "current"
+||||||| BASE
+	// Whether to turn on board_api_level guard or not. Defaults to false
+=======
+	// Board api level of policy files. Set "vendor" for RELEASE_BOARD_API_LEVEL, "system" for
+	// turning off the guard, or a direct version string (e.g. "202404"). Defaults to "system"
+>>>>>>> BRANCH (3dd73c Add flag-guarding also to compat modules)
 	Board_api_level *string
 }
 
@@ -224,6 +231,32 @@ func (c *policyConf) mlsCats() int {
 	return proptools.IntDefault(c.properties.Mls_cats, MlsCats)
 }
 
+<<<<<<< HEAD   (f62726 [automerger skipped] Add compat plat_pub_versioned.cil modul)
+||||||| BASE
+func (c *policyConf) boardApiLevel(ctx android.ModuleContext) string {
+	if proptools.Bool(c.properties.Board_api_level_guard) {
+		return ctx.Config().VendorApiLevel()
+	}
+	// aribtrary value greater than any other vendor API levels
+	return "1000000"
+}
+
+=======
+func (c *policyConf) boardApiLevel(ctx android.ModuleContext) string {
+	level := proptools.StringDefault(c.properties.Board_api_level, "system")
+
+	if level == "system" {
+		// aribtrary value greater than any other vendor API levels
+		return "1000000"
+	} else if level == "vendor" {
+		return ctx.Config().VendorApiLevel()
+	} else {
+		return level
+	}
+
+}
+
+>>>>>>> BRANCH (3dd73c Add flag-guarding also to compat modules)
 func findPolicyConfOrder(name string) int {
 	for idx, pattern := range policyConfOrder {
 		// We could use regexp but it seems like an overkill
