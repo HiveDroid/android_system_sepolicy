@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d59b97fc_a3ce57cb",
+        "filename": "private/bert_collector.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1115498
+      },
+      "writtenOn": "2024-10-07T19:18:58Z",
+      "side": 1,
+      "message": "Should this just be simplified to the `r_dir_file(bert_collector, sysfs_firmware_acpi_tables)` macro? Generally I think it\u0027s best practice to add slighty-more-than-required permissions for readability sake for common cases like this as opposed to going for the exact set of perms required.",
+      "range": {
+        "startLine": 6,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 59
+      },
+      "revId": "9579376fc7df1d031f50525b167ab46350fa1c14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
