@@ -118,6 +118,30 @@
       },
       "revId": "8e0c765dc0ae40835f3a8107925d2bf78b144637",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "eafa91c8_40dd128b",
+        "filename": "treble_sepolicy_tests_for_release/Android.bp",
+        "patchSetId": 13
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1308036
+      },
+      "writtenOn": "2024-10-07T06:56:20Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8dacc5e1_d120210b",
+      "range": {
+        "startLine": 22,
+        "startChar": 0,
+        "endLine": 25,
+        "endChar": 34
+      },
+      "revId": "8e0c765dc0ae40835f3a8107925d2bf78b144637",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
