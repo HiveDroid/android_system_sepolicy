@@ -545,6 +545,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "0c47d023_5bd2e8ae",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1219061
+      },
+      "writtenOn": "2024-10-07T22:32:13Z",
+      "side": 1,
+      "message": "The type is defined in the pending CL: https://android-review.git.corp.google.com/c/device/google/cuttlefish/+/3180844. The CL is not merged yet.\n\nI don\u0027t know why it is unlabeled, sorry I have limited knowledge for selinux.",
+      "parentUuid": "b540ca86_c8bcc450",
+      "revId": "7659cb890432f76243254fcef333b9379340f7ad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "1d27397d_eb05ed0d",
         "filename": "public/file.te",
         "patchSetId": 2
