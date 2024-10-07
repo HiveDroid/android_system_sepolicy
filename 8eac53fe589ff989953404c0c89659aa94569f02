@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3ddff0ea_c3790e98",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 3255530
+      },
+      "writtenOn": "2024-10-07T18:07:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "13ca25ad_11fb465b",
+      "revId": "8eac53fe589ff989953404c0c89659aa94569f02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "cc893524_3e5c3265",
@@ -31,6 +49,30 @@
       "writtenOn": "2024-10-07T01:16:10Z",
       "side": 1,
       "message": "I think we should abandon the internal change (ag/29673877) and remove Merged-In tag here.",
+      "range": {
+        "startLine": 12,
+        "startChar": 0,
+        "endLine": 12,
+        "endChar": 52
+      },
+      "revId": "8eac53fe589ff989953404c0c89659aa94569f02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3a332e4b_0dc23cc0",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 3255530
+      },
+      "writtenOn": "2024-10-07T18:07:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cc893524_3e5c3265",
       "range": {
         "startLine": 12,
         "startChar": 0,
@@ -89,6 +131,24 @@
       "side": 1,
       "message": "\u003e This service is for Android W, if using starting_at_board_api, will the APIs get release? Do you know any context about this error? Thank you in advance!\n\nYes. Types and attributes guarded by `starting_at_board_api(202504, ...)` will be available to vendors since 25Q2.",
       "parentUuid": "d8983b54_638669a6",
+      "revId": "8eac53fe589ff989953404c0c89659aa94569f02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f8eb6840_d85641f5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3255530
+      },
+      "writtenOn": "2024-10-07T18:07:02Z",
+      "side": 1,
+      "message": "Got it, thanks!",
+      "parentUuid": "3c10d9e0_e83470f1",
       "revId": "8eac53fe589ff989953404c0c89659aa94569f02",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
