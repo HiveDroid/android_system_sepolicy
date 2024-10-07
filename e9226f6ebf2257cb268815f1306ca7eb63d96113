@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6d1d2f71_34e55dad",
+        "filename": "private/adbd_tradeinmode.te",
+        "patchSetId": 10
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-10-07T01:17:31Z",
+      "side": 1,
+      "message": "nit: I think coredomain can be added to line #2. \n\n```\ntype adbd_tradeinmode, domain, coredomain;\n```",
+      "range": {
+        "startLine": 3,
+        "startChar": 0,
+        "endLine": 3,
+        "endChar": 42
+      },
+      "revId": "e9226f6ebf2257cb268815f1306ca7eb63d96113",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
