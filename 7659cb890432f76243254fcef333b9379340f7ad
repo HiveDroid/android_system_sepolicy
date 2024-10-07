@@ -527,6 +527,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "b540ca86_c8bcc450",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-10-07T04:23:46Z",
+      "side": 1,
+      "message": "I don\u0027t see a type named `auto_ethernet_setup` in the git_main branch. Where is it?\n\n`tcontext\u003du:object_r:unlabeled:s0` is weird. Why is it unlabeled?",
+      "parentUuid": "9e7e5c1d_b3dcba8b",
+      "revId": "7659cb890432f76243254fcef333b9379340f7ad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "1d27397d_eb05ed0d",
         "filename": "public/file.te",
         "patchSetId": 2
