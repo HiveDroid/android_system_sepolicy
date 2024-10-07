@@ -3,6 +3,46 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "13ca25ad_11fb465b",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-10-07T01:16:10Z",
+      "side": 1,
+      "message": "context?",
+      "revId": "8eac53fe589ff989953404c0c89659aa94569f02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cc893524_3e5c3265",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-10-07T01:16:10Z",
+      "side": 1,
+      "message": "I think we should abandon the internal change (ag/29673877) and remove Merged-In tag here.",
+      "range": {
+        "startLine": 12,
+        "startChar": 0,
+        "endLine": 12,
+        "endChar": 52
+      },
+      "revId": "8eac53fe589ff989953404c0c89659aa94569f02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "d8983b54_638669a6",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 4
@@ -31,6 +71,24 @@
       "writtenOn": "2024-10-04T06:25:33Z",
       "side": 1,
       "message": "+Inseob for questions about `starting_at_board_api`",
+      "revId": "8eac53fe589ff989953404c0c89659aa94569f02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3c10d9e0_e83470f1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-10-07T01:16:10Z",
+      "side": 1,
+      "message": "\u003e This service is for Android W, if using starting_at_board_api, will the APIs get release? Do you know any context about this error? Thank you in advance!\n\nYes. Types and attributes guarded by `starting_at_board_api(202504, ...)` will be available to vendors since 25Q2.",
+      "parentUuid": "d8983b54_638669a6",
       "revId": "8eac53fe589ff989953404c0c89659aa94569f02",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
