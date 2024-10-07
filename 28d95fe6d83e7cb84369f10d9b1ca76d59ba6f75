@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "939dc1ce_a9f7fc8c",
+        "filename": "Android.bp",
+        "patchSetId": 21
+      },
+      "lineNbr": 1159,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-10-07T01:18:02Z",
+      "side": 1,
+      "message": "Add `(default, true, true): [],`?",
+      "range": {
+        "startLine": 1155,
+        "startChar": 0,
+        "endLine": 1159,
+        "endChar": 10
+      },
+      "revId": "28d95fe6d83e7cb84369f10d9b1ca76d59ba6f75",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
