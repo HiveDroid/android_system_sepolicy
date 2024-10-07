@@ -33,6 +33,24 @@
       "message": "Please also make sure there is a VTS test which verifies the file formats. We have to maintain this format for a long time (e.g. test JSON has only known fields of the right types).",
       "revId": "051406bedd55e2b80d8d89561a3bf9df9661dd98",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2f983b75_21725548",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1930620
+      },
+      "writtenOn": "2024-10-07T16:50:04Z",
+      "side": 1,
+      "message": "Yup, fields in both vendor and system are verified with these tests: https://cs.android.com/android/platform/superproject/main/+/main:system/core/libprocessgroup/profiles/",
+      "parentUuid": "44fa24f0_042c96ab",
+      "revId": "051406bedd55e2b80d8d89561a3bf9df9661dd98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
