@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "071fac4c_dfcd7906",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-10-08T01:18:04Z",
+      "side": 1,
+      "message": "add contexts please. it\u0027s hard to understand what \"fixed issues\" exactly means.",
+      "revId": "6a7c23a0a37e07b057d6f35bcecef2be4a2a913d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
