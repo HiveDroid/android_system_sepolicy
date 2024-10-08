@@ -118,7 +118,7 @@ func (m *macPermissionsModule) GenerateAndroidBuildActions(ctx android.ModuleCon
 	ctx.InstallFile(m.installPath, m.stem(), m.outputPath)
 }
 
-func (m *macPermissionsModule) AndroidMk() android.AndroidMkData {
+func (m *macPermissionsModule) AndroidMk(ctx android.ConfigurableEvaluatorContext) android.AndroidMkData {
 	return android.AndroidMkData{
 		Class:      "ETC",
 		OutputFile: android.OptionalPathForPath(m.outputPath),

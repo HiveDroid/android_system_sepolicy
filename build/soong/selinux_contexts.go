@@ -210,7 +210,7 @@ func (m *selinuxContextsModule) selinuxContextsHook(ctx android.LoadHookContext)
 	m.properties.Srcs = append(m.properties.Srcs, srcs...)
 }
 
-func (m *selinuxContextsModule) AndroidMk() android.AndroidMkData {
+func (m *selinuxContextsModule) AndroidMk(ctx android.ConfigurableEvaluatorContext) android.AndroidMkData {
 	nameSuffix := ""
 	if m.InRecovery() && !m.onlyInRecovery() {
 		nameSuffix = ".recovery"
