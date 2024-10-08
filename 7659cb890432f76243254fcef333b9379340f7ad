@@ -581,6 +581,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "287fe5d1_d748d6ab",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1219061
+      },
+      "writtenOn": "2024-10-08T01:13:34Z",
+      "side": 1,
+      "message": "The caller is definitely my network setup script. The only thing it does related to ns is the following two commands:\n\nip netns add auto_eth\nip link set eth1 netns auto_eth\n\nSo one of the command must be accessing /proc/self/ns",
+      "parentUuid": "e4345a6e_0603ba88",
+      "revId": "7659cb890432f76243254fcef333b9379340f7ad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "1d27397d_eb05ed0d",
         "filename": "public/file.te",
         "patchSetId": 2
