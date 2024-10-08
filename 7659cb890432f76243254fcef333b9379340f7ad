@@ -599,6 +599,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "3e91a450_cd754646",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-10-08T01:31:04Z",
+      "side": 1,
+      "message": "`ip netns add` does not seem to access /proc/self/ns as shown in [1]. It opens `/var/run/netns/\u003cname\u003e`. It then bind-mounts that on `/proc/self/ns` [2], but that doesn\u0027t seem to require `read` access to the directory.\n\n`ip link ... netns \u003cname\u003e` also seems to access `/var/run/netns/\u003cname\u003e` as shown [3]\n\n[1] https://cs.android.com/android/platform/superproject/main/+/main:external/iproute2/ip/ipnetns.c;drc\u003d98e23de97cff0e9f1b4f3e6fc52d3d861f2f52b1;l\u003d597\n\n[2] https://cs.android.com/android/platform/superproject/main/+/main:external/iproute2/ip/ipnetns.c;drc\u003d98e23de97cff0e9f1b4f3e6fc52d3d861f2f52b1;l\u003d661\n\n[3] https://cs.android.com/android/platform/superproject/main/+/main:external/iproute2/lib/namespace.c;drc\u003d98e23de97cff0e9f1b4f3e6fc52d3d861f2f52b1;l\u003d91",
+      "parentUuid": "287fe5d1_d748d6ab",
+      "revId": "7659cb890432f76243254fcef333b9379340f7ad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "1d27397d_eb05ed0d",
         "filename": "public/file.te",
         "patchSetId": 2
