@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a0b6f405_838ce8ff",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2024-10-08T22:42:59Z",
+      "side": 1,
+      "message": "The `shell.te` part of this change is non-controversial. I would recommend submitting that part of the change separately.\n\n`mlstrustedsubject` and `mlstrustedobject` relax MLS constraints, but do not inherently grant any new access. It should probably be submitted when the underlying policy which depends on it is submitted, after addressing reviewers concerns.",
+      "revId": "ced9fa4332b49290e0018efedc911e0aceb8ddc9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
