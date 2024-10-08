@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0cbf76f1_7eb95f43",
+        "filename": "private/property_contexts",
+        "patchSetId": 1
+      },
+      "lineNbr": 302,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-10-08T05:48:44Z",
+      "side": 1,
+      "message": "enum?",
+      "range": {
+        "startLine": 302,
+        "startChar": 78,
+        "endLine": 302,
+        "endChar": 84
+      },
+      "revId": "617eb366a2f48278f867e7d46a1b1980a8ad9f77",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3695083c_20e717ae",
+        "filename": "public/property.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 169,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-10-08T05:48:44Z",
+      "side": 1,
+      "message": "This will break -next builds. Please do one of these:\n\n1) move this to `private/property.te` (and revert `34.0.ignore.cil`, `202404.ignore.cil` changes)\n2) guard this type with `starting_at_board_api(202504, ...)` and then add ```until_board_api(202504, `system_vendor_config_prop(input_thread_priority_prop)\u0027)``` to `private/property.te`",
+      "range": {
+        "startLine": 169,
+        "startChar": 0,
+        "endLine": 169,
+        "endChar": 53
+      },
+      "revId": "617eb366a2f48278f867e7d46a1b1980a8ad9f77",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
