@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1b83d85d_9437e32d",
+        "filename": "private/su.te",
+        "patchSetId": 8
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 3255530
+      },
+      "writtenOn": "2024-10-08T23:30:12Z",
+      "side": 1,
+      "message": "Hi @inseob@google.com, I got the `attribute hal_mediaquality_client is not declared`on target `cf_x86_64_only_phone-next-userdebug`. I\u0027ve tried move hal_mediaquality.te from public to private, but got the same error. Do you know where should I declare this? Thank you!",
+      "range": {
+        "startLine": 109,
+        "startChar": 2,
+        "endLine": 109,
+        "endChar": 43
+      },
+      "revId": "b1d21f34acc2a3d7d72192f25221043d53255cb1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
