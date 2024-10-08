@@ -22,6 +22,30 @@
       },
       "revId": "9579376fc7df1d031f50525b167ab46350fa1c14",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3890f74d_58ecfb33",
+        "filename": "private/bert_collector.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1362721
+      },
+      "writtenOn": "2024-10-08T15:55:21Z",
+      "side": 1,
+      "message": "Makes sense. Done.",
+      "parentUuid": "d59b97fc_a3ce57cb",
+      "range": {
+        "startLine": 6,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 59
+      },
+      "revId": "9579376fc7df1d031f50525b167ab46350fa1c14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
