@@ -10,6 +10,7 @@
     fstype_prop
     binderfs_logs_transactions
     binderfs_logs_transaction_history
+    input_thread_priority_prop
     proc_cgroups
     ranging_service
     supervision_service
