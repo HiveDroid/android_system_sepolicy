@@ -298,6 +298,9 @@ persist.device_config.tethering_u_or_later_native.  u:object_r:device_config_tet
 # Prop indicates the apex that bundles input configuration files (*.idc,*.kl,*.kcm)
 input_device.config_file.apex    u:object_r:input_device_config_prop:s0 exact string
 
+# Prop that allows OEMs to select the input thread priority
+ro.input.input_thread_priority u:object_r:input_thread_priority_prop:s0 exact enum default real_time input_profile
+
 # Properties that is for staging
 next_boot.  u:object_r:next_boot_prop:s0
 
