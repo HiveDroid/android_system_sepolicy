@@ -563,6 +563,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "e4345a6e_0603ba88",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-10-08T01:09:54Z",
+      "side": 1,
+      "message": "Are you sure `ip netns add auto_eth` is accessing `/proc/self/ns`? https://man7.org/linux/man-pages/man8/ip-netns.8.html seems to be saying that it\u0027s not the case.",
+      "parentUuid": "0c47d023_5bd2e8ae",
+      "revId": "7659cb890432f76243254fcef333b9379340f7ad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "1d27397d_eb05ed0d",
         "filename": "public/file.te",
         "patchSetId": 2
