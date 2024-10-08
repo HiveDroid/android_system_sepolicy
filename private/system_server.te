@@ -528,6 +528,9 @@ r_dir_file(system_server, vendor_keychars_file)
 r_dir_file(system_server, vendor_idc_file)
 get_prop(system_server, input_device_config_prop)
 
+# Read the sysprop that controls input thread priority
+get_prop(system_server, input_thread_priority_prop)
+
 # Access /vendor/{app,framework,overlay}
 r_dir_file(system_server, vendor_app_file)
 r_dir_file(system_server, vendor_framework_file)
