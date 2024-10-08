@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8e1140bd_03db304c",
+        "filename": "treble_sepolicy_tests_for_release/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 387,
+      "author": {
+        "id": 1308036
+      },
+      "writtenOn": "2024-10-08T11:10:51Z",
+      "side": 1,
+      "message": "Add this condition to fix error on git_main on seahawk-next-userdebug:\n```\nWarning: Module \u0027car-ui-lib-proxyplugin\u0027 depends on non-existing optional_uses_libs \u0027com.android.oem.tokens\u0027\nWarning: Module \u0027PrebuiltBugle\u0027 depends on non-existing optional_uses_libs \u0027android.telephony.satellite\u0027\nerror: system/sepolicy/treble_sepolicy_tests_for_release/Android.bp:377:1: module \"202404_mapping.combined.cil\": module \"system_ext_202404.cil\" is not a SourceFileProducer or having valid output file for tag \"\"\nerror: system/sepolicy/treble_sepolicy_tests_for_release/Android.bp:377:1: module \"202404_mapping.combined.cil\": module \"system_ext_202404.ignore.cil\" is not a SourceFileProducer or having valid output file for tag \"\"\nerror: system/sepolicy/treble_sepolicy_tests_for_release/Android.bp:377:1: module \"202404_mapping.combined.cil\": module \"product_202404.cil\" is not a SourceFileProducer or having valid output file for tag \"\"\nerror: system/sepolicy/treble_sepolicy_tests_for_release/Android.bp:377:1: module \"202404_mapping.combined.cil\": module \"product_202404.ignore.cil\" is not a SourceFileProducer or having valid output file for tag \"\"\nfatal errors encountered\n```",
+      "range": {
+        "startLine": 387,
+        "startChar": 8,
+        "endLine": 387,
+        "endChar": 70
+      },
+      "revId": "0c9edb386740dfd24e06a8defeb6deae53788ade",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8600d375_54386cb1",
+        "filename": "treble_sepolicy_tests_for_release/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 398,
+      "author": {
+        "id": 1308036
+      },
+      "writtenOn": "2024-10-08T11:10:51Z",
+      "side": 1,
+      "message": "ditto",
+      "range": {
+        "startLine": 398,
+        "startChar": 8,
+        "endLine": 398,
+        "endChar": 70
+      },
+      "revId": "0c9edb386740dfd24e06a8defeb6deae53788ade",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
