@@ -617,6 +617,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "5a51cb19_b23c03f2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1219061
+      },
+      "writtenOn": "2024-10-08T01:40:10Z",
+      "side": 1,
+      "message": "I don\u0027t know the implementation but I did some experiments.\n\nComment out ip link set eth1 netns auto_eth, still see the selinux denial.\n\nComment out ip netns add auto_eth, no longer see the selinux denial.\n\nSo it seems that ip netns add is causing it.",
+      "parentUuid": "3e91a450_cd754646",
+      "revId": "7659cb890432f76243254fcef333b9379340f7ad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "1d27397d_eb05ed0d",
         "filename": "public/file.te",
         "patchSetId": 2
