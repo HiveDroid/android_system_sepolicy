@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "aec477c1_d02fbded",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1362721
+      },
+      "writtenOn": "2024-10-09T22:01:33Z",
+      "side": 1,
+      "message": "Related CL: https://android-review.git.corp.google.com/c/platform/system/core/+/3290391",
+      "revId": "92d3e2b22c9b1c31ac974b93a9363f9b3bedcf5d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
