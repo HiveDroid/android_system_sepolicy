@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f05af492_7ddf4416",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1308036
+      },
+      "writtenOn": "2024-10-09T10:01:21Z",
+      "side": 1,
+      "message": "Hi @inseob@google.com,\nPlease help review this for conversion of selinux_policy_system again. Thanks for your time.",
+      "revId": "0c9edb386740dfd24e06a8defeb6deae53788ade",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8e1140bd_03db304c",
@@ -24,6 +41,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "cbde34e1_73c0b2c0",
+        "filename": "treble_sepolicy_tests_for_release/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 387,
+      "author": {
+        "id": 1308036
+      },
+      "writtenOn": "2024-10-09T10:01:21Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8e1140bd_03db304c",
+      "range": {
+        "startLine": 387,
+        "startChar": 8,
+        "endLine": 387,
+        "endChar": 70
+      },
+      "revId": "0c9edb386740dfd24e06a8defeb6deae53788ade",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8600d375_54386cb1",
@@ -37,6 +78,30 @@
       "writtenOn": "2024-10-08T11:10:51Z",
       "side": 1,
       "message": "ditto",
+      "range": {
+        "startLine": 398,
+        "startChar": 8,
+        "endLine": 398,
+        "endChar": 70
+      },
+      "revId": "0c9edb386740dfd24e06a8defeb6deae53788ade",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c05a94d4_8b7d4f5f",
+        "filename": "treble_sepolicy_tests_for_release/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 398,
+      "author": {
+        "id": 1308036
+      },
+      "writtenOn": "2024-10-09T10:01:21Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8600d375_54386cb1",
       "range": {
         "startLine": 398,
         "startChar": 8,
