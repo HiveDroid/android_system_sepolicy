@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6895a9ec_f1644867",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1836235
+      },
+      "writtenOn": "2024-10-09T06:08:25Z",
+      "side": 1,
+      "message": "Added a related question in b/186868271#comment9 (which looks to be the bug that originally covered this area)",
+      "revId": "831c933b66bc511085f9de410f041f8f89901563",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
