@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "392fe81e_ee38a891",
+        "filename": "private/property_contexts",
+        "patchSetId": 3
+      },
+      "lineNbr": 302,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-10-10T01:43:16Z",
+      "side": 1,
+      "message": "super nit; how about `input_thread.priority`? this way, we can add other properties to the common subgroup `input_thread`",
+      "range": {
+        "startLine": 302,
+        "startChar": 9,
+        "endLine": 302,
+        "endChar": 30
+      },
+      "revId": "afac0b72737bd205319c96deeb51684ed3d92233",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "85600a54_17ed303e",
+        "filename": "private/property_contexts",
+        "patchSetId": 3
+      },
+      "lineNbr": 302,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-10-10T01:43:16Z",
+      "side": 1,
+      "message": "can you confirm that we really need `ro.`? this seems like we may want to change this runtime.",
+      "range": {
+        "startLine": 302,
+        "startChar": 0,
+        "endLine": 302,
+        "endChar": 3
+      },
+      "revId": "afac0b72737bd205319c96deeb51684ed3d92233",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
