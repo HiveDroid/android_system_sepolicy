@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c1f0f8dd_947c0cca",
+        "filename": "private/compat/202404/202404.ignore.cil",
+        "patchSetId": 10
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 3255530
+      },
+      "writtenOn": "2024-10-10T23:54:51Z",
+      "side": 1,
+      "message": "Hi @smoreland@google.com, should we delete this too since it\u0027s for HIDL?",
+      "range": {
+        "startLine": 22,
+        "startChar": 4,
+        "endLine": 22,
+        "endChar": 30
+      },
+      "revId": "f81fb1931b1373110be2d02f3ca68954246cfa41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5bf37e69_57169fba",
+        "filename": "private/hal_mediaquality.te",
+        "patchSetId": 10
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 3255530
+      },
+      "writtenOn": "2024-10-10T23:54:51Z",
+      "side": 1,
+      "message": "Hi @smoreland@google.com, the error went away on target `cf_x86_64_only_phone-next-userdebug` after guarding this and private/system_server.te and private/su.te. I think this targets\u0027 configuration require to guard with the macro?",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 28
+      },
+      "revId": "f81fb1931b1373110be2d02f3ca68954246cfa41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
