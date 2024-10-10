@@ -3,6 +3,52 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "47ad1112_9f1d00e8",
+        "filename": "private/compat/34.0/34.0.ignore.cil",
+        "patchSetId": 8
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-10-10T21:25:04Z",
+      "side": 1,
+      "message": "delete",
+      "range": {
+        "startLine": 22,
+        "startChar": 0,
+        "endLine": 22,
+        "endChar": 30
+      },
+      "revId": "b1d21f34acc2a3d7d72192f25221043d53255cb1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d2575377_be057877",
+        "filename": "private/hwservice_contexts",
+        "patchSetId": 8
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-10-10T21:25:04Z",
+      "side": 1,
+      "message": "delete (it\u0027s for HIDL)",
+      "range": {
+        "startLine": 50,
+        "startChar": 0,
+        "endLine": 50,
+        "endChar": 104
+      },
+      "revId": "b1d21f34acc2a3d7d72192f25221043d53255cb1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "1b83d85d_9437e32d",
         "filename": "private/su.te",
         "patchSetId": 8
@@ -19,6 +65,93 @@
         "startChar": 2,
         "endLine": 109,
         "endChar": 43
+      },
+      "revId": "b1d21f34acc2a3d7d72192f25221043d53255cb1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3a7b2aa4_be273934",
+        "filename": "private/su.te",
+        "patchSetId": 8
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-10-10T21:25:04Z",
+      "side": 1,
+      "message": "You may need `starting_at_board_api(202504` as well here",
+      "parentUuid": "1b83d85d_9437e32d",
+      "range": {
+        "startLine": 109,
+        "startChar": 2,
+        "endLine": 109,
+        "endChar": 43
+      },
+      "revId": "b1d21f34acc2a3d7d72192f25221043d53255cb1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2dda155e_89ffab8a",
+        "filename": "public/hal_mediaquality.te",
+        "patchSetId": 8
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-10-10T21:25:04Z",
+      "side": 1,
+      "message": "could this be in private/hal_mediaquality.te? then it should also not need the starting_at_board_api macro",
+      "revId": "b1d21f34acc2a3d7d72192f25221043d53255cb1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7a1ca9ea_d83cf681",
+        "filename": "public/hal_mediaquality.te",
+        "patchSetId": 8
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-10-10T21:25:04Z",
+      "side": 1,
+      "message": "delete, HIDL only",
+      "range": {
+        "startLine": 5,
+        "startChar": 0,
+        "endLine": 5,
+        "endChar": 73
+      },
+      "revId": "b1d21f34acc2a3d7d72192f25221043d53255cb1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e58ed0be_d292a0c5",
+        "filename": "vendor/hal_mediaquality_default.te",
+        "patchSetId": 8
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-10-10T21:25:04Z",
+      "side": 1,
+      "message": "is this needed here? All new vendor sepolicy should be built at the newest API level, so this should never be false",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 21
       },
       "revId": "b1d21f34acc2a3d7d72192f25221043d53255cb1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
