@@ -251,6 +251,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "ec3e83a2_d2feedad",
+        "filename": "private/wifi_mainline_supplicant.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-10-10T05:15:25Z",
+      "side": 1,
+      "message": "Yes, I believe so. Note that this suggestion is non-blocking and you can do it as follow up work if you\u0027d prefer. If you go that route, please file a bug and cc me.",
+      "parentUuid": "ed5849b7_020af94a",
+      "range": {
+        "startLine": 9,
+        "startChar": 70,
+        "endLine": 9,
+        "endChar": 76
+      },
+      "revId": "aedb273030df81fbe9c61b8a499672a93e630a2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "6cd3ee6b_f5c9632d",
         "filename": "private/wifi_mainline_supplicant.te",
         "patchSetId": 3
@@ -428,6 +452,30 @@
       "side": 1,
       "message": "No, there\u0027s no Selinux denials. I\u0027m only seeing the error code when we try to create the directory [here](https://source.corp.google.com/h/googleplex-android/platform/superproject/main/+/main:external/wpa_supplicant_8/wpa_supplicant/ctrl_iface_unix.c;l\u003d537).",
       "parentUuid": "99966a8f_5f214727",
+      "range": {
+        "startLine": 13,
+        "startChar": 39,
+        "endLine": 13,
+        "endChar": 74
+      },
+      "revId": "aedb273030df81fbe9c61b8a499672a93e630a2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0a6a8891_e1faa777",
+        "filename": "private/wifi_mainline_supplicant.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-10-10T05:15:25Z",
+      "side": 1,
+      "message": "Ah ha! That explains it.\n\nYou\u0027ll need init to create this file in a .rc file.\n\ne.g. https://cs.android.com/android/platform/superproject/+/android14-qpr3-release:system/core/rootdir/init.rc;l\u003d817?q\u003dinit.rc",
+      "parentUuid": "69ab6a3b_1970848a",
       "range": {
         "startLine": 13,
         "startChar": 39,
