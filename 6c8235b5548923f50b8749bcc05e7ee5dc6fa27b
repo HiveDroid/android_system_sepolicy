@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "92a2c713_f0fca02f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 9
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3679082
+      },
+      "writtenOn": "2024-10-10T23:40:52Z",
+      "side": 1,
+      "message": "ALEX DIVKOVIC \n15.05.1975-3859\n3291941: Sepolicy rules for initial media quality framework. | https://android-review.googlesource.com/c/platform/system/sepolicy/+/3291941",
+      "revId": "6c8235b5548923f50b8749bcc05e7ee5dc6fa27b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
