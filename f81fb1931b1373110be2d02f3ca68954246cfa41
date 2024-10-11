@@ -62,6 +62,30 @@
       },
       "revId": "f81fb1931b1373110be2d02f3ca68954246cfa41",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "19bd70f4_99817779",
+        "filename": "private/hal_mediaquality.te",
+        "patchSetId": 10
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 3255530
+      },
+      "writtenOn": "2024-10-11T09:25:19Z",
+      "side": 1,
+      "message": "I think needs to guard all private/public/vendor to avoid the error from `cf_x86_64_only_phone-next-userdebug`.",
+      "parentUuid": "5bf37e69_57169fba",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 28
+      },
+      "revId": "f81fb1931b1373110be2d02f3ca68954246cfa41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
