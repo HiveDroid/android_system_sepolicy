@@ -22,6 +22,30 @@
       },
       "revId": "e9226f6ebf2257cb268815f1306ca7eb63d96113",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e7287606_de8d0ca1",
+        "filename": "private/adbd_tradeinmode.te",
+        "patchSetId": 10
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1290458
+      },
+      "writtenOn": "2024-10-11T17:37:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6d1d2f71_34e55dad",
+      "range": {
+        "startLine": 3,
+        "startChar": 0,
+        "endLine": 3,
+        "endChar": 42
+      },
+      "revId": "e9226f6ebf2257cb268815f1306ca7eb63d96113",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
