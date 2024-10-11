@@ -1,2 +1,3 @@
 type hostapd_data_file, file_type, data_file_type;
 type wpa_data_file, file_type, data_file_type;
+type vendor_dump_f2fs_exec, vendor_file_type, exec_type, file_type;
