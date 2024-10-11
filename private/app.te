@@ -223,7 +223,7 @@ userdebug_or_eng(`
 
 # Notify shell and adbd of death when spawned via runas for ndk-gdb.
 allow appdomain shell:process sigchld;
-allow appdomain adbd:process sigchld;
+allow appdomain adbd_common:process sigchld;
 
 # child shell or gdbserver pty access for runas.
 allow appdomain devpts:chr_file { getattr read write ioctl };
@@ -494,9 +494,9 @@ get_prop(appdomain, high_barometer_quality_prop)
 
 # Connect to adbd and use a socket transferred from it.
 # This is used for e.g. adb backup/restore.
-allow appdomain adbd:unix_stream_socket connectto;
-allow appdomain adbd:fd use;
-allow appdomain adbd:unix_stream_socket { getattr getopt ioctl read write shutdown };
+allow appdomain adbd_common:unix_stream_socket connectto;
+allow appdomain adbd_common:fd use;
+allow appdomain adbd_common:unix_stream_socket { getattr getopt ioctl read write shutdown };
 
 allow appdomain cache_file:dir getattr;
 
