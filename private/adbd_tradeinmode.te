@@ -4,6 +4,9 @@ type adbd_tradeinmode, domain, coredomain;
 # Create and use network sockets.
 net_domain(adbd_tradeinmode)
 
+# Run /system/bin/tradeinmode
+domain_auto_trans(adbd_tradeinmode, tradeinmode_exec, tradeinmode)
+
 # Baseline rules to make adbd work after setcon().
 allow adbd_tradeinmode adbd:unix_stream_socket {
     rw_socket_perms_no_ioctl
@@ -21,3 +24,7 @@ set_prop(adbd_tradeinmode, ffs_control_prop)
 
 # Allow "adb root" out of TIM for testing.
 userdebug_or_eng(`set_prop(adbd_tradeinmode, shell_prop)')
+
+# Allow running the tradeinmode wrapper around am/content.
+allow adbd_tradeinmode tradeinmode_exec:file rx_file_perms;
+allow adbd_tradeinmode tradeinmode:process signal;
