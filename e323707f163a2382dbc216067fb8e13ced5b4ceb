@@ -3,6 +3,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "0a7d27f2_81fa0807",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-10-11T21:19:20Z",
+      "side": 1,
+      "message": "please make sure this doesn\u0027t break existing devices (e.g. I think we\u0027ll need `allow copy_efs_files_to_data vendor_dump_f2fs_exec:file rx_file_perms` or similar to avoid breaking it).\n\nPlease also check you can still `adb shell dump.f2fs ...` and that will work.\n\nI\u0027m not sure if anything else uses dump.f2fs as well, that could possible need a change.",
+      "range": {
+        "startLine": 12,
+        "startChar": 0,
+        "endLine": 12,
+        "endChar": 17
+      },
+      "revId": "e323707f163a2382dbc216067fb8e13ced5b4ceb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "59479609_c64e29af",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 1
@@ -14,6 +37,24 @@
       "writtenOn": "2024-10-11T20:55:51Z",
       "side": 1,
       "message": "I am seeing denials for fsck.f2fs tool as well\n\n```\n[   49.681620][  T446] type\u003d1400 audit(1728679671.960:7): avc:  denied  { execute_no_trans } for  comm\u003d\"copy_efs_files_\" path\u003d\"/vendor/bin/fsck.f2fs\" dev\u003d\"dm-10\" ino\u003d134 scontext\u003du:r:copy_efs_files_to_data:s0 tcontext\u003du:object_r:vendor_file:s0 tclass\u003dfile permissive\u003d0\n```\nI think this needs separate type too but is this a generic tool which is widely used? @zhangkelvin@google.com",
+      "revId": "e323707f163a2382dbc216067fb8e13ced5b4ceb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a968d050_5a9d5132",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-10-11T21:19:20Z",
+      "side": 1,
+      "message": "s/vendor_dump_f2fs_exec/vendor_f2fs_tools_exec/g\n\nand use it for both. It\u0027s fine to have one type for two files.",
+      "parentUuid": "59479609_c64e29af",
       "revId": "e323707f163a2382dbc216067fb8e13ced5b4ceb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
