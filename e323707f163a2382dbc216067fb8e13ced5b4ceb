@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "59479609_c64e29af",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1956258
+      },
+      "writtenOn": "2024-10-11T20:55:51Z",
+      "side": 1,
+      "message": "I am seeing denials for fsck.f2fs tool as well\n\n```\n[   49.681620][  T446] type\u003d1400 audit(1728679671.960:7): avc:  denied  { execute_no_trans } for  comm\u003d\"copy_efs_files_\" path\u003d\"/vendor/bin/fsck.f2fs\" dev\u003d\"dm-10\" ino\u003d134 scontext\u003du:r:copy_efs_files_to_data:s0 tcontext\u003du:object_r:vendor_file:s0 tclass\u003dfile permissive\u003d0\n```\nI think this needs separate type too but is this a generic tool which is widely used? @zhangkelvin@google.com",
+      "revId": "e323707f163a2382dbc216067fb8e13ced5b4ceb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
