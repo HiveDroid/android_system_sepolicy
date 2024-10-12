@@ -40,6 +40,30 @@
       ],
       "revId": "94e00e3d0cde28753b3b76a7722d30c948e3500d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "695cb1ff_e8f7b9c8",
+        "filename": "build/soong/service_fuzzer_bindings.go",
+        "patchSetId": 2
+      },
+      "lineNbr": 476,
+      "author": {
+        "id": 1290458
+      },
+      "writtenOn": "2024-10-12T01:58:26Z",
+      "side": 1,
+      "message": "This is in system_server (so Java). It only has two calls (\"start\" and \"enter\") and neither take any parameters. So, it seemed like an unlikely candidate for fuzzing to me.\n\nCL is here: https://googleplex-android-review.git.corp.google.com/c/platform/frameworks/base/+/27518745",
+      "parentUuid": "42572517_429f0767",
+      "range": {
+        "startLine": 476,
+        "startChar": 0,
+        "endLine": 476,
+        "endChar": 64
+      },
+      "revId": "94e00e3d0cde28753b3b76a7722d30c948e3500d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
