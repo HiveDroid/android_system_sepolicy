@@ -50,6 +50,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "098b0810_9505ec03",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-10-12T00:24:29Z",
+      "side": 1,
+      "message": "Even if it\u0027s moved there, it would still break other usage of fsck.f2fs on that device.\n\nWe should try to land it here, or if it does turn out to be many issues, push back on Wilson\u0027s comment when we meet. It\u0027s not too overly permissive a setting.\n\nI\u0027m also curious if Inseob has seen this case more or has a suggestion? What to do when a domain needs to exec /vendor/bin/foo or /system/bin/bar. I thought it would generally work tbh.",
+      "parentUuid": "fd3cdff4_2133f5d6",
+      "range": {
+        "startLine": 12,
+        "startChar": 0,
+        "endLine": 12,
+        "endChar": 17
+      },
+      "revId": "e323707f163a2382dbc216067fb8e13ced5b4ceb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "59479609_c64e29af",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 1
