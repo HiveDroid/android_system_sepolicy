@@ -1,0 +1,45 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "42572517_429f0767",
+        "filename": "build/soong/service_fuzzer_bindings.go",
+        "patchSetId": 2
+      },
+      "lineNbr": 476,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-10-12T00:17:56Z",
+      "side": 1,
+      "message": "where is this service written? We do fuzzers for all new C++ services, can help with this bit as well, but should have a bug",
+      "range": {
+        "startLine": 476,
+        "startChar": 0,
+        "endLine": 476,
+        "endChar": 64
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "9abec9cd_83d6edf7",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "build/soong/service_fuzzer_bindings.go",
+              "range": {
+                "startLine": 476,
+                "startChar": 0,
+                "endLine": 477,
+                "endChar": 0
+              },
+              "replacement": "\t\t\"tradeinmode\":                            []string{\"tradeinmode_service_fuzzer\"},\n"
+            }
+          ]
+        }
+      ],
+      "revId": "94e00e3d0cde28753b3b76a7722d30c948e3500d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
