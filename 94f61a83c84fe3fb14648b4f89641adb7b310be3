@@ -94,6 +94,30 @@
       },
       "revId": "94f61a83c84fe3fb14648b4f89641adb7b310be3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1abca3c1_2ea0e188",
+        "filename": "Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 1180,
+      "author": {
+        "id": 1308036
+      },
+      "writtenOn": "2024-10-14T09:54:08Z",
+      "side": 1,
+      "message": "Thanks @nelsonli@google.com.\n\n@inseob@google.com, Patchset 6 can trigger selinux_policy by m in my local.(the older patchset cannot)",
+      "parentUuid": "1caead73_fdd7ba7d",
+      "range": {
+        "startLine": 1175,
+        "startChar": 0,
+        "endLine": 1180,
+        "endChar": 6
+      },
+      "revId": "94f61a83c84fe3fb14648b4f89641adb7b310be3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
