@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0c802459_27116ee6",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1115498
+      },
+      "writtenOn": "2024-10-14T01:35:21Z",
+      "side": 1,
+      "message": "I\u0027m probably just missing context, but why is a service being kicked off by a boolean system property instead of just called through service manager?",
+      "range": {
+        "startLine": 9,
+        "startChar": 55,
+        "endLine": 10,
+        "endChar": 56
+      },
+      "revId": "603bfdc80a35960ad279758123337d8fd1c7e785",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
