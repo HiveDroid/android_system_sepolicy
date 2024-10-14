@@ -22,6 +22,30 @@
       },
       "revId": "603bfdc80a35960ad279758123337d8fd1c7e785",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5c3f9f93_c8a6ab37",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1362721
+      },
+      "writtenOn": "2024-10-14T16:04:24Z",
+      "side": 1,
+      "message": "I\u0027m following the pattern used by demsgd. The boolean is always set at boot by an init.rc script. This is the primary flow. The property can also be used to start the service for testing or from another service. It\u0027s not strictly required today, but it seemed like a good pattern.",
+      "parentUuid": "0c802459_27116ee6",
+      "range": {
+        "startLine": 9,
+        "startChar": 55,
+        "endLine": 10,
+        "endChar": 56
+      },
+      "revId": "603bfdc80a35960ad279758123337d8fd1c7e785",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
