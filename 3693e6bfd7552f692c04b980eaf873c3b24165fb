@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "480ca795_c2e98459",
+        "filename": "private/system_server.te",
+        "patchSetId": 4
+      },
+      "lineNbr": 1681,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-10-14T00:42:23Z",
+      "side": 1,
+      "message": "no_rw_file_perms instead?",
+      "range": {
+        "startLine": 1681,
+        "startChar": 74,
+        "endLine": 1681,
+        "endChar": 87
+      },
+      "revId": "3693e6bfd7552f692c04b980eaf873c3b24165fb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
