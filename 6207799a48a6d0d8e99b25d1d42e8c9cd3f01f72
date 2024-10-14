@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "43d98b38_e00d0157",
+        "filename": "private/vmlauncher_app.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-10-14T08:13:22Z",
+      "side": 1,
+      "message": "`set_prop` includes `get_prop`. You can remove this line.",
+      "range": {
+        "startLine": 30,
+        "startChar": 0,
+        "endLine": 30,
+        "endChar": 37
+      },
+      "revId": "6207799a48a6d0d8e99b25d1d42e8c9cd3f01f72",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
