@@ -1,0 +1,211 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9c7a35e2_28ed6904",
+        "filename": "private/adbd.te",
+        "patchSetId": 11
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-10-14T10:19:25Z",
+      "side": 1,
+      "message": "Why do a dynamic transition instead of having init start it in the right domain? We generally discourage dynamic transitions because it can be fragile based on whatever objects adbd was using when triggering the transition. It would be much cleaner to have init kill adbd and restart it in the right domain..",
+      "range": {
+        "startLine": 10,
+        "startChar": 0,
+        "endLine": 13,
+        "endChar": 0
+      },
+      "revId": "2d59f9072a0ac132606586b0e5318da100bc4d95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f1dbd7fb_2d0351b2",
+        "filename": "private/adbd_common.te",
+        "patchSetId": 11
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-10-14T10:19:25Z",
+      "side": 1,
+      "message": "Why do this instead of assigning an attribute to adbd_common?",
+      "range": {
+        "startLine": 4,
+        "startChar": 0,
+        "endLine": 4,
+        "endChar": 50
+      },
+      "revId": "2d59f9072a0ac132606586b0e5318da100bc4d95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d43ce5d5_6f80cadb",
+        "filename": "private/adbd_common.te",
+        "patchSetId": 11
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-10-14T10:19:25Z",
+      "side": 1,
+      "message": "Why should tradein mode have access to VMs?\n\nSimilar questions for the other permissions being granted. Some of the, (e.g. access to the serial number) make sense. But the others are less clear, like access to /data/local/tmp.",
+      "range": {
+        "startLine": 14,
+        "startChar": 0,
+        "endLine": 14,
+        "endChar": 83
+      },
+      "revId": "2d59f9072a0ac132606586b0e5318da100bc4d95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9db85fc4_e8f0a608",
+        "filename": "private/adbd_tradeinmode.te",
+        "patchSetId": 11
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-10-14T10:19:25Z",
+      "side": 1,
+      "message": "I don\u0027t understand what this means, or why it would allow adb root.",
+      "range": {
+        "startLine": 22,
+        "startChar": 0,
+        "endLine": 22,
+        "endChar": 42
+      },
+      "revId": "2d59f9072a0ac132606586b0e5318da100bc4d95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7a7df4aa_6d70c924",
+        "filename": "private/app.te",
+        "patchSetId": 11
+      },
+      "lineNbr": 226,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-10-14T10:19:25Z",
+      "side": 1,
+      "message": "tradein-mode shouldn\u0027t be doing anything with runas, right?",
+      "range": {
+        "startLine": 226,
+        "startChar": 0,
+        "endLine": 226,
+        "endChar": 44
+      },
+      "revId": "2d59f9072a0ac132606586b0e5318da100bc4d95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bf131e50_55cfc387",
+        "filename": "private/app.te",
+        "patchSetId": 11
+      },
+      "lineNbr": 499,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-10-14T10:19:25Z",
+      "side": 1,
+      "message": "Isn\u0027t this for debugging debuggable apps? Why would that be needed for tradein mode?",
+      "range": {
+        "startLine": 497,
+        "startChar": 0,
+        "endLine": 499,
+        "endChar": 92
+      },
+      "revId": "2d59f9072a0ac132606586b0e5318da100bc4d95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9443161f_f7816471",
+        "filename": "private/coredomain.te",
+        "patchSetId": 11
+      },
+      "lineNbr": 223,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-10-14T10:19:25Z",
+      "side": 1,
+      "message": "Why is this needed?",
+      "range": {
+        "startLine": 223,
+        "startChar": 5,
+        "endLine": 223,
+        "endChar": 21
+      },
+      "revId": "2d59f9072a0ac132606586b0e5318da100bc4d95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "29df3913_627ef69e",
+        "filename": "private/domain.te",
+        "patchSetId": 11
+      },
+      "lineNbr": 2159,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-10-14T10:19:25Z",
+      "side": 1,
+      "message": "why is this needed? Same question for the rest of these.",
+      "range": {
+        "startLine": 2159,
+        "startChar": 3,
+        "endLine": 2159,
+        "endChar": 19
+      },
+      "revId": "2d59f9072a0ac132606586b0e5318da100bc4d95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9c5032cb_6525cd37",
+        "filename": "private/system_server.te",
+        "patchSetId": 11
+      },
+      "lineNbr": 1139,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-10-14T10:19:25Z",
+      "side": 1,
+      "message": "Is this necessary?",
+      "range": {
+        "startLine": 1137,
+        "startChar": 0,
+        "endLine": 1139,
+        "endChar": 95
+      },
+      "revId": "2d59f9072a0ac132606586b0e5318da100bc4d95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
