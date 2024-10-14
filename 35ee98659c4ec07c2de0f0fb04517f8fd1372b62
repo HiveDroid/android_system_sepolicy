@@ -116,6 +116,30 @@
       },
       "revId": "35ee98659c4ec07c2de0f0fb04517f8fd1372b62",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "117f78fe_288dae90",
+        "filename": "private/tradeinmode.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1115498
+      },
+      "writtenOn": "2024-10-14T02:26:19Z",
+      "side": 1,
+      "message": "To expedite this, it would probably be easiest to run `adb shell setenforce 0` to disable SELinux, then just grep for all the `tradeinmode` avc denials and add that set as appropriate.",
+      "parentUuid": "9e19b7ab_3d5e0a54",
+      "range": {
+        "startLine": 5,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 23
+      },
+      "revId": "35ee98659c4ec07c2de0f0fb04517f8fd1372b62",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
