@@ -46,6 +46,30 @@
       },
       "revId": "49c0ca7514c3538ccd60723ddcc9a365b7a30e10",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ff5c65dd_671230fb",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1981530
+      },
+      "writtenOn": "2024-10-14T17:37:02Z",
+      "side": 1,
+      "message": "Thanks for these changes--spinning up a build to try this right now.",
+      "parentUuid": "a0f40d0b_2d177903",
+      "range": {
+        "startLine": 41,
+        "startChar": 0,
+        "endLine": 41,
+        "endChar": 53
+      },
+      "revId": "49c0ca7514c3538ccd60723ddcc9a365b7a30e10",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
