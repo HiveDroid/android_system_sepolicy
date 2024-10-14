@@ -3,6 +3,52 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "d895484e_b9c1f2de",
+        "filename": "private/adbd_tradeinmode.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-10-14T00:52:12Z",
+      "side": 1,
+      "message": "this must have been allowed by the domain_auto_trans rule above.",
+      "range": {
+        "startLine": 29,
+        "startChar": 0,
+        "endLine": 29,
+        "endChar": 59
+      },
+      "revId": "35ee98659c4ec07c2de0f0fb04517f8fd1372b62",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cf12f1c1_fcf63a7f",
+        "filename": "private/adbd_tradeinmode.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-10-14T00:52:12Z",
+      "side": 1,
+      "message": "can you explain why you need this?",
+      "range": {
+        "startLine": 30,
+        "startChar": 0,
+        "endLine": 30,
+        "endChar": 50
+      },
+      "revId": "35ee98659c4ec07c2de0f0fb04517f8fd1372b62",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "56a22ef0_7aae51eb",
         "filename": "private/tradeinmode.te",
         "patchSetId": 1
@@ -38,6 +84,30 @@
       "side": 1,
       "message": "The reason is that the adb team didn\u0027t want us to have full shell in trade-in mode. So, we carved out an extremely limited version of \"shell\", which includes the app_domain line. We couldn\u0027t seem to run \"am\" in our own context without that.",
       "parentUuid": "56a22ef0_7aae51eb",
+      "range": {
+        "startLine": 5,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 23
+      },
+      "revId": "35ee98659c4ec07c2de0f0fb04517f8fd1372b62",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9e19b7ab_3d5e0a54",
+        "filename": "private/tradeinmode.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-10-14T00:52:12Z",
+      "side": 1,
+      "message": "what selinux errors do you see without this line? \n\nI am fine with having this if it unblocks you but would like to fix that before the final release.",
+      "parentUuid": "693bc15a_e029af0b",
       "range": {
         "startLine": 5,
         "startChar": 0,
