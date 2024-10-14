@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e9f0293d_3492808f",
+        "filename": "private/shell.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 491,
+      "author": {
+        "id": 1019013
+      },
+      "writtenOn": "2024-10-14T07:22:14Z",
+      "side": 1,
+      "message": "`outputIsNotRedirectedToLogcatIfNotDebuggable()` checks the result of `setSystemProperties()` and skip the test if it fails.\n\nCould you check whether `setSystemProperties()` returns error when it fails to set a certain sysprop? The test should pass on user build, so if this CL fixes the issue on userdebug build, then test also need extra code for user build.",
+      "range": {
+        "startLine": 491,
+        "startChar": 0,
+        "endLine": 491,
+        "endChar": 63
+      },
+      "revId": "f08ad79dc0d32b2c38617bd7df7aa83a71ed73a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
