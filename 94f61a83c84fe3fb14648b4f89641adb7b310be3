@@ -46,6 +46,30 @@
       },
       "revId": "94f61a83c84fe3fb14648b4f89641adb7b310be3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fefc1ce6_f569219e",
+        "filename": "Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 1180,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-10-14T04:12:50Z",
+      "side": 1,
+      "message": "`m selinux_policy` definitely works but I wonder if `m` triggers `selinux_policy` or not.",
+      "parentUuid": "cd67b8c2_59d34393",
+      "range": {
+        "startLine": 1175,
+        "startChar": 0,
+        "endLine": 1180,
+        "endChar": 6
+      },
+      "revId": "94f61a83c84fe3fb14648b4f89641adb7b310be3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
