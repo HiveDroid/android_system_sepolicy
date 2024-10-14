@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "36429088_73aca1dc",
+        "filename": "private/adbd.te",
+        "patchSetId": 11
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1290458
+      },
+      "writtenOn": "2024-10-14T19:06:40Z",
+      "side": 1,
+      "message": "Can\u0027t do this without defining a new service entry and file, the former of which we really do not want to do. This is pretty clean as-is, adb already calls setcon(), and the change is pretty minimal.",
+      "parentUuid": "9c7a35e2_28ed6904",
+      "range": {
+        "startLine": 10,
+        "startChar": 0,
+        "endLine": 13,
+        "endChar": 0
+      },
+      "revId": "2d59f9072a0ac132606586b0e5318da100bc4d95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f1dbd7fb_2d0351b2",
@@ -37,6 +61,30 @@
       "writtenOn": "2024-10-14T10:19:25Z",
       "side": 1,
       "message": "Why do this instead of assigning an attribute to adbd_common?",
+      "range": {
+        "startLine": 4,
+        "startChar": 0,
+        "endLine": 4,
+        "endChar": 50
+      },
+      "revId": "2d59f9072a0ac132606586b0e5318da100bc4d95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c2abd391_aa91c377",
+        "filename": "private/adbd_common.te",
+        "patchSetId": 11
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1290458
+      },
+      "writtenOn": "2024-10-14T19:06:40Z",
+      "side": 1,
+      "message": "This was answered earlier in this CL. adbd is a public type and modifying it under trunk stable rules is extremely painful.",
+      "parentUuid": "f1dbd7fb_2d0351b2",
       "range": {
         "startLine": 4,
         "startChar": 0,
@@ -70,6 +118,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d1a508b8_e9f48def",
+        "filename": "private/adbd_common.te",
+        "patchSetId": 11
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1290458
+      },
+      "writtenOn": "2024-10-14T19:06:40Z",
+      "side": 1,
+      "message": "This is needed for Cuttlefish.",
+      "parentUuid": "d43ce5d5_6f80cadb",
+      "range": {
+        "startLine": 14,
+        "startChar": 0,
+        "endLine": 14,
+        "endChar": 83
+      },
+      "revId": "2d59f9072a0ac132606586b0e5318da100bc4d95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9db85fc4_e8f0a608",
@@ -83,6 +155,30 @@
       "writtenOn": "2024-10-14T10:19:25Z",
       "side": 1,
       "message": "I don\u0027t understand what this means, or why it would allow adb root.",
+      "range": {
+        "startLine": 22,
+        "startChar": 0,
+        "endLine": 22,
+        "endChar": 42
+      },
+      "revId": "2d59f9072a0ac132606586b0e5318da100bc4d95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "29756487_0aa426e6",
+        "filename": "private/adbd_tradeinmode.te",
+        "patchSetId": 11
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1290458
+      },
+      "writtenOn": "2024-10-14T19:06:40Z",
+      "side": 1,
+      "message": "We use the following sequence for testing on userdebug:\n\n    adb shell setprop persist.adb.tradeinmode 1\n    adb unroot\n    [run tests]\n    adb root\n\nIf we don\u0027t allow the last line, we can\u0027t do automated tests.",
+      "parentUuid": "9db85fc4_e8f0a608",
       "range": {
         "startLine": 22,
         "startChar": 0,
