@@ -488,6 +488,9 @@ recovery_only(`
   allow shell rootfs:file rx_file_perms;
 ')
 
+# MicrodroidTests writes this property to disable debug policy.
+userdebug_or_eng(`set_prop(shell, hypervisor_virtualizationmanager_prop)')
+
 ###
 ### Neverallow rules
 ###

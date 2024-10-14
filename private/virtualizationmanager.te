@@ -85,6 +85,7 @@ neverallow {
   domain
   -init
   -dumpstate
+  userdebug_or_eng(`-shell')
   userdebug_or_eng(`-virtualizationmanager')
   is_flag_enabled(RELEASE_AVF_ENABLE_EARLY_VM, -early_virtmgr)
 } hypervisor_virtualizationmanager_prop:file no_rw_file_perms;
