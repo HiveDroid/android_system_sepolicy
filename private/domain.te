@@ -2251,3 +2251,22 @@ neverallow { domain -init -vendor_init -ueventd } sysfs_pgsize_migration:file no
 
 # We need to be able to rely on vsock labels, so disallow changing them.
 neverallow domain *:vsock_socket { relabelfrom relabelto };
+
+# All uses of tmpfs are either directory only operations, or memfd file
+# descriptors. All tmpfs filesystems are mounted with seclabel and are capable
+# of SELinux labeling.
+# Force the use of a more specific SELinux label instead of relying on the default
+# tmpfs security label.
+# TODO: evaluate if the exceptions below are still needed
+# Exception: /tmp for OTAs applied from recovery
+neverallow { domain -recovery } tmpfs:{ file blk_file sock_file fifo_file } create;
+# Exception: /dev/__null__ created by init
+neverallow { domain -init } tmpfs:chr_file create;
+# Exception: various app compat symlinks such as /data/user/0
+neverallow { domain -zygote } tmpfs:lnk_file create;
+# Exception:
+# * zygote: app compat directory structure
+# * vold: creating temp directories for filesystem mounting
+# * init: Create cgroups mount points in tmpfs and mount cgroups on them.
+# * recovery: /tmp for OTAs applied from recovery
+neverallow { domain -zygote -vold -init -recovery } tmpfs:dir create;
