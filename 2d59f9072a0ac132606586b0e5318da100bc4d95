@@ -72,6 +72,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "af96db1f_6007179b",
+        "filename": "private/adbd.te",
+        "patchSetId": 11
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-10-15T12:50:28Z",
+      "side": 1,
+      "message": "You could do:\n\ndomain_auto_trans(adbd, adbd_exex, adbd_tradeinmode)\n\nadbd would switch modes by forking and execing itself.\n\nsetcon() is just generally a questionable thing to use. It\u0027s racy and can\u0027t be used on multithreaded programs. Perhaps that\u0027s not an issue now, but will it remain that way? This is creating a poorly documented footgun for future owners/maintainers of adbd. The official man page for setcon() advises \"When possible, decompose your application and use setexeccon() and execve() instead.\"\n\n\u003e Note: service entry is infeasible since there are many dependencies on adbd.\n\nI don\u0027t understand this explanation.",
+      "parentUuid": "e123b0ba_14047fe6",
+      "range": {
+        "startLine": 10,
+        "startChar": 0,
+        "endLine": 13,
+        "endChar": 0
+      },
+      "revId": "2d59f9072a0ac132606586b0e5318da100bc4d95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f1dbd7fb_2d0351b2",
@@ -119,6 +143,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6858817f_495fa5ae",
+        "filename": "private/adbd_common.te",
+        "patchSetId": 11
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-10-15T12:50:28Z",
+      "side": 1,
+      "message": "I can\u0027t seem to find what you\u0027re referring to (sorry), but I don\u0027t see the relevance wrt trunk-stable. I don\u0027t see how trunk-stable impacts a private attribute that gets assigned to adbd_common and adbd_tradeinmode in private policy.",
+      "parentUuid": "c2abd391_aa91c377",
+      "range": {
+        "startLine": 4,
+        "startChar": 0,
+        "endLine": 4,
+        "endChar": 50
+      },
+      "revId": "2d59f9072a0ac132606586b0e5318da100bc4d95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d43ce5d5_6f80cadb",
@@ -156,6 +204,30 @@
       "side": 1,
       "message": "This is needed for Cuttlefish.",
       "parentUuid": "d43ce5d5_6f80cadb",
+      "range": {
+        "startLine": 14,
+        "startChar": 0,
+        "endLine": 14,
+        "endChar": 83
+      },
+      "revId": "2d59f9072a0ac132606586b0e5318da100bc4d95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1c5e34e2_ad9a2b9a",
+        "filename": "private/adbd_common.te",
+        "patchSetId": 11
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-10-15T12:50:28Z",
+      "side": 1,
+      "message": "Out of curiosity, why?",
+      "parentUuid": "d1a508b8_e9f48def",
       "range": {
         "startLine": 14,
         "startChar": 0,
