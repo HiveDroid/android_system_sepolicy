@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "37713369_57ad676b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1020839
+      },
+      "writtenOn": "2024-10-15T14:56:54Z",
+      "side": 1,
+      "message": "This was found in device/google/gs-common sepolicy however it doesn\u0027t seem to be device specific. This fixes the mentioned issue on various Qualcomm devices.",
+      "revId": "194d712efb5915ca13e5c44dd6d6bac54333c703",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
