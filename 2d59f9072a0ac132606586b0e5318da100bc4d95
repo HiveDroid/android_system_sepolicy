@@ -638,6 +638,30 @@
       },
       "revId": "2d59f9072a0ac132606586b0e5318da100bc4d95",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f85b2cf8_392e374c",
+        "filename": "private/system_server.te",
+        "patchSetId": 11
+      },
+      "lineNbr": 1139,
+      "author": {
+        "id": 1290458
+      },
+      "writtenOn": "2024-10-15T17:29:28Z",
+      "side": 1,
+      "message": "Sure. What component?",
+      "parentUuid": "3f58d170_a4900b09",
+      "range": {
+        "startLine": 1137,
+        "startChar": 0,
+        "endLine": 1139,
+        "endChar": 95
+      },
+      "revId": "2d59f9072a0ac132606586b0e5318da100bc4d95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
