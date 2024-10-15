@@ -96,6 +96,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "99348dd5_e23fd324",
+        "filename": "private/adbd.te",
+        "patchSetId": 11
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1290458
+      },
+      "writtenOn": "2024-10-15T17:07:32Z",
+      "side": 1,
+      "message": "There are tons of other .rc files that interact with the adbd service, so having a new name is not feasible.\n\nsetexeccon() and execve() would work, but it seems strictly more complex to me. How strongly do you feel about it?\n\nThe limitations of setcon() are known and documented, and adb already calls it with these in mind. Meanwhile if setcon() fails, we can simply exit adb. Whereas if execve() _succeeds_, we need to pass extra state over to the new image to avoid infinite execve(). That check could just be getcon(), I guess, but it\u0027s more work/code.",
+      "parentUuid": "af96db1f_6007179b",
+      "range": {
+        "startLine": 10,
+        "startChar": 0,
+        "endLine": 13,
+        "endChar": 0
+      },
+      "revId": "2d59f9072a0ac132606586b0e5318da100bc4d95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f1dbd7fb_2d0351b2",
@@ -167,6 +191,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ea7a434a_343f92ce",
+        "filename": "private/adbd_common.te",
+        "patchSetId": 11
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1290458
+      },
+      "writtenOn": "2024-10-15T17:07:32Z",
+      "side": 1,
+      "message": "Thanks, actually, I was able to get this working. Fixed now.\n\nOriginally we had tried to modify adbd\u0027s public type to inherit from the attribute. But I didn\u0027t realize, we can do the inheritance in the private type instead.",
+      "parentUuid": "6858817f_495fa5ae",
+      "range": {
+        "startLine": 4,
+        "startChar": 0,
+        "endLine": 4,
+        "endChar": 50
+      },
+      "revId": "2d59f9072a0ac132606586b0e5318da100bc4d95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d43ce5d5_6f80cadb",
@@ -228,6 +276,30 @@
       "side": 1,
       "message": "Out of curiosity, why?",
       "parentUuid": "d1a508b8_e9f48def",
+      "range": {
+        "startLine": 14,
+        "startChar": 0,
+        "endLine": 14,
+        "endChar": 83
+      },
+      "revId": "2d59f9072a0ac132606586b0e5318da100bc4d95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0198c6bd_6df88e99",
+        "filename": "private/adbd_common.te",
+        "patchSetId": 11
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1290458
+      },
+      "writtenOn": "2024-10-15T17:07:32Z",
+      "side": 1,
+      "message": "I think \"vm\" here refers to Cuttlefish, not say - adb running inside microdroid. adb is communicating over virtio instead of USB. It definitely breaks if I take this out.",
+      "parentUuid": "1c5e34e2_ad9a2b9a",
       "range": {
         "startLine": 14,
         "startChar": 0,
