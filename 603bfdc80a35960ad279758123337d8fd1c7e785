@@ -70,6 +70,23 @@
       },
       "revId": "603bfdc80a35960ad279758123337d8fd1c7e785",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6b2fca5c_97827203",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1368430
+      },
+      "writtenOn": "2024-10-15T16:55:20Z",
+      "side": 1,
+      "message": "LGTM, since this portion matches aosp/3291182.",
+      "revId": "603bfdc80a35960ad279758123337d8fd1c7e785",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
