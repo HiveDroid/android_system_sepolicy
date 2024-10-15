@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6368c465_e3eb0624",
+        "filename": "private/adbd_tradeinmode.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1290458
+      },
+      "writtenOn": "2024-10-15T19:49:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d895484e_b9c1f2de",
+      "range": {
+        "startLine": 29,
+        "startChar": 0,
+        "endLine": 29,
+        "endChar": 59
+      },
+      "revId": "35ee98659c4ec07c2de0f0fb04517f8fd1372b62",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "cf12f1c1_fcf63a7f",
@@ -37,6 +61,30 @@
       "writtenOn": "2024-10-14T00:52:12Z",
       "side": 1,
       "message": "can you explain why you need this?",
+      "range": {
+        "startLine": 30,
+        "startChar": 0,
+        "endLine": 30,
+        "endChar": 50
+      },
+      "revId": "35ee98659c4ec07c2de0f0fb04517f8fd1372b62",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f71851e3_74571e7b",
+        "filename": "private/adbd_tradeinmode.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1290458
+      },
+      "writtenOn": "2024-10-15T19:49:06Z",
+      "side": 1,
+      "message": "Looks to be not needed.",
+      "parentUuid": "cf12f1c1_fcf63a7f",
       "range": {
         "startLine": 30,
         "startChar": 0,
@@ -132,6 +180,30 @@
       "side": 1,
       "message": "To expedite this, it would probably be easiest to run `adb shell setenforce 0` to disable SELinux, then just grep for all the `tradeinmode` avc denials and add that set as appropriate.",
       "parentUuid": "9e19b7ab_3d5e0a54",
+      "range": {
+        "startLine": 5,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 23
+      },
+      "revId": "35ee98659c4ec07c2de0f0fb04517f8fd1372b62",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "82aea69e_5c0a1632",
+        "filename": "private/tradeinmode.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1290458
+      },
+      "writtenOn": "2024-10-15T19:49:06Z",
+      "side": 1,
+      "message": "Did this and these are the failures I get. Note that even if I add these lines as-is and turn setenforce to 1, invoking am or content is still broken.\n\n```\n#!!!! This avc is allowed in the current policy\nallow tradeinmode apex_art_data_file:dir search;\n\n#!!!! This avc is allowed in the current policy\nallow tradeinmode apex_art_data_file:file { getattr open read };\n\n#!!!! This avc is allowed in the current policy\nallow tradeinmode apex_module_data_file:dir search;\nallow tradeinmode self:anon_inode { create ioctl };\n\n#!!!! This avc is allowed in the current policy\nallow tradeinmode servicemanager:binder call;\nallow tradeinmode shell_data_file:dir { getattr search write };\nallow tradeinmode system_server:binder call;\nallow tradeinmode tmpfs:file write;\n```",
+      "parentUuid": "117f78fe_288dae90",
       "range": {
         "startLine": 5,
         "startChar": 0,
