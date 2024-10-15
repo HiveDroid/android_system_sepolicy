@@ -48,6 +48,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e123b0ba_14047fe6",
+        "filename": "private/adbd.te",
+        "patchSetId": 11
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1290458
+      },
+      "writtenOn": "2024-10-15T04:15:17Z",
+      "side": 1,
+      "message": "Note: service entry is infeasible since there are many dependencies on adbd.",
+      "parentUuid": "36429088_73aca1dc",
+      "range": {
+        "startLine": 10,
+        "startChar": 0,
+        "endLine": 13,
+        "endChar": 0
+      },
+      "revId": "2d59f9072a0ac132606586b0e5318da100bc4d95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f1dbd7fb_2d0351b2",
@@ -189,6 +213,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b29b165e_f5bef82e",
+        "filename": "private/adbd_tradeinmode.te",
+        "patchSetId": 11
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1290458
+      },
+      "writtenOn": "2024-10-15T04:15:17Z",
+      "side": 1,
+      "message": "Whoops, I re-read this, the comment is out of date. Fixed.",
+      "parentUuid": "29756487_0aa426e6",
+      "range": {
+        "startLine": 22,
+        "startChar": 0,
+        "endLine": 22,
+        "endChar": 42
+      },
+      "revId": "2d59f9072a0ac132606586b0e5318da100bc4d95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7a7df4aa_6d70c924",
@@ -202,6 +250,30 @@
       "writtenOn": "2024-10-14T10:19:25Z",
       "side": 1,
       "message": "tradein-mode shouldn\u0027t be doing anything with runas, right?",
+      "range": {
+        "startLine": 226,
+        "startChar": 0,
+        "endLine": 226,
+        "endChar": 44
+      },
+      "revId": "2d59f9072a0ac132606586b0e5318da100bc4d95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d8132b95_db50a907",
+        "filename": "private/app.te",
+        "patchSetId": 11
+      },
+      "lineNbr": 226,
+      "author": {
+        "id": 1290458
+      },
+      "writtenOn": "2024-10-15T04:15:17Z",
+      "side": 1,
+      "message": "Appears to not be needed.",
+      "parentUuid": "7a7df4aa_6d70c924",
       "range": {
         "startLine": 226,
         "startChar": 0,
@@ -235,6 +307,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7590ac83_4ad76cc7",
+        "filename": "private/app.te",
+        "patchSetId": 11
+      },
+      "lineNbr": 499,
+      "author": {
+        "id": 1290458
+      },
+      "writtenOn": "2024-10-15T04:15:17Z",
+      "side": 1,
+      "message": "Appears to not be needed.",
+      "parentUuid": "bf131e50_55cfc387",
+      "range": {
+        "startLine": 497,
+        "startChar": 0,
+        "endLine": 499,
+        "endChar": 92
+      },
+      "revId": "2d59f9072a0ac132606586b0e5318da100bc4d95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9443161f_f7816471",
@@ -248,6 +344,30 @@
       "writtenOn": "2024-10-14T10:19:25Z",
       "side": 1,
       "message": "Why is this needed?",
+      "range": {
+        "startLine": 223,
+        "startChar": 5,
+        "endLine": 223,
+        "endChar": 21
+      },
+      "revId": "2d59f9072a0ac132606586b0e5318da100bc4d95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b1456540_b9ad9bbe",
+        "filename": "private/coredomain.te",
+        "patchSetId": 11
+      },
+      "lineNbr": 223,
+      "author": {
+        "id": 1290458
+      },
+      "writtenOn": "2024-10-15T04:15:17Z",
+      "side": 1,
+      "message": "We have an \"allow adbd_tradeinmode functionfs\" line. adb won\u0027t work without this.",
+      "parentUuid": "9443161f_f7816471",
       "range": {
         "startLine": 223,
         "startChar": 5,
@@ -281,6 +401,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4d463cc2_7954f42f",
+        "filename": "private/domain.te",
+        "patchSetId": 11
+      },
+      "lineNbr": 2159,
+      "author": {
+        "id": 1290458
+      },
+      "writtenOn": "2024-10-15T04:15:17Z",
+      "side": 1,
+      "message": "Appears to not be needed.",
+      "parentUuid": "29df3913_627ef69e",
+      "range": {
+        "startLine": 2159,
+        "startChar": 3,
+        "endLine": 2159,
+        "endChar": 19
+      },
+      "revId": "2d59f9072a0ac132606586b0e5318da100bc4d95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9c5032cb_6525cd37",
@@ -294,6 +438,30 @@
       "writtenOn": "2024-10-14T10:19:25Z",
       "side": 1,
       "message": "Is this necessary?",
+      "range": {
+        "startLine": 1137,
+        "startChar": 0,
+        "endLine": 1139,
+        "endChar": 95
+      },
+      "revId": "2d59f9072a0ac132606586b0e5318da100bc4d95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2103759a_18ebb119",
+        "filename": "private/system_server.te",
+        "patchSetId": 11
+      },
+      "lineNbr": 1139,
+      "author": {
+        "id": 1290458
+      },
+      "writtenOn": "2024-10-15T04:15:17Z",
+      "side": 1,
+      "message": "cmd: Failure calling service activity: Failed transaction (2147483646)\n\nwithout this.",
+      "parentUuid": "9c5032cb_6525cd37",
       "range": {
         "startLine": 1137,
         "startChar": 0,
