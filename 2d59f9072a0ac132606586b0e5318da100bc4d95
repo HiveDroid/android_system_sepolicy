@@ -470,6 +470,30 @@
       },
       "revId": "2d59f9072a0ac132606586b0e5318da100bc4d95",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3f58d170_a4900b09",
+        "filename": "private/system_server.te",
+        "patchSetId": 11
+      },
+      "lineNbr": 1139,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-10-15T05:23:35Z",
+      "side": 1,
+      "message": "it must not be from jdwp as it\u0027s a debugging feature. not sure where the error came from...\n\nit\u0027s not yours to fix that, but shall we file a bug for it?",
+      "parentUuid": "2103759a_18ebb119",
+      "range": {
+        "startLine": 1137,
+        "startChar": 0,
+        "endLine": 1139,
+        "endChar": 95
+      },
+      "revId": "2d59f9072a0ac132606586b0e5318da100bc4d95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
