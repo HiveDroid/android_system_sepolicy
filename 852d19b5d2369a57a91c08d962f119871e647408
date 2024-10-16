@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6d577737_f4c28949",
+        "filename": "private/domain.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 427,
+      "author": {
+        "id": 1930620
+      },
+      "writtenOn": "2024-10-16T04:01:59Z",
+      "side": 1,
+      "message": "Yes, access to both are required in all cases. API files reflect the state of this file released at a particular API. None of these exist right now, but more may be added. This is exactly the same as the task_profiles case.",
+      "parentUuid": "42e29345_aa8e4ee7",
+      "range": {
+        "startLine": 427,
+        "startChar": 0,
+        "endLine": 427,
+        "endChar": 48
+      },
+      "revId": "852d19b5d2369a57a91c08d962f119871e647408",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d82e888c_21d36af4",
@@ -37,6 +61,30 @@
       "writtenOn": "2024-10-16T01:11:41Z",
       "side": 1,
       "message": "if it\u0027s used as an API, why not have it in cgroup_desc_api_file?",
+      "range": {
+        "startLine": 1236,
+        "startChar": 0,
+        "endLine": 1236,
+        "endChar": 21
+      },
+      "revId": "852d19b5d2369a57a91c08d962f119871e647408",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "82c9afa8_a5b1eaab",
+        "filename": "private/domain.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 1236,
+      "author": {
+        "id": 1930620
+      },
+      "writtenOn": "2024-10-16T04:01:59Z",
+      "side": 1,
+      "message": "The contents of `cgroup_desc_file` and `cgroup_desc_api_file` are designed to differ.",
+      "parentUuid": "d82e888c_21d36af4",
       "range": {
         "startLine": 1236,
         "startChar": 0,
