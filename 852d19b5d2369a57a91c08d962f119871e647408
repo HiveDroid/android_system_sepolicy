@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "42e29345_aa8e4ee7",
+        "filename": "private/domain.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 427,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-10-16T01:11:41Z",
+      "side": 1,
+      "message": "(commented below, but does vendor need to read this, if so, what is the difference between this and an API file)",
+      "range": {
+        "startLine": 427,
+        "startChar": 0,
+        "endLine": 427,
+        "endChar": 48
+      },
+      "revId": "852d19b5d2369a57a91c08d962f119871e647408",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d82e888c_21d36af4",
+        "filename": "private/domain.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 1236,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-10-16T01:11:41Z",
+      "side": 1,
+      "message": "if it\u0027s used as an API, why not have it in cgroup_desc_api_file?",
+      "range": {
+        "startLine": 1236,
+        "startChar": 0,
+        "endLine": 1236,
+        "endChar": 21
+      },
+      "revId": "852d19b5d2369a57a91c08d962f119871e647408",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
