@@ -710,6 +710,30 @@
       },
       "revId": "2d59f9072a0ac132606586b0e5318da100bc4d95",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "418f77c6_9af2cf92",
+        "filename": "private/system_server.te",
+        "patchSetId": 11
+      },
+      "lineNbr": 1139,
+      "author": {
+        "id": 1290458
+      },
+      "writtenOn": "2024-10-16T04:06:18Z",
+      "side": 1,
+      "message": "Filed b/373755544 to investigate. I agree it seems weird to be needed here and I can\u0027t reproduce the same thing in shell.",
+      "parentUuid": "888077ce_d2bea23a",
+      "range": {
+        "startLine": 1137,
+        "startChar": 0,
+        "endLine": 1139,
+        "endChar": 95
+      },
+      "revId": "2d59f9072a0ac132606586b0e5318da100bc4d95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
