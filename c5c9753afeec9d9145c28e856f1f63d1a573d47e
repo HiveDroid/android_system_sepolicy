@@ -46,6 +46,30 @@
       },
       "revId": "c5c9753afeec9d9145c28e856f1f63d1a573d47e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e17b546f_9dbb56fe",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-10-16T01:22:28Z",
+      "side": 1,
+      "message": "```\nThat causes a neverallow on retrofit devices that define this:\n    typeattribute system_block_device super_block_device_type;\n```\n\nCan you share the retrofit-specific sepolicy which creates this dependency? I\u0027m guessing it\u0027s a rule about remount?",
+      "parentUuid": "248b7f59_1a33571a",
+      "range": {
+        "startLine": 14,
+        "startChar": 0,
+        "endLine": 14,
+        "endChar": 62
+      },
+      "revId": "c5c9753afeec9d9145c28e856f1f63d1a573d47e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
