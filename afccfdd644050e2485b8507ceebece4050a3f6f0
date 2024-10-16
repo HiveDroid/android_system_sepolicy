@@ -1,6 +1,29 @@
 {
   "comments": [
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "30a2916c_e1e4d66d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1170070
+      },
+      "writtenOn": "2024-10-16T20:31:32Z",
+      "side": 1,
+      "message": "I think this should have a much more detailed explanation so that the selinux reviewers and future people interacting with this code can understand:\n- Why we need to execute trigger_perfetto\n- Why this selinux approach is the one you chose",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 36
+      },
+      "revId": "afccfdd644050e2485b8507ceebece4050a3f6f0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "10cef233_3741f29d",
@@ -14,6 +37,29 @@
       "writtenOn": "2024-10-16T20:08:56Z",
       "side": 1,
       "message": "See ag/29882412 for usage",
+      "revId": "afccfdd644050e2485b8507ceebece4050a3f6f0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a9237815_4c45c9f5",
+        "filename": "private/system_server.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 599,
+      "author": {
+        "id": 1170070
+      },
+      "writtenOn": "2024-10-16T20:31:32Z",
+      "side": 1,
+      "message": "I\u0027m not sure what\u0027s in system_file but this seems unnecessarily broad.\n\nCould we potentially add /system/bin/trigger_perfetto to perfetto_exec the same way we did the regular perfetto process in file_contexts - then since system_server already has access to perfetto_exec would that give us everything we need?",
+      "range": {
+        "startLine": 597,
+        "startChar": 0,
+        "endLine": 599,
+        "endChar": 54
+      },
       "revId": "afccfdd644050e2485b8507ceebece4050a3f6f0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
