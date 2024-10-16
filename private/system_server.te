@@ -594,6 +594,10 @@ allow system_server perfetto_traces_profiling_data_file:dir rw_dir_perms;
 allow system_server perfetto_traces_profiling_data_file:file create_file_perms;
 allow system_server perfetto_traces_data_file:dir search;
 
+# Allow system server to execute system files so that ProfilingService can execute
+# trigger_perfetto.
+allow system_server system_file:file execute_no_trans;
+
 # Allow system server to exec the trace redactor cmdline client and kill the process for
 # ProfilingService.
 domain_auto_trans(system_server, trace_redactor_exec, trace_redactor);
@@ -1337,6 +1341,7 @@ neverallow system_server {
   file_type
   -toolbox_exec
   -logcat_exec
+  -system_file
   with_asan(`-shell_exec -asanwrapper_exec -zygote_exec')
 }:file execute_no_trans;
 
