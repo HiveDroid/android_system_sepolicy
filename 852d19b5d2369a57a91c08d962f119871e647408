@@ -93,6 +93,30 @@
       },
       "revId": "852d19b5d2369a57a91c08d962f119871e647408",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "96485263_5cfb0b28",
+        "filename": "private/domain.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 1236,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-10-16T23:14:17Z",
+      "side": 1,
+      "message": "Can you please explain what these are and what the differences are? What this CL is doing is creating two labels, one which is not called API, and the other which is called API. Then, this CL gives access to everything to use both files. So, from an SELinux perspective, this means they all are API.\n\nIf we can label everything the same and we give access to everything to read both of these, I don\u0027t understand the purpose of the second label.",
+      "parentUuid": "82c9afa8_a5b1eaab",
+      "range": {
+        "startLine": 1236,
+        "startChar": 0,
+        "endLine": 1236,
+        "endChar": 21
+      },
+      "revId": "852d19b5d2369a57a91c08d962f119871e647408",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
