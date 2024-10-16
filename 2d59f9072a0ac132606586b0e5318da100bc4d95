@@ -686,6 +686,30 @@
       },
       "revId": "2d59f9072a0ac132606586b0e5318da100bc4d95",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "888077ce_d2bea23a",
+        "filename": "private/system_server.te",
+        "patchSetId": 11
+      },
+      "lineNbr": 1139,
+      "author": {
+        "id": 1083168
+      },
+      "writtenOn": "2024-10-16T02:59:25Z",
+      "side": 1,
+      "message": "A jdwp socket is created and forwarded from `adbd` to debuggable apps (so a debugger on a workstation can connect). Could that explain the need for it?",
+      "parentUuid": "5131d049_83d28bb0",
+      "range": {
+        "startLine": 1137,
+        "startChar": 0,
+        "endLine": 1139,
+        "endChar": 95
+      },
+      "revId": "2d59f9072a0ac132606586b0e5318da100bc4d95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
