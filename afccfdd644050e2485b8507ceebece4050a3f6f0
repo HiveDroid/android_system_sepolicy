@@ -62,6 +62,30 @@
       },
       "revId": "afccfdd644050e2485b8507ceebece4050a3f6f0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "18c4a58b_9448161f",
+        "filename": "private/system_server.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 599,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-10-16T22:44:59Z",
+      "side": 1,
+      "message": "It\u0027s funny, we were talking about this elsewhere. Honestly, I would normally approve this, and I\u0027m shocked that system_server doesn\u0027t already have this case, but yeah.\n\nDo you know if this is the only user of trigger_perfetto binary? Why does it need to run that anyway, could it use it as a library for instance?",
+      "parentUuid": "a9237815_4c45c9f5",
+      "range": {
+        "startLine": 597,
+        "startChar": 0,
+        "endLine": 599,
+        "endChar": 54
+      },
+      "revId": "afccfdd644050e2485b8507ceebece4050a3f6f0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
