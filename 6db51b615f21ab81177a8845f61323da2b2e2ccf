@@ -16,6 +16,24 @@
       "message": "Should this be removing the whole line, or just replacing the domain with `*` like an inverse of aosp/1692507? \n\n(Which maybe equates to \"is this already covered in `private/crash_dump.te`\"?)",
       "revId": "6db51b615f21ab81177a8845f61323da2b2e2ccf",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "824f8429_935485a3",
+        "filename": "private/keystore.te",
+        "patchSetId": 4
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 1115498
+      },
+      "writtenOn": "2024-10-16T12:56:54Z",
+      "side": 0,
+      "message": "Oh shoot, that\u0027s embarrassing. Let me go revert that original and abandon this now.",
+      "parentUuid": "41c0707d_4cf3c4ac",
+      "revId": "6db51b615f21ab81177a8845f61323da2b2e2ccf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
