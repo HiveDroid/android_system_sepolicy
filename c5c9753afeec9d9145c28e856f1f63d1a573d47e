@@ -22,6 +22,30 @@
       },
       "revId": "c5c9753afeec9d9145c28e856f1f63d1a573d47e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "248b7f59_1a33571a",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1020839
+      },
+      "writtenOn": "2024-10-16T01:16:01Z",
+      "side": 1,
+      "message": "The original changes are these https://android-review.googlesource.com/q/topic:%22system_block_device_as_super%22 (and the same was applied to bonito), not sure if there has been a better solution since then",
+      "parentUuid": "02628531_fbf27dec",
+      "range": {
+        "startLine": 14,
+        "startChar": 0,
+        "endLine": 14,
+        "endChar": 62
+      },
+      "revId": "c5c9753afeec9d9145c28e856f1f63d1a573d47e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
