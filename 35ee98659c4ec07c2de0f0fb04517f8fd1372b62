@@ -212,6 +212,30 @@
       },
       "revId": "35ee98659c4ec07c2de0f0fb04517f8fd1372b62",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "737b31f8_595823fa",
+        "filename": "private/tradeinmode.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-10-16T01:49:32Z",
+      "side": 1,
+      "message": "I guess these are not actual failures but the result of passing those through audit2allow?\n\nAdding them didn\u0027t make it work is odd. I guess there must have been additional denials. \n\nAnyway, I think this can be fixed in a follow-up change.",
+      "parentUuid": "82aea69e_5c0a1632",
+      "range": {
+        "startLine": 5,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 23
+      },
+      "revId": "35ee98659c4ec07c2de0f0fb04517f8fd1372b62",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
