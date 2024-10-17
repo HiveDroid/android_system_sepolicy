@@ -110,6 +110,53 @@
       },
       "revId": "afccfdd644050e2485b8507ceebece4050a3f6f0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a38f2c46_0345f4c7",
+        "filename": "private/system_server.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 599,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2024-10-17T18:11:49Z",
+      "side": 1,
+      "message": "\u003e and I\u0027m shocked that system_server doesn\u0027t already have this case\n\nIt did have it, and was deliberately removed.\n\n* system/sepolicy commit 55e86a3a3498ca21f2472c7b368074ef437efdc8\n* https://android-review.googlesource.com/307376\n* b/28035297",
+      "parentUuid": "da7ca0bc_6d921465",
+      "range": {
+        "startLine": 597,
+        "startChar": 0,
+        "endLine": 599,
+        "endChar": 54
+      },
+      "revId": "afccfdd644050e2485b8507ceebece4050a3f6f0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cbc0b10a_b531ceeb",
+        "filename": "private/system_server.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 1346,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2024-10-17T18:11:49Z",
+      "side": 1,
+      "message": "As indicated in this comment, exec() from system_server is discouraged. See b/28035297 for background. Can\u0027t we just have system_server natively call into the perfetto library, instead of all the overhead associated with execing a one-shot process? This would avoid any SELinux related changes. Exec seems unnecessary here.",
+      "range": {
+        "startLine": 1336,
+        "startChar": 0,
+        "endLine": 1346,
+        "endChar": 24
+      },
+      "revId": "afccfdd644050e2485b8507ceebece4050a3f6f0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
