@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3b7a2d05_f64d5d56",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2024-10-17T17:58:57Z",
+      "side": 1,
+      "message": "https://android-review.googlesource.com/c/device/google/gs201-sepolicy/+/3308857 is an example of one use of tmpfs by OEM (eg Pixel) not following best practices. And there\u0027s an internal only build that has examples of `lnk_file` `tmpfs` labeling which isn\u0027t following best practices. See the checks tab of this change for details, or reach out to me outside of AOSP. I\u0027ve also had conversations with some other folks which lead me to believe this best practice may not be consistently followed, hence the neverallow assertion.\n\nI updated this CL to highlight that `tmpfs_domain` is a solution to this problem. Please see updated comment in patchset 3.",
+      "parentUuid": "60f90020_7a768669",
+      "revId": "d2136686dca3edc3f2ad2b0a48c0e434e11cbf4f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "015d9be5_f867e7a5",
@@ -31,6 +49,24 @@
       "writtenOn": "2024-10-17T00:18:35Z",
       "side": 1,
       "message": "Should `chr_file` be added to this list?",
+      "revId": "d2136686dca3edc3f2ad2b0a48c0e434e11cbf4f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8cd770b6_05b5b122",
+        "filename": "private/domain.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 2263,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2024-10-17T17:58:57Z",
+      "side": 1,
+      "message": "Good catch! Done.",
+      "parentUuid": "015d9be5_f867e7a5",
       "revId": "d2136686dca3edc3f2ad2b0a48c0e434e11cbf4f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
