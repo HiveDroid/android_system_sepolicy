@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "60f90020_7a768669",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2024-10-17T00:18:35Z",
+      "side": 1,
+      "message": "Have you noticed any abuse of the default label `tmpfs` by OEMs? We do provide the `tmpfs_domain` macro which already helps following the best practices.",
+      "revId": "d2136686dca3edc3f2ad2b0a48c0e434e11cbf4f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "015d9be5_f867e7a5",
+        "filename": "private/domain.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 2263,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2024-10-17T00:18:35Z",
+      "side": 1,
+      "message": "Should `chr_file` be added to this list?",
+      "revId": "d2136686dca3edc3f2ad2b0a48c0e434e11cbf4f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
