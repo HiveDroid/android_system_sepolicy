@@ -1,0 +1,24 @@
+type uprobestatsbpfload_exec, system_file_type, exec_type, file_type;
+type uprobestatsbpfload, domain, coredomain, bpfdomain;
+
+domain_auto_trans(uprobestatsbpfload, bpfloader_exec, bpfloader)
+domain_auto_trans(uprobestatsbpfload, platformbpfloader_exec, platformbpfloader)
+allow uprobestatsbpfload bpfloader:fd use;
+
+# allow uprobestatsbpfload to write to the kernel log (starts early)
+allow uprobestatsbpfload kmsg_device:chr_file w_file_perms;
+
+# These permissions are required to pin ebpf maps & programs.
+allow uprobestatsbpfload fs_bpf_uprobestats:dir { add_name create remove_name search setattr write };
+allow uprobestatsbpfload fs_bpf_uprobestats:file { create getattr read rename setattr };
+allow uprobestatsbpfload fs_bpf_uprobestats:lnk_file { create getattr read };
+allow uprobestatsbpfload fs_bpf:dir { add_name create search setattr write };
+
+# Allow uprobestatsbpfload to create bpf maps and programs.
+allow uprobestatsbpfload self:bpf { map_create map_read map_write prog_load prog_run };
+
+allow uprobestatsbpfload self:capability { chown sys_admin net_admin };
+
+allow uprobestatsbpfload sysfs_fs_fuse_bpf:file r_file_perms;
+
+allow uprobestatsbpfload proc_bpf:file rw_file_perms;

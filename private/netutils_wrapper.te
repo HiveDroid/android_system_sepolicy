@@ -28,7 +28,7 @@ binder_call(netutils_wrapper, netd);
 allow netutils_wrapper { fs_bpf fs_bpf_netd_shared fs_bpf_vendor }:dir search;
 allow netutils_wrapper { fs_bpf fs_bpf_netd_shared fs_bpf_vendor }:file { getattr read };
 allow netutils_wrapper { fs_bpf                                  }:file write;
-allow netutils_wrapper bpfloader:bpf prog_run;
+allow netutils_wrapper { platformbpfloader bpfloader }:bpf prog_run;
 
 # For /data/misc/net access to ndc and ip
 r_dir_file(netutils_wrapper, net_data_file)

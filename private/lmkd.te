@@ -17,7 +17,7 @@ allow lmkd debugfs_tracing:file r_file_perms;
 allow lmkd self:perf_event { cpu kernel open write };
 
 allow lmkd fs_bpf:file read;
-allow lmkd bpfloader:bpf { map_read map_write prog_run };
+allow lmkd platformbpfloader:bpf { map_read map_write prog_run };
 
 # Needed to interact with memevents-eBPF and receive notifications for memory events
 allow lmkd fs_bpf_memevents:file { read write };

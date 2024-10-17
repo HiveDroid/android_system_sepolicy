@@ -12,7 +12,7 @@ allow netd { fs_bpf                      fs_bpf_netd_shared               }:file
 
 # give netd permission to setup iptables rule with xt_bpf, attach program to cgroup,
 # create maps, and read/write maps created by bpfloader, itself and NS/SS mainline networking
-allow netd bpfloader:bpf prog_run;
+allow netd { platformbpfloader bpfloader }:bpf prog_run;
 allow netd self:bpf map_create;
 allow netd { bpfloader netd network_stack system_server }:bpf { map_read map_write };
 
