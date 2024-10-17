@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ec4344d7_f9db1d30",
+        "filename": "public/service.te",
+        "patchSetId": 15
+      },
+      "lineNbr": 181,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-10-17T06:15:45Z",
+      "side": 1,
+      "message": "don\u0027t you need ```until_board_api(202504, `...\u0027)``` in `private/service.te`?",
+      "range": {
+        "startLine": 179,
+        "startChar": 0,
+        "endLine": 181,
+        "endChar": 2
+      },
+      "revId": "501be1cf632d0332b7707179c816283b01f857ce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
