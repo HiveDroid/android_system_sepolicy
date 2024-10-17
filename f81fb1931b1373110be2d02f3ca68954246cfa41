@@ -58,6 +58,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f3080fbe_15fe6d29",
+        "filename": "private/compat/202404/202404.ignore.cil",
+        "patchSetId": 10
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 3255530
+      },
+      "writtenOn": "2024-10-17T06:14:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c1f0f8dd_947c0cca",
+      "range": {
+        "startLine": 22,
+        "startChar": 4,
+        "endLine": 22,
+        "endChar": 30
+      },
+      "revId": "f81fb1931b1373110be2d02f3ca68954246cfa41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5bf37e69_57169fba",
@@ -143,6 +167,30 @@
       "side": 1,
       "message": "We\u0027re now adding a new system service. It\u0027ll be public starting from 202504 as 202404 is already frozen. Until then (24Q4 / 25Q1) it\u0027ll be private. So I think what we want to do here is to make the new types and attributes as private on 202404, and public starting from 202504.\n\nIf this makes sense, can you add `public/` changes also to `private/` somewhere with `until_board_api` macro...\n\n```\nuntil_board_api(202504, `\n    hal_attribute(mediaquality);\n    type hal_mediaquality_hwservice, hwservice_manager_type, protected_hwservice;\n    type media_quality_service, app_api_service, ephemeral_app_api_service, system_server_service, service_manager_type;\n    type hal_mediaquality_service, protected_service, hal_service_type, service_manager_type;\n```\n\n... and then remove `starting_at_board_api` from `private/service_contexts`, `private/su.te`, and `private/system_server.te`?",
       "parentUuid": "41b9413b_62c897b5",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 28
+      },
+      "revId": "f81fb1931b1373110be2d02f3ca68954246cfa41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "04393410_bb793b3f",
+        "filename": "private/hal_mediaquality.te",
+        "patchSetId": 10
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 3255530
+      },
+      "writtenOn": "2024-10-17T06:14:46Z",
+      "side": 1,
+      "message": "I see, thanks for the information. After some discussion, we decided to drop the HAL for now for this service. I\u0027ve deleted all the changes for the HAL, please take a look, thank you!",
+      "parentUuid": "ed585c6a_ac7092b5",
       "range": {
         "startLine": 1,
         "startChar": 0,
