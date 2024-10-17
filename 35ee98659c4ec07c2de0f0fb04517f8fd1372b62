@@ -260,6 +260,30 @@
       },
       "revId": "35ee98659c4ec07c2de0f0fb04517f8fd1372b62",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2cfe2a0f_18f71861",
+        "filename": "private/tradeinmode.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1290458
+      },
+      "writtenOn": "2024-10-17T18:22:30Z",
+      "side": 1,
+      "message": "Okay, audits were exceeding the log buffer so I was losing some log lines. I was able to get a reduced set of permissions. I\u0027ll post it as a follow-up CL.",
+      "parentUuid": "f034f468_0250e86e",
+      "range": {
+        "startLine": 5,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 23
+      },
+      "revId": "35ee98659c4ec07c2de0f0fb04517f8fd1372b62",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
