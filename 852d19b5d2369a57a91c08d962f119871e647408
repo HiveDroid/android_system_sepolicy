@@ -141,6 +141,30 @@
       },
       "revId": "852d19b5d2369a57a91c08d962f119871e647408",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ea5a7f55_dcbe3e07",
+        "filename": "private/domain.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 1236,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-10-17T00:06:25Z",
+      "side": 1,
+      "message": "Yeah, so since they are used together now, and they are exported, could we combine cgroup_desc_api_file and cgroup_desc_file, so that we only have to export one and they go together?",
+      "parentUuid": "14b0d21c_df87ab8d",
+      "range": {
+        "startLine": 1236,
+        "startChar": 0,
+        "endLine": 1236,
+        "endChar": 21
+      },
+      "revId": "852d19b5d2369a57a91c08d962f119871e647408",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
