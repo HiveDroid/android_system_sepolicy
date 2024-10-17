@@ -236,6 +236,30 @@
       },
       "revId": "35ee98659c4ec07c2de0f0fb04517f8fd1372b62",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f034f468_0250e86e",
+        "filename": "private/tradeinmode.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-10-17T00:20:20Z",
+      "side": 1,
+      "message": "\u003e I guess these are not actual failures but the result of passing those through audit2allow?\n\nPlease paste the exact `avc: denied` logs, because it shows the paths as well. It\u0027s common practice to add this into commit message as well.\n\n\u003e limited version of \"shell\", which includes the app_domain line\n\n\u0027add_domain\u0027 itself includes many many permissions (dozens, e.g. from https://cs.android.com/search?q\u003df:te$%20allow%5C%20appdomain%20-f:prebuilts\u0026sq\u003d\u0026ss\u003dandroid%2Fplatform%2Fsuperproject%2Fmain\n\nSo if we do want to limit it, we should avoid this one.\n\nTo use AM service, you would also need this:\n```\nallow tradeinmode activity_service:service_manager find;\n```\n\nIf it\u0027s missing, please also try `adb root` before you `adb logcat` as this denial will actually be on the kernel log, which servicemanager needs to use. You might share the log over email if it still doesn\u0027t work.\n\nAlso, FWIW, this is the command I use for audit2allow:\n\n    alias audit\u003d\u0027adb root \u0026\u0026 adb logcat -b all -d | audit2allow -p $ANDROID_PRODUCT_OUT/obj/ETC/precompiled_sepolicy_intermediates/precompiled_sepolicy\u0027",
+      "parentUuid": "737b31f8_595823fa",
+      "range": {
+        "startLine": 5,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 23
+      },
+      "revId": "35ee98659c4ec07c2de0f0fb04517f8fd1372b62",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
