@@ -1,0 +1,22 @@
+type platformbpfloader_exec, system_file_type, exec_type, file_type;
+type platformbpfloader, domain, coredomain, bpfdomain;
+
+domain_auto_trans(platformbpfloader, bpfloader_exec, bpfloader)
+allow platformbpfloader uprobestatsbpfload:fd use;
+
+# allow platformbpfloader to write to the kernel log (starts early)
+allow platformbpfloader kmsg_device:chr_file w_file_perms;
+
+# These permissions are required to pin ebpf maps & programs.
+allow platformbpfloader { fs_bpf fs_bpf_loader fs_bpf_memevents fs_bpf_vendor fs_bpf_uprobestats}:dir { add_name create remove_name search setattr write };
+allow platformbpfloader { fs_bpf fs_bpf_loader fs_bpf_memevents fs_bpf_vendor fs_bpf_uprobestats}:file { create getattr read rename setattr };
+allow platformbpfloader { fs_bpf fs_bpf_loader fs_bpf_memevents fs_bpf_vendor fs_bpf_uprobestats}:lnk_file { create getattr read };
+
+# Allow platformbpfloader to create bpf maps and programs.
+allow platformbpfloader self:bpf { map_create map_read map_write prog_load prog_run };
+
+allow platformbpfloader self:capability { chown sys_admin net_admin };
+
+allow platformbpfloader sysfs_fs_fuse_bpf:file r_file_perms;
+
+allow platformbpfloader proc_bpf:file rw_file_perms;

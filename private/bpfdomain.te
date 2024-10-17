@@ -2,6 +2,8 @@
 neverallow {
   bpfdomain
   -bpfloader
+  -uprobestatsbpfload
+  -platformbpfloader
   -netd
   -netutils_wrapper
   -network_stack
