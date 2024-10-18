@@ -16,6 +16,24 @@
       "message": "Why can\u0027t the existing bpfloader load bpf programs for uprobestats?\n\nThis change makes it difficult to reason about the security properties of bpf program loading. Limiting the loading of bpf programs to early boot has important security implications. Are those properties retained after this change?\n\nPreviously all vulnerabilities in the kernel BPF verifier (which occur surprisingly often) would be rated \"Negligible Security Impact\" (NSI) because the design of bpfloader made the vulnerabilities unreachable.\n\nhttps://x.com/jeffvanderstoep/status/1422771606309335043",
       "revId": "43040d04be6cc81346dee86d0fc6ea34ae2f285a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "88004884_944e5d31",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003247
+      },
+      "writtenOn": "2024-10-18T08:12:29Z",
+      "side": 1,
+      "message": "This isn\u0027t meant to change that.\nIt\u0027s meant to add one more binary into the current hook.\n\nservice bpfloader -\u003e apex tethering netbpfload -exec-\u003e apex uprobestat loader -exec-\u003e platform loader -exec-\u003e apex tethering netbpfload finalization phase.\n\nBasically it\u0027s hard to maintain .o parsing logic across mainline/apex/platform boundaries, and it\u0027s better to ship the loader along with the .o\u0027s.",
+      "parentUuid": "63de21c7_f559e037",
+      "revId": "43040d04be6cc81346dee86d0fc6ea34ae2f285a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
