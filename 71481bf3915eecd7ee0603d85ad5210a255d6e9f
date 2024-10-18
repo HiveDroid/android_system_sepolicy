@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0f3de7f1_20e40179",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1290458
+      },
+      "writtenOn": "2024-10-18T02:29:46Z",
+      "side": 1,
+      "message": "Merged with the CL that drops app_domain.",
+      "revId": "71481bf3915eecd7ee0603d85ad5210a255d6e9f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
