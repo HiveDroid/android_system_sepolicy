@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c68a1746_fef94363",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1470474
+      },
+      "writtenOn": "2024-10-18T03:05:35Z",
+      "side": 1,
+      "message": "no, this is just a permission that surfaceflinger needed to push atoms to statsdw in ~Android 12. We ended up not using this, so we had removed the code that SF was using to do so a couple releases ago, but didn\u0027t remove the sepolicy. I\u0027m just cleaning this up now, while I\u0027m here.\n\nstatsdw is still used by other processes, so I don\u0027t think we should clean it up everywhere.",
+      "parentUuid": "908652e1_621b9f78",
+      "range": {
+        "startLine": 11,
+        "startChar": 0,
+        "endLine": 12,
+        "endChar": 24
+      },
+      "revId": "182512d0d9f00674a24717375b523860213acd87",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2b0a305f_c9ae2865",
@@ -37,6 +61,30 @@
       "writtenOn": "2024-10-18T00:15:27Z",
       "side": 1,
       "message": "Please delete this stuff if it\u0027s not reviewed internally.",
+      "range": {
+        "startLine": 16,
+        "startChar": 0,
+        "endLine": 17,
+        "endChar": 52
+      },
+      "revId": "182512d0d9f00674a24717375b523860213acd87",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c86a5348_2b53104c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1470474
+      },
+      "writtenOn": "2024-10-18T03:05:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2b0a305f_c9ae2865",
       "range": {
         "startLine": 16,
         "startChar": 0,
