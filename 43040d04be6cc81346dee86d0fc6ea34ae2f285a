@@ -53,6 +53,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2d8a69d8_5dff93a0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-10-18T08:46:51Z",
+      "side": 1,
+      "message": "\u003e Basically it\u0027s hard to maintain .o parsing logic across mainline/apex/platform boundaries, and it\u0027s better to ship the loader along with the .o\u0027s.\n\nGot it. That makes a lot of sense.\n\nCan we simplify this by having them all use the bpfloader selinux context and avoid introducing multiple new domains that all have very similar security properties? It\u0027s the (IMO) unnecessary complexity here that makes it difficult to reason about.\n\nPart of how we\u0027ve maintained bpfloader\u0027s security properties is through simplicity and centralization. I\u0027d like to get your thoughts on how we can keep this simple and centralized.",
+      "parentUuid": "88004884_944e5d31",
+      "revId": "43040d04be6cc81346dee86d0fc6ea34ae2f285a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ce071d65_8387595c",
