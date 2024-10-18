@@ -156,6 +156,30 @@
       },
       "revId": "43040d04be6cc81346dee86d0fc6ea34ae2f285a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2416fc18_47951dbf",
+        "filename": "private/gpuservice.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1981633
+      },
+      "writtenOn": "2024-10-18T16:28:23Z",
+      "side": 1,
+      "message": "What about sysbpfloader?",
+      "parentUuid": "287e5665_ec5e4041",
+      "range": {
+        "startLine": 59,
+        "startChar": 17,
+        "endLine": 59,
+        "endChar": 34
+      },
+      "revId": "43040d04be6cc81346dee86d0fc6ea34ae2f285a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
