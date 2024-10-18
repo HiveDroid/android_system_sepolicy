@@ -71,6 +71,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "218acb22_a5ccfb2a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003247
+      },
+      "writtenOn": "2024-10-18T09:01:17Z",
+      "side": 1,
+      "message": "So, I asked Yu to do this.\n\nI\u0027ve been thinking that the different bpfloader binaries could and should actually run with different selinux contexts, because while initially they may be identical, we could actually (further) restrict stuff longer term.\n\nie. prevent uprobestats from doing networking, networking from using u/kprobe\u0027s, etc.\n\nThere\u0027s already some restrictions in this (overtly large) change: \n  allow network_stack { platformbpfloader bpfloader }:bpf prog_run;\nso network stack can\u0027t use uprobestats bpf maps/programs.\n\nThe fact that Yu wants to (is being forced to...) add a third bpfloader did catch me by surprise... but shipping the mainline bpf .o\u0027s without the loader is a bad idea (I\u0027ve discovered this myself, hence netbpfload), so there\u0027s really only 3 possibilities:\n(a) ship the bpf .o\u0027s in platform and use the platform loader\n(b) ship the bpf .o\u0027s in tethering and use our loader\n(c) ship the bpf .o\u0027s in a different apex and add another loader\n\n(a) isn\u0027t mainline updatable...\n(b) is mainline updatable, but only works if we put the uprobestats code/logic etc in tethering\n(c) is what Yu decided to go with.\n\n[and the reason we can\u0027t load different apexes .o\u0027s from tethering apex netbpfload is because of version skew issues, more or less the same ones we got rid of with netbpfload in the first place, just that was vs platform, while this is apex vs apex...]",
+      "parentUuid": "2d8a69d8_5dff93a0",
+      "revId": "43040d04be6cc81346dee86d0fc6ea34ae2f285a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ce071d65_8387595c",
