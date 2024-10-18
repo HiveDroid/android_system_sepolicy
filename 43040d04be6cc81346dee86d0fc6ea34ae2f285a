@@ -91,6 +91,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "0c8e413f_fcb6b341",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1952023
+      },
+      "writtenOn": "2024-10-18T23:38:21Z",
+      "side": 1,
+      "message": "\u003e Can we simplify this by having them all use the bpfloader selinux context\n\nHere\u0027s the alternative change that does this. aosp/3312515. Please let me know which one we should move forward with.",
+      "parentUuid": "218acb22_a5ccfb2a",
+      "revId": "43040d04be6cc81346dee86d0fc6ea34ae2f285a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "ce071d65_8387595c",
         "filename": "private/bpfloader.te",
         "patchSetId": 2
