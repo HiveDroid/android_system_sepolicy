@@ -138,6 +138,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "3f932316_299537b4",
+        "filename": "private/system_server.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 599,
+      "author": {
+        "id": 1170070
+      },
+      "writtenOn": "2024-10-18T04:23:15Z",
+      "side": 1,
+      "message": "There are definitely other users of this binary already! Tagged in Primiano in the other comment thread to address the library question.",
+      "parentUuid": "a38f2c46_0345f4c7",
+      "range": {
+        "startLine": 597,
+        "startChar": 0,
+        "endLine": 599,
+        "endChar": 54
+      },
+      "revId": "afccfdd644050e2485b8507ceebece4050a3f6f0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "cbc0b10a_b531ceeb",
         "filename": "private/system_server.te",
         "patchSetId": 1
@@ -149,6 +173,30 @@
       "writtenOn": "2024-10-17T18:11:49Z",
       "side": 1,
       "message": "As indicated in this comment, exec() from system_server is discouraged. See b/28035297 for background. Can\u0027t we just have system_server natively call into the perfetto library, instead of all the overhead associated with execing a one-shot process? This would avoid any SELinux related changes. Exec seems unnecessary here.",
+      "range": {
+        "startLine": 1336,
+        "startChar": 0,
+        "endLine": 1346,
+        "endChar": 24
+      },
+      "revId": "afccfdd644050e2485b8507ceebece4050a3f6f0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "636d7856_4464e9b3",
+        "filename": "private/system_server.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 1346,
+      "author": {
+        "id": 1170070
+      },
+      "writtenOn": "2024-10-18T04:23:15Z",
+      "side": 1,
+      "message": "The strategy of calling Perfetto from the platform via exec has been well-discussed, but not by me - I think primarily between @primiano@google.com and @jeffv@google.com. I\u0027m under the impression that the same reasoning applies to the use of trigger_perfetto, but I\u0027d have to defer to them for the details and to Primiano specifically on the library question.",
+      "parentUuid": "cbc0b10a_b531ceeb",
       "range": {
         "startLine": 1336,
         "startChar": 0,
