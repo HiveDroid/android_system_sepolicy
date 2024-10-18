@@ -34,6 +34,92 @@
       "parentUuid": "63de21c7_f559e037",
       "revId": "43040d04be6cc81346dee86d0fc6ea34ae2f285a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "07237be0_a9922dad",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003247
+      },
+      "writtenOn": "2024-10-18T08:32:59Z",
+      "side": 1,
+      "message": "I think it would be beneficial to split this out a bit.\n(a) add a type for bpfloader domains\n(b) change platform bpfloader to new domain\n(c) uprobestats stuff",
+      "revId": "43040d04be6cc81346dee86d0fc6ea34ae2f285a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ce071d65_8387595c",
+        "filename": "private/bpfloader.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1003247
+      },
+      "writtenOn": "2024-10-18T08:32:59Z",
+      "side": 1,
+      "message": "do you know why this is needed?",
+      "range": {
+        "startLine": 27,
+        "startChar": 0,
+        "endLine": 29,
+        "endChar": 0
+      },
+      "revId": "43040d04be6cc81346dee86d0fc6ea34ae2f285a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "62ff0020_50644e6a",
+        "filename": "private/bpfloader.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1003247
+      },
+      "writtenOn": "2024-10-18T08:32:59Z",
+      "side": 1,
+      "message": "we should really have a type/domain/alias for bpf loaders.",
+      "range": {
+        "startLine": 36,
+        "startChar": 21,
+        "endLine": 36,
+        "endChar": 69
+      },
+      "revId": "43040d04be6cc81346dee86d0fc6ea34ae2f285a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "287e5665_ec5e4041",
+        "filename": "private/gpuservice.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1003247
+      },
+      "writtenOn": "2024-10-18T08:32:59Z",
+      "side": 1,
+      "message": "I keep on thinking this is very long... maybe platformbpfload or systembpfload ?",
+      "range": {
+        "startLine": 59,
+        "startChar": 17,
+        "endLine": 59,
+        "endChar": 34
+      },
+      "revId": "43040d04be6cc81346dee86d0fc6ea34ae2f285a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
