@@ -199,6 +199,30 @@
       },
       "revId": "f81fb1931b1373110be2d02f3ca68954246cfa41",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0f4746fa_d988b2e7",
+        "filename": "private/hal_mediaquality.te",
+        "patchSetId": 10
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 3255530
+      },
+      "writtenOn": "2024-10-18T01:00:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "04393410_bb793b3f",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 28
+      },
+      "revId": "f81fb1931b1373110be2d02f3ca68954246cfa41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }

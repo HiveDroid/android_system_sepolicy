@@ -22,6 +22,30 @@
       },
       "revId": "501be1cf632d0332b7707179c816283b01f857ce",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b59fb97f_a0ddbb78",
+        "filename": "public/service.te",
+        "patchSetId": 15
+      },
+      "lineNbr": 181,
+      "author": {
+        "id": 3255530
+      },
+      "writtenOn": "2024-10-18T01:00:27Z",
+      "side": 1,
+      "message": "Added and tested on Gambit device, the service does boot. PTAL! Thank you!",
+      "parentUuid": "ec4344d7_f9db1d30",
+      "range": {
+        "startLine": 179,
+        "startChar": 0,
+        "endLine": 181,
+        "endChar": 2
+      },
+      "revId": "501be1cf632d0332b7707179c816283b01f857ce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
