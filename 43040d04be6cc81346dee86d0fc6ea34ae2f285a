@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "63de21c7_f559e037",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-10-18T08:01:30Z",
+      "side": 1,
+      "message": "Why can\u0027t the existing bpfloader load bpf programs for uprobestats?\n\nThis change makes it difficult to reason about the security properties of bpf program loading. Limiting the loading of bpf programs to early boot has important security implications. Are those properties retained after this change?\n\nPreviously all vulnerabilities in the kernel BPF verifier (which occur surprisingly often) would be rated \"Negligible Security Impact\" (NSI) because the design of bpfloader made the vulnerabilities unreachable.\n\nhttps://x.com/jeffvanderstoep/status/1422771606309335043",
+      "revId": "43040d04be6cc81346dee86d0fc6ea34ae2f285a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
