@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "af0e5b3b_049b4928",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1020839
+      },
+      "writtenOn": "2024-10-20T16:43:16Z",
+      "side": 1,
+      "message": "PS3 removes a no longer used property (removed in If43b34c592532aa31677c1e96267bfdd79f656de)",
+      "revId": "1550e2d4d80c8a6c532f77e82ccb22830583e750",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
