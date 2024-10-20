@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5d6c2ccd_be43d035",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1020839
+      },
+      "writtenOn": "2024-10-20T16:39:30Z",
+      "side": 1,
+      "message": "These are used in `packages/modules/Bluetooth/android/app/src/com/android/bluetooth/a2dp/A2dpCodecConfig.java`",
+      "revId": "ec3f06686f1aa2666b953b5c7d822dc4b83e3049",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
