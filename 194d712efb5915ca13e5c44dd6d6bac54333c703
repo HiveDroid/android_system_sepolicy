@@ -33,6 +33,24 @@
       "message": "Anything blocking this from being merged? I do not have merge permissions",
       "revId": "194d712efb5915ca13e5c44dd6d6bac54333c703",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9b46daae_6154790b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1292830
+      },
+      "writtenOn": "2024-10-20T16:50:15Z",
+      "side": 1,
+      "message": "To get approval, you need to reach out to the file owner. Please click \"SUGGEST OWNERS\" to get owner information.",
+      "parentUuid": "eec13aa8_5a8e07dd",
+      "revId": "194d712efb5915ca13e5c44dd6d6bac54333c703",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
