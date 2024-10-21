@@ -1,5 +1,46 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dfbf5375_a159b609",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1952023
+      },
+      "writtenOn": "2024-10-21T06:09:32Z",
+      "side": 1,
+      "message": "This is th",
+      "revId": "da1790534903bae3b3b8cde5e6fb9a3e9f91cd0a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "25a51833_22022e77",
+        "filename": "apex/com.android.uprobestats-file_contexts",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1952023
+      },
+      "writtenOn": "2024-10-21T06:09:32Z",
+      "side": 1,
+      "message": "Jeffrey, this is the alternative you suggested in aosp/3313598. Let me know which one you\u0027d like to move forward with. Thanks!",
+      "range": {
+        "startLine": 3,
+        "startChar": 0,
+        "endLine": 3,
+        "endChar": 59
+      },
+      "revId": "da1790534903bae3b3b8cde5e6fb9a3e9f91cd0a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
