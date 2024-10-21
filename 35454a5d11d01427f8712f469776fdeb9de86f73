@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3e9bc48f_d38cfd50",
+        "filename": "private/crosvm.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 211,
+      "author": {
+        "id": 1299283
+      },
+      "writtenOn": "2024-10-21T21:15:32Z",
+      "side": 1,
+      "message": "Nit: Drop this extra line.",
+      "revId": "35454a5d11d01427f8712f469776fdeb9de86f73",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "76375654_cea6efa8",
+        "filename": "private/crosvm.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 217,
+      "author": {
+        "id": 1299283
+      },
+      "writtenOn": "2024-10-21T21:15:32Z",
+      "side": 1,
+      "message": "Nit: drop the trailing spaces.",
+      "range": {
+        "startLine": 217,
+        "startChar": 84,
+        "endLine": 217,
+        "endChar": 85
+      },
+      "revId": "35454a5d11d01427f8712f469776fdeb9de86f73",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
