@@ -28,6 +28,7 @@ se_flags {
         "RELEASE_SUPERVISION_SERVICE",
         "RELEASE_HARDWARE_BLUETOOTH_RANGING_SERVICE",
         "RELEASE_UNLOCKED_STORAGE_API",
+        "RELEASE_DECOUPLE_TRUSTY_ON_DESKTOP_FROM_TRUSTZONE",
     ],
     export_to: ["all_selinux_flags"],
 }
