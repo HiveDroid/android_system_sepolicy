@@ -5,6 +5,11 @@ type crosvm_tmpfs, file_type;
 # Let crosvm open VM manager devices such as /dev/kvm.
 allow crosvm vm_manager_device_type:chr_file rw_file_perms;
 
+# TODO(b/355425880): This is a temporary workaround to allow decoupling Trusty on AL 
+# from Trustzone for storage on desktop. This patch add a new flag to revert b/357025924 
+# such that KeyMint VM can use crosvm directly. 
+is_flag_enabled(RELEASE_DECOUPLE_TRUSTY_ON_DESKTOP_FROM_TRUSTZONE, init_daemon_domain(crosvm))
+
 # Most other domains shouldn't access /dev/kvm.
 neverallow { domain -crosvm -ueventd -shell } kvm_device:chr_file getattr;
 neverallow { domain -crosvm -ueventd } kvm_device:chr_file ~getattr;
@@ -203,11 +208,16 @@ neverallow crosvm {
   -shell_data_file
 }:file read;
 
+
 # Only virtualizationmanager can run crosvm
 neverallow {
   domain
   -crosvm
   -virtualizationmanager
+# TODO(b/355425880): This is a temporary workaround to allow decoupling Trusty on AL 
+# from Trustzone for storage on desktop. This patch add a new flag to revert b/357025924 
+# such that KeyMint VM can use crosvm directly. 
+  is_flag_enabled(RELEASE_DECOUPLE_TRUSTY_ON_DESKTOP_FROM_TRUSTZONE, `-init')
 
   is_flag_enabled(RELEASE_AVF_ENABLE_EARLY_VM, `-early_virtmgr')
 } crosvm_exec:file no_x_file_perms;
