@@ -39,6 +39,30 @@
       },
       "revId": "1550e2d4d80c8a6c532f77e82ccb22830583e750",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "62184220_a3ade8f5",
+        "filename": "private/property_contexts",
+        "patchSetId": 3
+      },
+      "lineNbr": 605,
+      "author": {
+        "id": 1020839
+      },
+      "writtenOn": "2024-10-22T05:04:30Z",
+      "side": 1,
+      "message": "I have not made the original commit in BT module (Ia0aa8bdf03cb66b3d2957dee24a27669651eb123), just merely labeled the properties. I can upload a change to both places if you prefer that.",
+      "parentUuid": "a8a315ce_9fd11b8a",
+      "range": {
+        "startLine": 601,
+        "startChar": 0,
+        "endLine": 605,
+        "endChar": 45
+      },
+      "revId": "1550e2d4d80c8a6c532f77e82ccb22830583e750",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
