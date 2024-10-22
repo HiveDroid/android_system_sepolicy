@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "775afe0c_05de70d2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1710792
+      },
+      "writtenOn": "2024-10-22T22:37:27Z",
+      "side": 1,
+      "message": "```\n08-13 05:45:59.692   516   516 I auditd  : type\u003d1400 audit(0.0:6): avc:  denied  { sys_rawio } for  comm\u003d\"binder:516_2\" capability\u003d17  scontext\u003du:r:vold:s0 tcontext\u003du:r:vold:s0 tclass\u003dcapability permissive\u003d0\n08-13 05:45:59.692   516   516 I auditd  : type\u003d1400 audit(0.0:6): avc:  denied  { sys_rawio } for  comm\u003d\"binder:516_2\" capability\u003d17  scontext\u003du:r:vold:s0 tcontext\u003du:r:vold:s0 tclass\u003dcapability permissive\u003d0\n```",
+      "revId": "5cc07d813882fd5fc2aca575cc4041a1ce41aef7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
