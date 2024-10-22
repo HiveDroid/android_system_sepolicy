@@ -807,3 +807,8 @@ class user_namespace
 {
 	create
 }
+
+class secure_service
+{
+  use
+}
