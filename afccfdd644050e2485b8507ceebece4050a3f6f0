@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "f123d414_a0eef21e",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1949865
+      },
+      "writtenOn": "2024-10-22T20:29:08Z",
+      "side": 1,
+      "message": "Updated",
+      "parentUuid": "30a2916c_e1e4d66d",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 36
+      },
+      "revId": "afccfdd644050e2485b8507ceebece4050a3f6f0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "10cef233_3741f29d",
@@ -150,6 +174,30 @@
       "side": 1,
       "message": "There are definitely other users of this binary already! Tagged in Primiano in the other comment thread to address the library question.",
       "parentUuid": "a38f2c46_0345f4c7",
+      "range": {
+        "startLine": 597,
+        "startChar": 0,
+        "endLine": 599,
+        "endChar": 54
+      },
+      "revId": "afccfdd644050e2485b8507ceebece4050a3f6f0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1d13d1f3_5125d6de",
+        "filename": "private/system_server.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 599,
+      "author": {
+        "id": 1949865
+      },
+      "writtenOn": "2024-10-22T20:29:08Z",
+      "side": 1,
+      "message": "Updated to rely on perfetto_exec.\n\nThe other user I\u0027m aware of is statsd.\n\nFor some context on decision to exec over lib, see description of aosp/598774",
+      "parentUuid": "3f932316_299537b4",
       "range": {
         "startLine": 597,
         "startChar": 0,
