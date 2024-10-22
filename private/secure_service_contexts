@@ -1,0 +1,9 @@
+# Secure services contexts.
+#
+# This file defines all secure services available to VMs.
+# This file is read by virtmngr.
+#
+# Format:
+# <secure_service_name> <label>
+#
+# <secure_service_name> must be a string
