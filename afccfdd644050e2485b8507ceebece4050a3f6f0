@@ -234,6 +234,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "c7b01c87_209dd605",
+        "filename": "private/system_server.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 599,
+      "author": {
+        "id": 1040443
+      },
+      "writtenOn": "2024-10-22T23:23:01Z",
+      "side": 1,
+      "message": "I am not sure I would fold trigger_perfetto into perfetto_exec.\nPerfetto_exec should be used only for /ssytem/bin/perfetto, which is more privileged (allows to start tracing).\nWe are far more relaxed on trigger_perfetto, we want every untrusted app to run it.\ntrigger_perfetto cannot start any trace, can only signal the fact that a trigger has been hit.\nSo please don\u0027t relabel trigger_perfetto into perfetto_exec (or another domain) because all sort of apps today rely on being able to invoke trigger_perfetto\n\n\u003e Do you know if this is the only user of trigger_perfetto binary? Why does it need to run that anyway, could it use it as a library for instance?\n\n\nUsing a library is more bug-prone. Because the library would create a socket, create a thread and, in a nutshell, end up adding more \"state\" to system_server which will stick there, which is a receipt for stability and reliability issues.\nI was the owner of system_server I would forbid loading .so(s) within system_server, as each .so creates the opportunity for more bugs.\n\nThere is a beauty in fork+exec, which is, whatever happens will not affect the system_server process. Even if the library has a bug and crash, it will not crash system_Serer, but just the short-lived forked process.\nLikewise, if there is a (memory, resource, whatever) leak, the leak will not affect system_server.",
+      "parentUuid": "1d13d1f3_5125d6de",
+      "range": {
+        "startLine": 597,
+        "startChar": 0,
+        "endLine": 599,
+        "endChar": 54
+      },
+      "revId": "afccfdd644050e2485b8507ceebece4050a3f6f0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "cbc0b10a_b531ceeb",
         "filename": "private/system_server.te",
         "patchSetId": 1
@@ -269,6 +293,30 @@
       "side": 1,
       "message": "The strategy of calling Perfetto from the platform via exec has been well-discussed, but not by me - I think primarily between @primiano@google.com and @jeffv@google.com. I\u0027m under the impression that the same reasoning applies to the use of trigger_perfetto, but I\u0027d have to defer to them for the details and to Primiano specifically on the library question.",
       "parentUuid": "cbc0b10a_b531ceeb",
+      "range": {
+        "startLine": 1336,
+        "startChar": 0,
+        "endLine": 1346,
+        "endChar": 24
+      },
+      "revId": "afccfdd644050e2485b8507ceebece4050a3f6f0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7cab4bea_5d11e74c",
+        "filename": "private/system_server.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 1346,
+      "author": {
+        "id": 1040443
+      },
+      "writtenOn": "2024-10-22T23:23:01Z",
+      "side": 1,
+      "message": "I disagree with that comment. It\u0027s wrong in the way it\u0027s written.  forking **alone** is dangerous and racy and should be avoided.\nHOWEVER fork followed by an immediate exec() is absolutely safe (provided no other work happens between fork and exec). That\u0027s the way posix_spawn is implemented under the hoods (actually it\u0027s a vfork+exec)\n\nthe linked article (which is a 404 right now) likely talks on how forking (without exec-ing) in a multi-threaded environment is unsafe, because locks (and any shared state) can get into inconsistent state. but fork+exec is the way any unix-based operating system operates since the beginning of times. exec() replaces the full process image, so the lingering state of any locks and shared resources is irrelevant.",
+      "parentUuid": "636d7856_4464e9b3",
       "range": {
         "startLine": 1336,
         "startChar": 0,
