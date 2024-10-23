@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3d272f38_73a704d2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1889091
+      },
+      "writtenOn": "2024-10-23T17:35:50Z",
+      "side": 1,
+      "message": "OpenSource licensing is triggering due to mentions of the Third Party Licenses in the Test section of the commit. It\u0027s a false positive here.",
+      "revId": "ef742642a665e7151000536c32e59ba882b9549b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
