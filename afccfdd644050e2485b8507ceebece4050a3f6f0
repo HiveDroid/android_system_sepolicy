@@ -258,6 +258,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "bc51d398_681eb188",
+        "filename": "private/system_server.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 599,
+      "author": {
+        "id": 1170070
+      },
+      "writtenOn": "2024-10-23T03:06:53Z",
+      "side": 1,
+      "message": "\u003e So please don\u0027t relabel trigger_perfetto into perfetto_exec (or another domain) because all sort of apps today rely on being able to invoke trigger_perfetto\n\nAha, thanks for the correction. I was thinking that all of the users of perfetto  should also be able to run trigger_perfetto, but forgot that my suggestion would also restrict the existing permissions for trigger_perfetto. Totally agreed we don\u0027t want that.\n\nIt looks like apps currently have access to do this via this line in app.te: \n```\nallow appdomain system_file:file x_file_perms;\n```\n\nSo are we maybe this goes back to the original question - should we allow system_server to do the same for everything in system_file, or do something more complicated? It seems that the reasoning for removing this line had to do with concerns about fork/exec generally and not about the breadth of what was included in system_file, so perhaps the original proposal is best?",
+      "parentUuid": "c7b01c87_209dd605",
+      "range": {
+        "startLine": 597,
+        "startChar": 0,
+        "endLine": 599,
+        "endChar": 54
+      },
+      "revId": "afccfdd644050e2485b8507ceebece4050a3f6f0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "cbc0b10a_b531ceeb",
         "filename": "private/system_server.te",
         "patchSetId": 1
