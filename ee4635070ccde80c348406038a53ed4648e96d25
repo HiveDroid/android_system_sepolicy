@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b48b8537_866238c7",
+        "filename": "private/crosvm.te",
+        "patchSetId": 5
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-10-23T19:57:05Z",
+      "side": 1,
+      "message": "when will you be able to resolve this?",
+      "range": {
+        "startLine": 8,
+        "startChar": 21,
+        "endLine": 9,
+        "endChar": 39
+      },
+      "revId": "ee4635070ccde80c348406038a53ed4648e96d25",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
