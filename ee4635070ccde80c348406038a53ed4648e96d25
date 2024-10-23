@@ -22,6 +22,29 @@
       },
       "revId": "ee4635070ccde80c348406038a53ed4648e96d25",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9f2154bd_ec8566cf",
+        "filename": "private/crosvm.te",
+        "patchSetId": 5
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1958315
+      },
+      "writtenOn": "2024-10-23T20:04:26Z",
+      "side": 1,
+      "message": "Why doesn\u0027t AL create a similar early VM launcher like [1]? Then you don\u0027t need this workaround.\n\n[1] https://cs.android.com/android/platform/superproject/main/+/main:device/google/cuttlefish/guest/services/trusty_vm_launcher/;l\u003d1;drc\u003d657a9761e7e1362f411e3c08aa63e47aa691116f",
+      "range": {
+        "startLine": 11,
+        "startChar": 67,
+        "endLine": 11,
+        "endChar": 85
+      },
+      "revId": "ee4635070ccde80c348406038a53ed4648e96d25",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
