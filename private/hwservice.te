@@ -1,5 +1,4 @@
 type hal_lazy_test_hwservice, hwservice_manager_type, protected_hwservice;
-
 ###
 ### Neverallow rules
 ###
