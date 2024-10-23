@@ -1,5 +1,7 @@
 type hal_lazy_test_hwservice, hwservice_manager_type, protected_hwservice;
-
+until_board_api(202504, `
+    type hal_mediaquality_hwservice, hwservice_manager_type, protected_hwservice;
+')
 ###
 ### Neverallow rules
 ###
