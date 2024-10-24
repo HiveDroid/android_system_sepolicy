@@ -48,6 +48,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8b52446f_783e6df2",
+        "filename": "private/attributes",
+        "patchSetId": 2
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-10-24T01:13:43Z",
+      "side": 1,
+      "message": "yeah, this is intended.",
+      "parentUuid": "d5bbfab6_8d27bc4d",
+      "range": {
+        "startLine": 14,
+        "startChar": 0,
+        "endLine": 17,
+        "endChar": 2
+      },
+      "revId": "3e5b467382131b6bb9b627c872f221d630748649",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c103bad0_81de6e76",
