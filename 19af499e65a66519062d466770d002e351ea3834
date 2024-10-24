@@ -1,0 +1,45 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d55b6683_ef42fe5a",
+        "filename": "build/soong/service_fuzzer_bindings.go",
+        "patchSetId": 1
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-10-24T00:04:25Z",
+      "side": 1,
+      "message": "can you switch to Rust if you don\u0027t want to add a fuzzer?",
+      "range": {
+        "startLine": 59,
+        "startChar": 77,
+        "endLine": 59,
+        "endChar": 96
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "d5635dfd_ebd7b150",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "build/soong/service_fuzzer_bindings.go",
+              "range": {
+                "startLine": 59,
+                "startChar": 0,
+                "endLine": 60,
+                "endChar": 0
+              },
+              "replacement": "\t\t\"android.hardware.bluetooth.socket.IBluetoothSocket/default\":              []string{\"android.hardware.bluetooth-service.socket_fuzzer\"},\n"
+            }
+          ]
+        }
+      ],
+      "revId": "19af499e65a66519062d466770d002e351ea3834",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
