@@ -330,6 +330,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "7bf90f19_1488ee18",
+        "filename": "private/system_server.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 599,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2024-10-24T21:09:10Z",
+      "side": 1,
+      "message": "What apps can do is orthogonal to what `system_server` can do. The robustness needs of `system_server` are quite a bit higher than apps.\n\n\u003e  I think syssrv could still do dlopen() and run main, which does effectively the same, without being technically an exec()\n\nYes, this is likely true. Avoiding `exec()` isn\u0027t a security concern, it was intended to address reliability concerns by eliminating certain classes of bugs. See my other comment in this change.\n\nIf I\u0027m the only concerned person, and if we decide that exec is OK, then I\u0027d still recommend labeling the target of the exec. This accomplishes two things:\n\n1) Provides an accounting of what system_server can and can\u0027t exec, for future refactoring and to understand attack surface.\n2) Prevents an attacker who can gain code execution in `system_server` from being able to pivot and exec() binaries outside of a narrow allow-list.",
+      "parentUuid": "640479be_34401c17",
+      "range": {
+        "startLine": 597,
+        "startChar": 0,
+        "endLine": 599,
+        "endChar": 54
+      },
+      "revId": "afccfdd644050e2485b8507ceebece4050a3f6f0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "cbc0b10a_b531ceeb",
         "filename": "private/system_server.te",
         "patchSetId": 1
