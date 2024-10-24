@@ -397,6 +397,30 @@
       },
       "revId": "afccfdd644050e2485b8507ceebece4050a3f6f0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "038d47ca_868ba7cb",
+        "filename": "private/system_server.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 1346,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2024-10-24T20:10:12Z",
+      "side": 1,
+      "message": "I was the one who originally added this assertion. The linked article can be found on the WayBackMachine at https://web.archive.org/web/20180704134915/https://www.linuxprogrammingblog.com/threads-and-fork-think-twice-before-using-them \n\nHistorically we\u0027ve seen issues when exec() was used from within system_server. b/27994717 is one great example of this, and was one of the motivations for b/28035297.\n\nOne historic problem in Android has been not using `O_CLOEXEC` on file descriptors, which causes `system_server` file descriptors to leak to child processes. If the child process is long running, these leaked descriptors can hold onto resources that are intended to be deleted. The theory behind b/27994717 was that `logcat`, executed from `system_server`, were forcing file descriptors to remain open, eventually leading to FD exhaustion or other problems. The \"execve() and open file descriptors\" section of the linked article expands on the general problem. \n\nAndroid\u0027s `ProcessBuilder` code closes any open file descriptors prior to exec(), addressing this class of problems for people which happen to use this mechanism to spawn their programs. But there\u0027s no guarantee that people will use this mechanism. \n\nsystem_server is the most critical process in Android, and its stability is critical to the entire system. \n\n\u003e (provided no other work happens between fork and exec)\n\nThe linked article talks about issues with this logic, such as lock usage with things like malloc() or printf(). Although you\u0027re right in theory, it\u0027s really hard to do absolutely nothing between fork and exec.\n\nThe neverallow assertion was intended not for security, but to help with system stability. Taking a conservative approach to to exec() for system_server addresses a large class of common problems such a file descriptor leakage and holding locks. \n\nAndroid has been making good progress setting O_CLOEXEC on file descriptors. For applications, we test that all persistent file descriptors are marked O_CLOEXEC in the FileDescriptorTest CTS test. However, nothing similar exists for system_server.\n\nHaving said that, I agree with you that exec() is a clean way to separate out functionality and avoid polluting system_server state. Putting everything into one address space is also problematic. I\u0027ve debated with myself what is the best direction forward.",
+      "parentUuid": "7cab4bea_5d11e74c",
+      "range": {
+        "startLine": 1336,
+        "startChar": 0,
+        "endLine": 1346,
+        "endChar": 24
+      },
+      "revId": "afccfdd644050e2485b8507ceebece4050a3f6f0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
