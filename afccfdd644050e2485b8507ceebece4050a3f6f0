@@ -306,6 +306,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "640479be_34401c17",
+        "filename": "private/system_server.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 599,
+      "author": {
+        "id": 1170070
+      },
+      "writtenOn": "2024-10-24T19:21:25Z",
+      "side": 1,
+      "message": "To be absolutely clear, I retract my earlier concern about using system_file instead of something more specific, especially after learning that apps have access to it too!",
+      "parentUuid": "177ae527_eb7a3fce",
+      "range": {
+        "startLine": 597,
+        "startChar": 0,
+        "endLine": 599,
+        "endChar": 54
+      },
+      "revId": "afccfdd644050e2485b8507ceebece4050a3f6f0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "cbc0b10a_b531ceeb",
         "filename": "private/system_server.te",
         "patchSetId": 1
