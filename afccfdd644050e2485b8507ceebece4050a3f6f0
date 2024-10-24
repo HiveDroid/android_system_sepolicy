@@ -282,6 +282,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "177ae527_eb7a3fce",
+        "filename": "private/system_server.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 599,
+      "author": {
+        "id": 1040443
+      },
+      "writtenOn": "2024-10-24T18:00:33Z",
+      "side": 1,
+      "message": "I honestly don\u0027t see why we should restrict what system_server can exec too much if there is no domain transition. /system/bin is mostly toybox-like stuff. there is nothing in that that syssrv couldn\u0027t do by itself already. Also even if you restrict that, I think syssrv could still do dlopen() and run main, which does effectively the same, without being technically an exec()\n\nTL;DR I would imho leave this `allow system_server system_file:file execute_no_trans;`",
+      "parentUuid": "bc51d398_681eb188",
+      "range": {
+        "startLine": 597,
+        "startChar": 0,
+        "endLine": 599,
+        "endChar": 54
+      },
+      "revId": "afccfdd644050e2485b8507ceebece4050a3f6f0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "cbc0b10a_b531ceeb",
         "filename": "private/system_server.te",
         "patchSetId": 1
