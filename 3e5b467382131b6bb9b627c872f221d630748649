@@ -191,6 +191,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "e81617e5_7a0e0321",
+        "filename": "private/service.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-10-24T01:09:59Z",
+      "side": 1,
+      "message": "but I see you added starting_at_board_api elsewhere - I meant to remove this. I am hoping Inseob will answer, I thought if we add them in public once, we don\u0027t need to add them twice.",
+      "parentUuid": "219fc74a_35738365",
+      "range": {
+        "startLine": 31,
+        "startChar": 0,
+        "endLine": 31,
+        "endChar": 15
+      },
+      "revId": "3e5b467382131b6bb9b627c872f221d630748649",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "e9c41285_91aabff0",
         "filename": "public/hwservice.te",
         "patchSetId": 2
