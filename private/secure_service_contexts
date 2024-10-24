@@ -7,3 +7,7 @@
 # <secure_service_name> <label>
 #
 # <secure_service_name> must be a string
+
+# Example secure service that can be used for end-to-end integration of
+# custom smcs filtering on devices with pkvm hypervisor.
+test_pkvm_secure_service u:object_r:test_pkvm_secure_service:s0
