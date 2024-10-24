@@ -215,6 +215,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "626b1165_5ac2e46d",
+        "filename": "private/service.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-10-24T01:13:12Z",
+      "side": 1,
+      "message": "that was the original design (`starting_at_board_api` applied only to `public`) but it was changed. We now require both. The rationale is to support renaming and removal in the future.",
+      "parentUuid": "e81617e5_7a0e0321",
+      "range": {
+        "startLine": 31,
+        "startChar": 0,
+        "endLine": 31,
+        "endChar": 15
+      },
+      "revId": "3e5b467382131b6bb9b627c872f221d630748649",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "e9c41285_91aabff0",
         "filename": "public/hwservice.te",
         "patchSetId": 2
