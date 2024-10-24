@@ -481,6 +481,7 @@ is_flag_enabled(RELEASE_AVF_SUPPORT_CUSTOM_VM_WITH_PARAVIRTUALIZED_DEVICES, `
 
 is_flag_enabled(RELEASE_AVF_ENABLE_VM_TO_SECURE_SERVICES_ALLOWLIST, `
   allow shell secure_service_contexts_file:file r_file_perms;
+  allow shell test_pkvm_secure_service:secure_service use;
 ')
 
 # Everything is labeled as rootfs in recovery mode. Allow shell to
