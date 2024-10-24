@@ -119,6 +119,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f5110b3c_be53b7c7",
+        "filename": "private/hal_mediaquality.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 3255530
+      },
+      "writtenOn": "2024-10-24T20:59:18Z",
+      "side": 1,
+      "message": "As Inseob\u0027s previous comment, we now require to add both in public and private",
+      "parentUuid": "bff120ff_d491d75f",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 21
+      },
+      "revId": "3e5b467382131b6bb9b627c872f221d630748649",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "bbc9c740_54a380f9",
