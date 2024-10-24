@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9e1912cb_86c4fd63",
+        "filename": "private/attributes",
+        "patchSetId": 2
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-10-24T00:01:00Z",
+      "side": 1,
+      "message": "@inseob - do we really need until_board_api in private and starting_at_board_api in public? see public/attributes",
+      "range": {
+        "startLine": 14,
+        "startChar": 0,
+        "endLine": 17,
+        "endChar": 2
+      },
+      "revId": "3e5b467382131b6bb9b627c872f221d630748649",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c103bad0_81de6e76",
+        "filename": "private/hal_mediaquality.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-10-24T00:01:00Z",
+      "side": 1,
+      "message": "since this is private, it should also always work, no?",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 21
+      },
+      "revId": "3e5b467382131b6bb9b627c872f221d630748649",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bbc9c740_54a380f9",
+        "filename": "private/hwservice.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-10-24T00:01:00Z",
+      "side": 1,
+      "message": "delete, no hwservice is required",
+      "range": {
+        "startLine": 2,
+        "startChar": 0,
+        "endLine": 4,
+        "endChar": 2
+      },
+      "revId": "3e5b467382131b6bb9b627c872f221d630748649",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "72710205_5b176a7a",
+        "filename": "private/service.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-10-24T00:01:00Z",
+      "side": 1,
+      "message": "okay, this is also wrong, this means it gets deleted next year, same on all the \u0027until_board_api\u0027 things. If this already got merged, can you go back and fix this? As soon as we try to update devices to 2026, it would break",
+      "range": {
+        "startLine": 31,
+        "startChar": 0,
+        "endLine": 31,
+        "endChar": 15
+      },
+      "revId": "3e5b467382131b6bb9b627c872f221d630748649",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e9c41285_91aabff0",
+        "filename": "public/hwservice.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-10-24T00:01:00Z",
+      "side": 1,
+      "message": "delete",
+      "range": {
+        "startLine": 36,
+        "startChar": 0,
+        "endLine": 38,
+        "endChar": 2
+      },
+      "revId": "3e5b467382131b6bb9b627c872f221d630748649",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
