@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "d5bbfab6_8d27bc4d",
+        "filename": "private/attributes",
+        "patchSetId": 2
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 3255530
+      },
+      "writtenOn": "2024-10-24T00:20:39Z",
+      "side": 1,
+      "message": "from @inseob@google.com comments on previous media quality service CL(aosp/3291941). \n\n\"We\u0027re now adding a new system service. It\u0027ll be public starting from 202504 as 202404 is already frozen. Until then (24Q4 / 25Q1) it\u0027ll be private. So I think what we want to do here is to make the new types and attributes as private on 202404, and public starting from 202504.\n\nIf this makes sense, can you add public/ changes also to private/ somewhere with until_board_api macro...\n\nuntil_board_api(202504, `\n    hal_attribute(mediaquality);\n    type hal_mediaquality_hwservice, hwservice_manager_type, protected_hwservice;\n    type media_quality_service, app_api_service, ephemeral_app_api_service, system_server_service, service_manager_type;\n    type hal_mediaquality_service, protected_service, hal_service_type, service_manager_type;\n    \n... and then remove starting_at_board_api from private/service_contexts, private/su.te, and private/system_server.te?\"",
+      "parentUuid": "9e1912cb_86c4fd63",
+      "range": {
+        "startLine": 14,
+        "startChar": 0,
+        "endLine": 17,
+        "endChar": 2
+      },
+      "revId": "3e5b467382131b6bb9b627c872f221d630748649",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "c103bad0_81de6e76",
         "filename": "private/hal_mediaquality.te",
         "patchSetId": 2
@@ -49,6 +73,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "bff120ff_d491d75f",
+        "filename": "private/hal_mediaquality.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 3255530
+      },
+      "writtenOn": "2024-10-24T00:20:39Z",
+      "side": 1,
+      "message": "Without guarding with this macro, there will be error on target `cf_x86_64_only_phone-next-userdebug` during the presubmit. But service starts fine locally with and without the macro.",
+      "parentUuid": "c103bad0_81de6e76",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 21
+      },
+      "revId": "3e5b467382131b6bb9b627c872f221d630748649",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "bbc9c740_54a380f9",
         "filename": "private/hwservice.te",
         "patchSetId": 2
@@ -60,6 +108,30 @@
       "writtenOn": "2024-10-24T00:01:00Z",
       "side": 1,
       "message": "delete, no hwservice is required",
+      "range": {
+        "startLine": 2,
+        "startChar": 0,
+        "endLine": 4,
+        "endChar": 2
+      },
+      "revId": "3e5b467382131b6bb9b627c872f221d630748649",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b3db89b9_bbcecf08",
+        "filename": "private/hwservice.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 3255530
+      },
+      "writtenOn": "2024-10-24T00:20:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bbc9c740_54a380f9",
       "range": {
         "startLine": 2,
         "startChar": 0,
@@ -95,6 +167,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "219fc74a_35738365",
+        "filename": "private/service.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 3255530
+      },
+      "writtenOn": "2024-10-24T00:20:39Z",
+      "side": 1,
+      "message": "I see, so this should be guarded with `starting_at_board_api`, since this is for 2025 q2?",
+      "parentUuid": "72710205_5b176a7a",
+      "range": {
+        "startLine": 31,
+        "startChar": 0,
+        "endLine": 31,
+        "endChar": 15
+      },
+      "revId": "3e5b467382131b6bb9b627c872f221d630748649",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "e9c41285_91aabff0",
         "filename": "public/hwservice.te",
         "patchSetId": 2
@@ -106,6 +202,30 @@
       "writtenOn": "2024-10-24T00:01:00Z",
       "side": 1,
       "message": "delete",
+      "range": {
+        "startLine": 36,
+        "startChar": 0,
+        "endLine": 38,
+        "endChar": 2
+      },
+      "revId": "3e5b467382131b6bb9b627c872f221d630748649",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "82cc7800_39071ed5",
+        "filename": "public/hwservice.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 3255530
+      },
+      "writtenOn": "2024-10-24T00:20:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e9c41285_91aabff0",
       "range": {
         "startLine": 36,
         "startChar": 0,
