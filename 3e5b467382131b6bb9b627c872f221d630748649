@@ -333,6 +333,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "70606fbe_50372e7e",
+        "filename": "private/service.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 3255530
+      },
+      "writtenOn": "2024-10-25T02:00:18Z",
+      "side": 1,
+      "message": "I see, thanks for the information!",
+      "parentUuid": "1bac2feb_c2f20896",
+      "range": {
+        "startLine": 31,
+        "startChar": 0,
+        "endLine": 31,
+        "endChar": 15
+      },
+      "revId": "3e5b467382131b6bb9b627c872f221d630748649",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e9c41285_91aabff0",
