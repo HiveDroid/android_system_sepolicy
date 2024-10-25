@@ -311,6 +311,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "1bac2feb_c2f20896",
+        "filename": "private/service.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-10-25T01:56:24Z",
+      "side": 1,
+      "message": "in `private` we should use `until_board_api`. Literally it means \"this is private until 202504\". In public we have `starting_board_api` which means \"this will be public since 202504\".\n\nSo this is correct.",
+      "parentUuid": "71de9743_bf727afc",
+      "range": {
+        "startLine": 31,
+        "startChar": 0,
+        "endLine": 31,
+        "endChar": 15
+      },
+      "revId": "3e5b467382131b6bb9b627c872f221d630748649",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "e9c41285_91aabff0",
         "filename": "public/hwservice.te",
         "patchSetId": 2
