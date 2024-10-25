@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "283726f1_1a5cfa7a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1432579
+      },
+      "writtenOn": "2024-10-25T13:16:24Z",
+      "side": 1,
+      "message": "These patches are part 1 of 3 for the custom smcs filtering project (go/pkvm-pvm-allow-vendor-tz-services-access).\n\nI intended to merge them once all 3 parts are ready, but sending out for an early review to make sure that approach makes sense",
+      "revId": "bde9655225d35020c6581b3a15ff4765bf4f502b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
