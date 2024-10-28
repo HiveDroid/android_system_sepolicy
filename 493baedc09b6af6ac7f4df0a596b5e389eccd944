@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f6324b7d_32cc119a",
+        "filename": "private/vmlauncher_app.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-10-28T07:42:18Z",
+      "side": 1,
+      "message": "why does app need to listen on vsock? I thought it only connects to the guest on vsock?",
+      "range": {
+        "startLine": 24,
+        "startChar": 72,
+        "endLine": 24,
+        "endChar": 85
+      },
+      "revId": "493baedc09b6af6ac7f4df0a596b5e389eccd944",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
