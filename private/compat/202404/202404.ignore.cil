@@ -18,6 +18,7 @@
     hal_mediaquality_service
     intrusion_detection_service
     media_quality_service
+    pbtombstone_exec
     proc_cgroups
     proc_compaction_proactiveness
     profcollectd_etr_prop
