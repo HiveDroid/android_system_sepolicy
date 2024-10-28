@@ -326,6 +326,10 @@ expandattribute halclientdomain true;
 # HALs should be able to communicate with those devices through sockets.
 attribute hal_automotive_socket_exemption;
 
+# Provides access to platform update services.
+# WARNING: USE OF THIS ATTRIBUTE WILL RESULT IN FAILING CTS!
+attribute update_provider;
+
 # HALs
 hal_attribute(allocator);
 hal_attribute(atrace);
