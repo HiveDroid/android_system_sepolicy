@@ -33,6 +33,52 @@
       "message": "This mostly LGTM. Two points for discussion:\n\n1. I don\u0027t see the value in flag gating the sepolicy. Presumably the code using this is itself gated, so gating the sepolicy seems unnecessary.\n2. Calling something \"secure\" implies that the other things are not secure, or less secure, which isn\u0027t the case here. In this case, IIUC, you\u0027re referring to services provided by ARM\u0027s concept of a \"secure world\". In any case, can we call this something else that doesn\u0027t imply that other things are less secure? tee_service_contexts?",
       "revId": "6ad58f5791863406e8e658faaa7343cb68b71ce0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "daf8f283_f4eb7390",
+        "filename": "flagging/Android.bp",
+        "patchSetId": 5
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1942270
+      },
+      "writtenOn": "2024-10-28T10:07:23Z",
+      "side": 1,
+      "message": "Q: Who ends up setting this flag ?",
+      "range": {
+        "startLine": 26,
+        "startChar": 9,
+        "endLine": 26,
+        "endChar": 59
+      },
+      "revId": "6ad58f5791863406e8e658faaa7343cb68b71ce0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9846f5e6_d9fa55ae",
+        "filename": "private/access_vectors",
+        "patchSetId": 5
+      },
+      "lineNbr": 813,
+      "author": {
+        "id": 1942270
+      },
+      "writtenOn": "2024-10-28T10:07:23Z",
+      "side": 1,
+      "message": "SUPERNIT: Alignment ?",
+      "range": {
+        "startLine": 813,
+        "startChar": 2,
+        "endLine": 813,
+        "endChar": 5
+      },
+      "revId": "6ad58f5791863406e8e658faaa7343cb68b71ce0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
