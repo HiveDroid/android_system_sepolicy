@@ -16,6 +16,24 @@
       "message": "Don\u0027t think you should need this one anymore: aosp/3312081",
       "revId": "957bb1148787cd7030a9e114c0c55763e3a30050",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "82fb931a_0941356a",
+        "filename": "private/domain.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 420,
+      "author": {
+        "id": 1899520
+      },
+      "writtenOn": "2024-10-29T16:34:56Z",
+      "side": 1,
+      "message": "Feel free to make the edit if you think the CP on this branch should be different.",
+      "parentUuid": "c0d7284f_750617b2",
+      "revId": "957bb1148787cd7030a9e114c0c55763e3a30050",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
