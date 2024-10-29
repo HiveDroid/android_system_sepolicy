@@ -1,5 +1,23 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ec3317c6_76094766",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3693645
+      },
+      "writtenOn": "2024-10-29T08:09:04Z",
+      "side": 1,
+      "message": "New update",
+      "revId": "3941b6874350fb1c8558fcd539ec0ec5038c1d7e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
