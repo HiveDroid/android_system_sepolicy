@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c405d349_f08257e2",
+        "filename": "private/crosvm.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 118,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-10-29T06:10:59Z",
+      "side": 1,
+      "message": "This is broader than we need. Can we label the file in the terminal app\u0027s internal storage differently, and give crosvm access to that label only?",
+      "range": {
+        "startLine": 117,
+        "startChar": 0,
+        "endLine": 118,
+        "endChar": 47
+      },
+      "revId": "9a94b61094947a4f4614698f584ca89c21177952",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
