@@ -22,6 +22,30 @@
       },
       "revId": "9a94b61094947a4f4614698f584ca89c21177952",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "64bbabf2_ef225239",
+        "filename": "private/crosvm.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 118,
+      "author": {
+        "id": 1724998
+      },
+      "writtenOn": "2024-10-29T06:18:07Z",
+      "side": 1,
+      "message": "I thought about it but I don\u0027t see any app specific paths having unique labels today. \n\nPlease confirm if I understand this correctly:\n\nhttps://source.corp.google.com/h/googleplex-android/platform/superproject/main/+/main:system/sepolicy/private/file_contexts;l\u003d575\n\nWe need to add a unique label\n\n```\n/data/data/com.google.android.virtualization.terminal(/.*)? u:object_r:terminal_data_file:s0\n\ntype terminal_data_file, file_type, data_file_type\n```\n\nAnd then use this label for crosvm settings ?",
+      "parentUuid": "c405d349_f08257e2",
+      "range": {
+        "startLine": 117,
+        "startChar": 0,
+        "endLine": 118,
+        "endChar": 47
+      },
+      "revId": "9a94b61094947a4f4614698f584ca89c21177952",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
