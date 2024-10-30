@@ -299,6 +299,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "1ab277b0_bd789dbd",
+        "filename": "private/wifi_mainline_supplicant.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-10-30T09:52:35Z",
+      "side": 1,
+      "message": "My point is that it should start as user wifi, not root. The reason it currently starts as root is due to reasons that are no longer relevant. This suggestion is not blocking this change, but please file a bug for yourself to fix it.",
+      "parentUuid": "54ec67d9_e52326f8",
+      "range": {
+        "startLine": 9,
+        "startChar": 70,
+        "endLine": 9,
+        "endChar": 76
+      },
+      "revId": "aedb273030df81fbe9c61b8a499672a93e630a2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "6cd3ee6b_f5c9632d",
         "filename": "private/wifi_mainline_supplicant.te",
         "patchSetId": 3
@@ -548,6 +572,30 @@
       "side": 1,
       "message": "Also note that the directory is created properly when the process can access the `wifi_data_file` file context (like in this CL).\n\nHowever, it fails when I switch to the separate `mainline_supplicant_data_file` context.",
       "parentUuid": "90ee4c65_73e2db44",
+      "range": {
+        "startLine": 13,
+        "startChar": 39,
+        "endLine": 13,
+        "endChar": 74
+      },
+      "revId": "aedb273030df81fbe9c61b8a499672a93e630a2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "12f02af5_2022f5b0",
+        "filename": "private/wifi_mainline_supplicant.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-10-30T09:52:35Z",
+      "side": 1,
+      "message": "Any new selinux denials? did you update the sepolicy to accommodate for the change in label?",
+      "parentUuid": "12d1f7db_5c920b6c",
       "range": {
         "startLine": 13,
         "startChar": 39,
