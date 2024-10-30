@@ -22,6 +22,30 @@
       },
       "revId": "dde431c9598c35f9e7b395668055bdb9cce737a1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3a3be473_6fd6da8f",
+        "filename": "private/wifi_mainline_supplicant.te",
+        "patchSetId": 7
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1882601
+      },
+      "writtenOn": "2024-10-30T22:06:12Z",
+      "side": 1,
+      "message": "The latest CL should be updated with the file permissions.",
+      "parentUuid": "d4139f50_f931d76d",
+      "range": {
+        "startLine": 12,
+        "startChar": 31,
+        "endLine": 12,
+        "endChar": 45
+      },
+      "revId": "dde431c9598c35f9e7b395668055bdb9cce737a1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }

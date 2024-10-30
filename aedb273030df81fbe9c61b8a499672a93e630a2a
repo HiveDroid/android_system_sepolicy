@@ -321,6 +321,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "febf8f17_8237b59a",
+        "filename": "private/wifi_mainline_supplicant.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1882601
+      },
+      "writtenOn": "2024-10-30T22:06:12Z",
+      "side": 1,
+      "message": "Ack - I created b/376525695 to track this and added you to the CC list.",
+      "parentUuid": "1ab277b0_bd789dbd",
+      "range": {
+        "startLine": 9,
+        "startChar": 70,
+        "endLine": 9,
+        "endChar": 76
+      },
+      "revId": "aedb273030df81fbe9c61b8a499672a93e630a2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6cd3ee6b_f5c9632d",
@@ -405,6 +429,30 @@
       "side": 1,
       "message": "Done",
       "parentUuid": "5db01a96_e6eb6f76",
+      "range": {
+        "startLine": 11,
+        "startChar": 0,
+        "endLine": 11,
+        "endChar": 56
+      },
+      "revId": "aedb273030df81fbe9c61b8a499672a93e630a2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d14dd119_76d83716",
+        "filename": "private/wifi_mainline_supplicant.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1882601
+      },
+      "writtenOn": "2024-10-30T22:06:12Z",
+      "side": 1,
+      "message": "Re-added to fix an Selinux denial I was noticing.",
+      "parentUuid": "8729951d_bb1e7bb7",
       "range": {
         "startLine": 11,
         "startChar": 0,
@@ -596,6 +644,30 @@
       "side": 1,
       "message": "Any new selinux denials? did you update the sepolicy to accommodate for the change in label?",
       "parentUuid": "12d1f7db_5c920b6c",
+      "range": {
+        "startLine": 13,
+        "startChar": 39,
+        "endLine": 13,
+        "endChar": 74
+      },
+      "revId": "aedb273030df81fbe9c61b8a499672a93e630a2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "83169166_b4665514",
+        "filename": "private/wifi_mainline_supplicant.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1882601
+      },
+      "writtenOn": "2024-10-30T22:06:12Z",
+      "side": 1,
+      "message": "I\u0027m not seeing any Selinux denials.\n\nThe latest patchset should contain the updated file_context that I\u0027m using.\n\nSince the `mainline_supplicant_data_file` directory is located inside of the `wifi_data_file` directory, is there a chance that the two policies might be interfering with each other?",
+      "parentUuid": "12f02af5_2022f5b0",
       "range": {
         "startLine": 13,
         "startChar": 39,
