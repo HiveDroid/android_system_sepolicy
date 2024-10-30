@@ -425,9 +425,19 @@ allow { domain -appdomain -rs } cgroup_v2:dir w_dir_perms;
 allow { domain -appdomain -rs } cgroup_v2:file w_file_perms;
 
 allow domain cgroup_desc_file:file r_file_perms;
+<<<<<<< HEAD   (7dfc55 Merge "Add gpu_device access to isolated_compute_app" into a)
+||||||| BASE
+=======
+allow domain cgroup_desc_api_file:file r_file_perms;
+>>>>>>> BRANCH (957bb1 Allow access to cgroups.json files)
 allow domain cgroup_rc_file:dir search;
 allow domain cgroup_rc_file:file r_file_perms;
 allow domain task_profiles_file:file r_file_perms;
+<<<<<<< HEAD   (7dfc55 Merge "Add gpu_device access to isolated_compute_app" into a)
+||||||| BASE
+=======
+allow domain task_profiles_api_file:file r_file_perms;
+>>>>>>> BRANCH (957bb1 Allow access to cgroups.json files)
 allow domain vendor_cgroup_desc_file:file r_file_perms;
 allow domain vendor_task_profiles_file:file r_file_perms;
 
@@ -1234,6 +1244,11 @@ full_treble_only(`
   } {
     system_file_type
     -cgroup_desc_file
+<<<<<<< HEAD   (7dfc55 Merge "Add gpu_device access to isolated_compute_app" into a)
+||||||| BASE
+=======
+    -cgroup_desc_api_file
+>>>>>>> BRANCH (957bb1 Allow access to cgroups.json files)
     -crash_dump_exec
     -file_contexts_file
     -netutils_wrapper_exec
