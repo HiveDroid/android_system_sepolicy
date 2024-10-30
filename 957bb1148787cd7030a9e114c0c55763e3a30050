@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "229a0518_c629fafc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1899520
+      },
+      "writtenOn": "2024-10-30T02:34:14Z",
+      "side": 1,
+      "message": "This CL breaks CTS SELinuxNeverallowRulesTest unless it is also included in the CTS branch\nb/372849269#comment5",
+      "parentUuid": "94e15101_e8d66576",
+      "revId": "957bb1148787cd7030a9e114c0c55763e3a30050",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c0d7284f_750617b2",
