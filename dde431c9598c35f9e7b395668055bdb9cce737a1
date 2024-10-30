@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d4139f50_f931d76d",
+        "filename": "private/wifi_mainline_supplicant.te",
+        "patchSetId": 7
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-10-30T09:53:46Z",
+      "side": 1,
+      "message": "did you update these permissions?",
+      "range": {
+        "startLine": 12,
+        "startChar": 31,
+        "endLine": 12,
+        "endChar": 45
+      },
+      "revId": "dde431c9598c35f9e7b395668055bdb9cce737a1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
