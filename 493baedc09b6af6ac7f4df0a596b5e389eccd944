@@ -70,6 +70,30 @@
       },
       "revId": "493baedc09b6af6ac7f4df0a596b5e389eccd944",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d97f691c_728c7cd1",
+        "filename": "private/vmlauncher_app.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1950816
+      },
+      "writtenOn": "2024-10-30T02:19:30Z",
+      "side": 1,
+      "message": "Decided to create vsock socket in the guest, but already port forwarding implementation is completed, so we agreed to land current code in advance, and fix code not to create vsock socket by the host in the future.",
+      "parentUuid": "ae9714e6_72faff0c",
+      "range": {
+        "startLine": 24,
+        "startChar": 72,
+        "endLine": 24,
+        "endChar": 85
+      },
+      "revId": "493baedc09b6af6ac7f4df0a596b5e389eccd944",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
