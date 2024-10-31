@@ -70,6 +70,30 @@
       },
       "revId": "c5c9753afeec9d9145c28e856f1f63d1a573d47e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "efcdc029_13eee5d4",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1020839
+      },
+      "writtenOn": "2024-10-31T20:13:14Z",
+      "side": 1,
+      "message": "The documentation explicitly says we must label it like that:\nhttps://source.android.com/docs/core/ota/dynamic_partitions/implement#selinux-legacy\n\nSome implementation examples:\nhttps://android.googlesource.com/device/google/crosshatch-sepolicy/+/858d239311068335040827aa9e4b7312f7a6ee7a%5E!/#F0\n\nhttps://android.googlesource.com/device/google/bonito-sepolicy/+/5eb03d529a2e7a280a000a2fc296f2b94d471b3c%5E%21/#F0\n\nhttps://github.com/LineageOS/android_device_xiaomi_sm6150-common/commit/ffd0ded683dce05cdc2d216a95232092a7281367",
+      "parentUuid": "e17b546f_9dbb56fe",
+      "range": {
+        "startLine": 14,
+        "startChar": 0,
+        "endLine": 14,
+        "endChar": 62
+      },
+      "revId": "c5c9753afeec9d9145c28e856f1f63d1a573d47e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
