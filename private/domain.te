@@ -1746,6 +1746,7 @@ neverallow {
   domain
   -artd # compile secondary dex files
   -installd
+  -vmlauncher_app
 } {
   privapp_data_file
   app_data_file
