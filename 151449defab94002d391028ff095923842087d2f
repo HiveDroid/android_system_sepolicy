@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "f77a97b6_327d7dfb",
+        "filename": "private/apexd.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 229,
+      "author": {
+        "id": 2036855
+      },
+      "writtenOn": "2024-11-01T14:05:39Z",
+      "side": 1,
+      "message": "Sounds good, I\u0027ve added a comment",
+      "parentUuid": "89646e3a_ff98a51d",
+      "range": {
+        "startLine": 229,
+        "startChar": 0,
+        "endLine": 229,
+        "endChar": 10
+      },
+      "revId": "151449defab94002d391028ff095923842087d2f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "fb5c1770_a0eb85de",
         "filename": "private/domain.te",
         "patchSetId": 1
@@ -49,6 +73,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "5cfd7fdd_d2b9f886",
+        "filename": "private/domain.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 1776,
+      "author": {
+        "id": 2036855
+      },
+      "writtenOn": "2024-11-01T14:05:39Z",
+      "side": 1,
+      "message": "Thanks, I\u0027ve added a comment",
+      "parentUuid": "fb5c1770_a0eb85de",
+      "range": {
+        "startLine": 1776,
+        "startChar": 3,
+        "endLine": 1776,
+        "endChar": 18
+      },
+      "revId": "151449defab94002d391028ff095923842087d2f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "97abcedb_68af431e",
         "filename": "private/vdc.te",
         "patchSetId": 1
@@ -60,6 +108,30 @@
       "writtenOn": "2024-11-01T12:56:59Z",
       "side": 1,
       "message": "Please add this is in your device specific policy instead of here.",
+      "range": {
+        "startLine": 8,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 33
+      },
+      "revId": "151449defab94002d391028ff095923842087d2f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "25082d1e_d78b4006",
+        "filename": "private/vdc.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 2036855
+      },
+      "writtenOn": "2024-11-01T14:05:39Z",
+      "side": 1,
+      "message": "Done!",
+      "parentUuid": "97abcedb_68af431e",
       "range": {
         "startLine": 8,
         "startChar": 0,
