@@ -122,7 +122,7 @@ is_flag_enabled(RELEASE_AVF_SUPPORT_CUSTOM_VM_WITH_PARAVIRTUALIZED_DEVICES, `
   allow crosvm audioserver_service:service_manager find;
 
   # Allow crosvm to mount fuse path in guest VM through virtiofs
-  allow crosvm fuse:file create_file_perms;
+  allow crosvm fuse:file { create_file_perms x_file_perms };
   allow crosvm fuse:dir create_dir_perms;
   allow crosvm mnt_user_file:dir search;
 
