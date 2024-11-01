@@ -13,5 +13,32 @@
     binderfs_logs_transaction_history
     proc_compaction_proactiveness
     proc_cgroups
+<<<<<<< HEAD   (d6e8ef Merge "Update 24q4 sepolicy.conf file to match aosp/3309521")
     sysfs_udc
+||||||| BASE
+    ranging_service
+    supervision_service
+    sysfs_udc
+    app_function_service
+    virtual_fingerprint
+    virtual_fingerprint_exec
+    virtual_face
+    virtual_face_exec
+    hal_mediaquality_service
+    media_quality_service
+    advanced_protection_service
+    sysfs_firmware_acpi_tables
+=======
+    ranging_service
+    supervision_service
+    app_function_service
+    virtual_fingerprint
+    virtual_fingerprint_exec
+    virtual_face
+    virtual_face_exec
+    hal_mediaquality_service
+    media_quality_service
+    advanced_protection_service
+    sysfs_firmware_acpi_tables
+>>>>>>> CHANGE (abfc8b Revert^5 "Allow system server to access udc sysfs")
   ))
