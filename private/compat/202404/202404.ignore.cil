@@ -11,6 +11,10 @@
     binderfs_logs_transactions
     binderfs_logs_transaction_history
     proc_cgroups
+<<<<<<< PATCH SET (2cd554 Revert^5 "Allow system server to access udc sysfs")
+||||||| BASE
+    sysfs_udc
+=======
     ranging_service
     supervision_service
     sysfs_udc
@@ -23,4 +27,5 @@
     media_quality_service
     advanced_protection_service
     sysfs_firmware_acpi_tables
+>>>>>>> BASE      (aa01f6 Merge "VmTerminalApp can create and manage vsock socket." in)
   ))
