@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "23dc49a3_dc6a3f97",
+        "filename": "private/domain.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 1749,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-11-01T17:54:18Z",
+      "side": 1,
+      "message": "Please do mention that this app still cannot relabel files that belong to other apps due to UID mismatch.",
+      "range": {
+        "startLine": 1749,
+        "startChar": 3,
+        "endLine": 1749,
+        "endChar": 17
+      },
+      "revId": "13dcb8a22baea80d47aee9d9a296ea18520d9fd0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2044a9fd_a54f4514",
+        "filename": "private/domain.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 1754,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-11-01T17:54:18Z",
+      "side": 1,
+      "message": "THis is broader than what we want.\n\n```\nneverallow {\n    domain\n    -artd\n    -installd\n} {\n  app_data_file\n  is_flag...\n}:dir_file_class_set { ...} ;\n\nneverallow {\n    domain\n    -art\n    -installd\n    -vmlauncher_app\n} {\n    privapp_data_file\n}:dir_file_class_set { ...} ;\n```",
+      "range": {
+        "startLine": 1745,
+        "startChar": 0,
+        "endLine": 1754,
+        "endChar": 47
+      },
+      "revId": "13dcb8a22baea80d47aee9d9a296ea18520d9fd0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d09042ee_a28a152e",
+        "filename": "private/vmlauncher_app.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-11-01T17:54:18Z",
+      "side": 1,
+      "message": "why is this needed?",
+      "range": {
+        "startLine": 17,
+        "startChar": 58,
+        "endLine": 17,
+        "endChar": 63
+      },
+      "revId": "13dcb8a22baea80d47aee9d9a296ea18520d9fd0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
