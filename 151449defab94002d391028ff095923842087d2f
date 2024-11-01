@@ -48,6 +48,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "41de9598_157de677",
+        "filename": "private/apexd.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 229,
+      "author": {
+        "id": 2036855
+      },
+      "writtenOn": "2024-11-01T14:40:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f77a97b6_327d7dfb",
+      "range": {
+        "startLine": 229,
+        "startChar": 0,
+        "endLine": 229,
+        "endChar": 10
+      },
+      "revId": "151449defab94002d391028ff095923842087d2f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "fb5c1770_a0eb85de",
@@ -95,6 +119,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "33ba4e0a_d264a0b2",
+        "filename": "private/domain.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 1776,
+      "author": {
+        "id": 2036855
+      },
+      "writtenOn": "2024-11-01T14:40:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5cfd7fdd_d2b9f886",
+      "range": {
+        "startLine": 1776,
+        "startChar": 3,
+        "endLine": 1776,
+        "endChar": 18
+      },
+      "revId": "151449defab94002d391028ff095923842087d2f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "97abcedb_68af431e",
@@ -132,6 +180,30 @@
       "side": 1,
       "message": "Done!",
       "parentUuid": "97abcedb_68af431e",
+      "range": {
+        "startLine": 8,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 33
+      },
+      "revId": "151449defab94002d391028ff095923842087d2f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9c17340a_1febb890",
+        "filename": "private/vdc.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 2036855
+      },
+      "writtenOn": "2024-11-01T14:40:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "25082d1e_d78b4006",
       "range": {
         "startLine": 8,
         "startChar": 0,
