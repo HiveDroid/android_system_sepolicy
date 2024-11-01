@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "89646e3a_ff98a51d",
+        "filename": "private/apexd.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 229,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-11-01T12:56:59Z",
+      "side": 1,
+      "message": "same about the comments. See line 220 for a good example of a comment. In your case, some all caps might be nice. 😊",
+      "range": {
+        "startLine": 229,
+        "startChar": 0,
+        "endLine": 229,
+        "endChar": 10
+      },
+      "revId": "151449defab94002d391028ff095923842087d2f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fb5c1770_a0eb85de",
+        "filename": "private/domain.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 1776,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-11-01T12:56:59Z",
+      "side": 1,
+      "message": "Add a comment here, and for each use case, either in-line, or above to indicate that this attribute must not be used, and will result in a CTS failure.",
+      "range": {
+        "startLine": 1776,
+        "startChar": 3,
+        "endLine": 1776,
+        "endChar": 18
+      },
+      "revId": "151449defab94002d391028ff095923842087d2f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "97abcedb_68af431e",
+        "filename": "private/vdc.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-11-01T12:56:59Z",
+      "side": 1,
+      "message": "Please add this is in your device specific policy instead of here.",
+      "range": {
+        "startLine": 8,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 33
+      },
+      "revId": "151449defab94002d391028ff095923842087d2f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
