@@ -118,6 +118,30 @@
       },
       "revId": "c5c9753afeec9d9145c28e856f1f63d1a573d47e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f257a320_e8c6e6e4",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1020839
+      },
+      "writtenOn": "2024-11-02T01:08:19Z",
+      "side": 1,
+      "message": "The line that causes the neverallow is mentioned in the commit message. I don\u0027t understand your question here.\n\nBecause of\n`typeattribute system_block_device super_block_device_type`,\nthe rule\n`allow remount super_block_device_type:blk_file rw_file_perms`\ncauses a neverallow because it hits this:\n`neverallow {domain...} system_block_device:blk_file { write append }`",
+      "parentUuid": "06a05d11_067193ae",
+      "range": {
+        "startLine": 14,
+        "startChar": 0,
+        "endLine": 14,
+        "endChar": 62
+      },
+      "revId": "c5c9753afeec9d9145c28e856f1f63d1a573d47e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
