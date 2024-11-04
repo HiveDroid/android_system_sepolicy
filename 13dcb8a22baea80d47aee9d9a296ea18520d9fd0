@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d4f9f6fc_f94a6eab",
+        "filename": "private/domain.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 1749,
+      "author": {
+        "id": 1956136
+      },
+      "writtenOn": "2024-11-04T12:35:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "23dc49a3_dc6a3f97",
+      "range": {
+        "startLine": 1749,
+        "startChar": 3,
+        "endLine": 1749,
+        "endChar": 17
+      },
+      "revId": "13dcb8a22baea80d47aee9d9a296ea18520d9fd0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2044a9fd_a54f4514",
@@ -47,6 +71,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "74e30463_470e2299",
+        "filename": "private/domain.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 1754,
+      "author": {
+        "id": 1956136
+      },
+      "writtenOn": "2024-11-04T12:35:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2044a9fd_a54f4514",
+      "range": {
+        "startLine": 1745,
+        "startChar": 0,
+        "endLine": 1754,
+        "endChar": 47
+      },
+      "revId": "13dcb8a22baea80d47aee9d9a296ea18520d9fd0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d09042ee_a28a152e",
@@ -60,6 +108,30 @@
       "writtenOn": "2024-11-01T17:54:18Z",
       "side": 1,
       "message": "why is this needed?",
+      "range": {
+        "startLine": 17,
+        "startChar": 58,
+        "endLine": 17,
+        "endChar": 63
+      },
+      "revId": "13dcb8a22baea80d47aee9d9a296ea18520d9fd0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a039162a_ae8da910",
+        "filename": "private/vmlauncher_app.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1956136
+      },
+      "writtenOn": "2024-11-04T12:35:09Z",
+      "side": 1,
+      "message": "Oh.. I found it works without this permission.",
+      "parentUuid": "d09042ee_a28a152e",
       "range": {
         "startLine": 17,
         "startChar": 58,
