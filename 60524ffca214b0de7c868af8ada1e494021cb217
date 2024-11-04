@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c24f9d34_78a33136",
+        "filename": "private/service_contexts",
+        "patchSetId": 2
+      },
+      "lineNbr": 190,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2024-11-04T02:20:41Z",
+      "side": 1,
+      "message": "nit: spaces here (instead of tabs)",
+      "range": {
+        "startLine": 190,
+        "startChar": 23,
+        "endLine": 190,
+        "endChar": 24
+      },
+      "revId": "60524ffca214b0de7c868af8ada1e494021cb217",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "41d118a0_b5263757",
+        "filename": "public/service.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2024-11-04T02:20:41Z",
+      "side": 1,
+      "message": "As this is part of the public API, you\u0027ll need to wrap the declaration with a `starting_at_board_api(202504, ...`) see the example above. Thanks",
+      "revId": "60524ffca214b0de7c868af8ada1e494021cb217",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
