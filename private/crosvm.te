@@ -22,13 +22,13 @@ tmpfs_domain(crosvm)
 # Let crosvm receive file descriptors from VirtualizationService.
 allow crosvm {
   virtualizationmanager
-  is_flag_enabled(RELEASE_AVF_ENABLE_EARLY_VM, `early_virtmgr')
+  early_virtmgr
 }:fd use;
 
 # Allow sending VirtualizationService the failure reason and console/log from the VM via pipe.
 allow crosvm {
   virtualizationmanager
-  is_flag_enabled(RELEASE_AVF_ENABLE_EARLY_VM, `early_virtmgr')
+  early_virtmgr
 }:fifo_file write;
 
 # Let crosvm read the composite disk images (virtualizationservice_data_file), APEXes
