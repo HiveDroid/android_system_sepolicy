@@ -1344,3 +1344,8 @@
 /tmp                                                              shell_data_file
 
 /mnt/pre_reboot_dexopt                                            pre_reboot_dexopt_file
+
+is_flag_enabled(RELEASE_AVF_ENABLE_EARLY_VM, `
+    /system_ext/bin/trusty_security_vm_launcher                       trusty_security_vm_launcher_exec
+    /system/system_ext/bin/trusty_security_vm_launcher                trusty_security_vm_launcher_exec
+')
