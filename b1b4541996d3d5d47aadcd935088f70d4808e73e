@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c2f85b4c_dd23218f",
+        "filename": "private/uprobestats.te",
+        "patchSetId": 7
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2024-11-04T22:49:37Z",
+      "side": 1,
+      "message": "You probably need the macro here as well. Thanks.",
+      "revId": "b1b4541996d3d5d47aadcd935088f70d4808e73e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
