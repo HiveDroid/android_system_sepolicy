@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "414ac416_b6ed895e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1950816
+      },
+      "writtenOn": "2024-11-04T04:53:19Z",
+      "side": 1,
+      "message": "In my device, it doesn\u0027t seem working.",
+      "revId": "5d504b726e1dc5e355931c4b7e76b102fc92d54f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
