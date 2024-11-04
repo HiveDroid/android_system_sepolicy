@@ -129,6 +129,11 @@ is_flag_enabled(RELEASE_AVF_SUPPORT_CUSTOM_VM_WITH_PARAVIRTUALIZED_DEVICES, `
   # Allow crosvm to create unix socket for vhost-user-fs
   allow crosvm virtualizationservice_data_file:dir { add_name write remove_name };
   allow crosvm virtualizationservice_data_file:sock_file { create write unlink };
+
+  # crosvm has read-only access to /data/user, just like its parent (app processes) does.
+  # crosvm currently does this to canonicalize some paths that the app processes
+  # give to it.
+  allow crosvm system_userdir_file:dir r_dir_perms
 ')
 
 # crosvm tries to use netlink sockets as part its APCI implementation, but we don't need it for AVF (b/228077254)
