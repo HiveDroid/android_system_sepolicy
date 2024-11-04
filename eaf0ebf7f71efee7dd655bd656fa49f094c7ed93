@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c8e64f12_ffaa9c5e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1958315
+      },
+      "writtenOn": "2024-11-04T08:07:25Z",
+      "side": 1,
+      "message": "Hi Willis,\n\nCould we split this topic into two separate topics for clarity?\n\n1/ First, we can move cf-early-vms.xml to packages/modules/Virtualization/guest/trusty/common/early-vms.xml. This is straightforward, and everyone is in agreement.\n\n2/ Second, we address the move of the sepolicy for the launcher to `system/sepolicy/`. This may require some SELinux review, as the policies are intended for use by an optional component in `/system_ext`.",
+      "revId": "eaf0ebf7f71efee7dd655bd656fa49f094c7ed93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bcad6f21_146a78de",
+        "filename": "private/file_contexts",
+        "patchSetId": 1
+      },
+      "lineNbr": 945,
+      "author": {
+        "id": 1958315
+      },
+      "writtenOn": "2024-11-04T08:07:25Z",
+      "side": 1,
+      "message": "Could we also remove the line [1] if we add the declaration here?\n\n[1] https://cs.android.com/android/platform/superproject/main/+/main:device/google/cuttlefish/shared/sepolicy/system_ext/private/file_contexts;l\u003d4;drc\u003d13dab8199491f6993833bd3cd6e36639064cab1e",
+      "range": {
+        "startLine": 945,
+        "startChar": 0,
+        "endLine": 945,
+        "endChar": 63
+      },
+      "revId": "eaf0ebf7f71efee7dd655bd656fa49f094c7ed93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "854c90aa_0b014510",
+        "filename": "contexts/plat_file_contexts_test",
+        "patchSetId": 1
+      },
+      "lineNbr": 329,
+      "author": {
+        "id": 1958315
+      },
+      "writtenOn": "2024-11-04T08:07:25Z",
+      "side": 0,
+      "message": "Is there a merge conflict? Why does this cl also modify this?",
+      "range": {
+        "startLine": 329,
+        "startChar": 0,
+        "endLine": 329,
+        "endChar": 89
+      },
+      "revId": "72ebdb8d991b9d730349e37e91c797275776e439",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
