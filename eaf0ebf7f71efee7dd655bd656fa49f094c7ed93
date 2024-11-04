@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "abe2dd89_83cd103e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-11-04T08:31:36Z",
+      "side": 1,
+      "message": "2/ I first said that it\u0027d be better to keep SEPolicy under cuttlefish, but I thought of it again and it should be fine to use system/sepolicy as long as we move trusty_security_vm_launcher to a generic directory (packages/modules/Virtualization, system/core, etc.).",
+      "parentUuid": "c8e64f12_ffaa9c5e",
+      "revId": "eaf0ebf7f71efee7dd655bd656fa49f094c7ed93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "bcad6f21_146a78de",
         "filename": "private/file_contexts",
         "patchSetId": 1
