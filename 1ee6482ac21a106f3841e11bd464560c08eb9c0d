@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b80d5628_1c4e07ad",
+        "filename": "private/attributes",
+        "patchSetId": 3
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-11-05T01:05:07Z",
+      "side": 1,
+      "message": "I\u0027m not sure but don\u0027t we need `expandattribute update_provider false;`?",
+      "range": {
+        "startLine": 28,
+        "startChar": 0,
+        "endLine": 28,
+        "endChar": 26
+      },
+      "revId": "1ee6482ac21a106f3841e11bd464560c08eb9c0d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
