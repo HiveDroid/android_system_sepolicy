@@ -1,0 +1,11 @@
+typeattribute mmd coredomain;
+
+init_daemon_domain(mmd)
+
+# Read /proc/swaps
+allow mmd proc_swaps:file r_file_perms;
+
+# Allow shell to execute mmd for testing
+userdebug_or_eng(`
+  allow shell mmd_exec:file rx_file_perms;
+')
