@@ -159,6 +159,24 @@
       "message": "We don\u0027t support retrofitting anymore, as Android P is way past EOL. What is the use case here?",
       "revId": "c5c9753afeec9d9145c28e856f1f63d1a573d47e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4caac38d_a3b184e7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1020839
+      },
+      "writtenOn": "2024-11-05T10:03:23Z",
+      "side": 1,
+      "message": "The usecase is in downstream forks like LineageOS that still support devices like Pixel 3/3a and multiple other devices that retrofitted. This usecase is mentioned in the documentation and the issue only affects debug/non shipping builds, so I don\u0027t understand why it is being blocked so hard.\n\nWe can carry this downstream but since it was in the documentation I just tried to submit it here to avoid breaking neverallows downstream.",
+      "parentUuid": "5f6e2d5d_f2cb0d69",
+      "revId": "c5c9753afeec9d9145c28e856f1f63d1a573d47e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
