@@ -1,0 +1,68 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "23bd6e0c_969693f6",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-11-05T15:37:47Z",
+      "side": 1,
+      "message": "Presumably this is the wrong bug?",
+      "range": {
+        "startLine": 9,
+        "startChar": 5,
+        "endLine": 9,
+        "endChar": 13
+      },
+      "revId": "8a77409bf87fefd4476729190cc25581af44b7c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3833ce8d_d2d8f980",
+        "filename": "build/soong/service_fuzzer_bindings.go",
+        "patchSetId": 1
+      },
+      "lineNbr": 426,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-11-05T15:37:47Z",
+      "side": 1,
+      "message": "Can you verify that this API is implemented in a memory safe language (Java/Kotlin/Rust)? We don\u0027t grant exceptions otherwise.",
+      "range": {
+        "startLine": 426,
+        "startChar": 44,
+        "endLine": 426,
+        "endChar": 63
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "af15e4df_d936fdfc",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "build/soong/service_fuzzer_bindings.go",
+              "range": {
+                "startLine": 426,
+                "startChar": 0,
+                "endLine": 427,
+                "endChar": 0
+              },
+              "replacement": "\t\t\"secure_lockdown\":                        []string{\"secure_lockdown_service_fuzzer\"},\n"
+            }
+          ]
+        }
+      ],
+      "revId": "8a77409bf87fefd4476729190cc25581af44b7c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
