@@ -22,6 +22,30 @@
       },
       "revId": "1ee6482ac21a106f3841e11bd464560c08eb9c0d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1fc9c3a5_28fc75f0",
+        "filename": "private/attributes",
+        "patchSetId": 3
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 2036855
+      },
+      "writtenOn": "2024-11-05T13:25:24Z",
+      "side": 1,
+      "message": "Thanks Inseob, I\u0027ve added the line below.",
+      "parentUuid": "b80d5628_1c4e07ad",
+      "range": {
+        "startLine": 28,
+        "startChar": 0,
+        "endLine": 28,
+        "endChar": 26
+      },
+      "revId": "1ee6482ac21a106f3841e11bd464560c08eb9c0d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
