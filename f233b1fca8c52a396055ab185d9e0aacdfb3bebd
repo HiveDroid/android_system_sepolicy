@@ -16,6 +16,24 @@
       "message": "Quite coincidentally but right on time, an idea similar to this came up during a discussion around Android longevity.\n\nDoes the value for this prop have a specific format?\n\nAnd second question is... does it uniquely identify different industrial designs by itself? (i.e. without referring to other props, even across different products and OEMs).\n\nIn other words, can this be the global key for \"any\" hardware?",
       "revId": "f233b1fca8c52a396055ab185d9e0aacdfb3bebd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "842bec86_ff3bf0b6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3618849
+      },
+      "writtenOn": "2024-11-06T16:36:04Z",
+      "side": 1,
+      "message": "\u003e\u003e Does the value for this prop have a specific format?\nyes, there is an encoding scheme based on the probed components on the board.\n\n\u003e\u003e And second question is... does it uniquely identify different industrial designs by itself? (i.e. without referring to other props, even across different products and OEMs).\n\nYes, hardware ID should uniquely identify the industrial design and on board components.",
+      "parentUuid": "3e2f0ed7_283d4d57",
+      "revId": "f233b1fca8c52a396055ab185d9e0aacdfb3bebd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
