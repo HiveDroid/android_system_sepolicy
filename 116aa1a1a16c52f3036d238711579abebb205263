@@ -22,6 +22,30 @@
       },
       "revId": "116aa1a1a16c52f3036d238711579abebb205263",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5f155c96_df54b2d1",
+        "filename": "vendor/hal_keymint_default.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1291337
+      },
+      "writtenOn": "2024-11-06T22:27:48Z",
+      "side": 1,
+      "message": "There\u0027s an access to `ro.serialno` in [`hardware/interfaces/security/keymint/aidl/default/hal/lib.rs`](https://cs.android.com/android/platform/superproject/main/+/main:hardware/interfaces/security/keymint/aidl/default/hal/lib.rs;l\u003d36;drc\u003d30196cf77c3cc26d82dc5443b0890cdb4e7e4444), and that property is [labeled as `serialno_prop`](https://cs.android.com/android/platform/superproject/main/+/main:system/sepolicy/private/property_contexts;l\u003d98;drc\u003df233b1fca8c52a396055ab185d9e0aacdfb3bebd).",
+      "parentUuid": "e221bd23_c8d7f3d3",
+      "range": {
+        "startLine": 10,
+        "startChar": 0,
+        "endLine": 10,
+        "endChar": 44
+      },
+      "revId": "116aa1a1a16c52f3036d238711579abebb205263",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
