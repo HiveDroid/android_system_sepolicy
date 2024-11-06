@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e221bd23_c8d7f3d3",
+        "filename": "vendor/hal_keymint_default.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1115498
+      },
+      "writtenOn": "2024-11-06T22:24:05Z",
+      "side": 1,
+      "message": "Is this needed for the generic KM implementation? I don\u0027t see any references to the HAL fetching this property in system/keymint or hardware/interfaces, outside of outside of some tooling and test code for VTS.\n\nI figured this might be CF specific for \"provisioning IMEI\" for ID attestation on boot.",
+      "range": {
+        "startLine": 10,
+        "startChar": 0,
+        "endLine": 10,
+        "endChar": 44
+      },
+      "revId": "116aa1a1a16c52f3036d238711579abebb205263",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
