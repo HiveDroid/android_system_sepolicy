@@ -190,6 +190,13 @@
 /dev/socket/does_not_exist                                        socket_device
 /dev/socket/adbd                                                  adbd_socket
 /dev/socket/aconfigd                                              aconfigd_socket
+<<<<<<< PATCH SET (bad9eb create security context for aconfigd-system rust binary and )
+/dev/socket/aconfigd_system                                       aconfigd_socket
+/dev/socket/aconfigd_mainline                                     aconfigd_mainline_socket
+||||||| BASE
+/dev/socket/aconfigd_mainline                                     aconfigd_mainline_socket
+=======
+>>>>>>> BASE      (5ec72c sepolicy for crosvm to support virtiofs am: c7426d2e1d)
 /dev/socket/dnsproxyd                                             dnsproxyd_socket
 /dev/socket/dumpstate                                             dumpstate_socket
 /dev/socket/fwmarkd                                               fwmarkd_socket
@@ -465,6 +472,7 @@
 /system/usr/share/zoneinfo/0                                      system_zoneinfo_file
 /system/bin/adbd                                                  adbd_exec
 /system/bin/aconfigd                                              aconfigd_exec
+/system/bin/aconfigd-system                                       aconfigd_exec
 /system/bin/vold_prepare_subdirs                                  vold_prepare_subdirs_exec
 /system/bin/stats                                                 stats_exec
 /system/bin/statsd                                                statsd_exec
