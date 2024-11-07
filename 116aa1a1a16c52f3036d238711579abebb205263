@@ -70,6 +70,30 @@
       },
       "revId": "116aa1a1a16c52f3036d238711579abebb205263",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "df97d02e_0670aeda",
+        "filename": "vendor/hal_keymint_default.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1291337
+      },
+      "writtenOn": "2024-11-07T01:06:18Z",
+      "side": 1,
+      "message": "This did come up in the context of deduplicating some sepolicy between cuttlefish and goldfish.\n\nI\u0027m confused by the naming though if \"hal_keymint_default\" isn\u0027t intended to represent the behavior of the implementation in \"**hardware**/interfaces/security/**keymint**/aidl/**default**\".\n\nWould \"hal_keymint_baseline\" be a more accurate name? Or is this a limitation in being unable to inherit the permissions from a \"parent\" sepolicy domain for a device-specific keymint hal domain?",
+      "parentUuid": "7725461b_93030a1e",
+      "range": {
+        "startLine": 10,
+        "startChar": 0,
+        "endLine": 10,
+        "endChar": 44
+      },
+      "revId": "116aa1a1a16c52f3036d238711579abebb205263",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
