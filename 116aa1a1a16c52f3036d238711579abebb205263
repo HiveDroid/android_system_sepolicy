@@ -46,6 +46,30 @@
       },
       "revId": "116aa1a1a16c52f3036d238711579abebb205263",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7725461b_93030a1e",
+        "filename": "vendor/hal_keymint_default.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1115498
+      },
+      "writtenOn": "2024-11-07T00:25:15Z",
+      "side": 1,
+      "message": "But that function is only called [here](https://cs.android.com/android/platform/superproject/main/+/main:hardware/interfaces/security/keymint/aidl/default/main.rs;l\u003d90-92?q\u003dattestation_id_info\u0026ss\u003dandroid%2Fplatform%2Fsuperproject%2Fmain). This isn\u0027t really intended to be a feature of a KM implementation on any real device, but I guess this would also be called by other emulators and it\u0027s not really a high risk permission.",
+      "parentUuid": "5f155c96_df54b2d1",
+      "range": {
+        "startLine": 10,
+        "startChar": 0,
+        "endLine": 10,
+        "endChar": 44
+      },
+      "revId": "116aa1a1a16c52f3036d238711579abebb205263",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
