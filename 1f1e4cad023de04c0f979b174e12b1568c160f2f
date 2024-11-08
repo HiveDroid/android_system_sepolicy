@@ -118,6 +118,30 @@
       },
       "revId": "1f1e4cad023de04c0f979b174e12b1568c160f2f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "36aaa0b4_585688b1",
+        "filename": "private/domain.te",
+        "patchSetId": 4
+      },
+      "lineNbr": 1758,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2024-11-08T21:21:04Z",
+      "side": 1,
+      "message": "I agree with everything Jeff said. This is highly unusual and we don\u0027t want to regress on guarantees around app data privacy.\n\nAdditionally, having multiple processes relabeling these files is error prone. `installd` is responsible for maintaining the security labels of application data files. `installd` may choose to clobber these changes, reverting the labeling of the files back to `privapp_data_file`. \n\nAdditionally, this breaks application uninstalls. `virtualizationservice_data_file` is not an `app_data_file_type`, and as such, `installd` doesn\u0027t have permission to delete these files on uninstall.\n\nI\u0027d also be concerned with race conditions between `vmlauncher_app` and other users of `virtualizationservice_data_file`. In particular, bug 376194294 mentions the use of `setxattr` to set the security label, which follows symlinks.\n\n`virtualizationservice_data_file` is also `mlstrustedobject`, which defeats multiuser isolation guarantees between applications. A file in an application directory should never be an `mlstrustedobject`.\n\nThere\u0027s probably more issues, but that\u0027s just what I found from a few minute glance.\n\nFile descriptor passing is the only safe way for data to leave an application, as it ensures the application is always in control of the data it shares.",
+      "parentUuid": "16f80a9d_51f3ea94",
+      "range": {
+        "startLine": 1758,
+        "startChar": 3,
+        "endLine": 1758,
+        "endChar": 17
+      },
+      "revId": "1f1e4cad023de04c0f979b174e12b1568c160f2f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
