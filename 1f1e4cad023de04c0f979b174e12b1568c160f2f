@@ -70,6 +70,30 @@
       },
       "revId": "1f1e4cad023de04c0f979b174e12b1568c160f2f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "493e4502_05496ec1",
+        "filename": "private/domain.te",
+        "patchSetId": 4
+      },
+      "lineNbr": 1758,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-11-08T15:35:10Z",
+      "side": 1,
+      "message": "Passing FDs is not possible in our case, because we need to let crosvm access everything under a certain directory in the priv app data. The (root) directory is mounted in the VM (via virtio-fs). The VM can even create new files/dirs which shall be reflected back to the Android side, though it of course can\u0027t escape from the root directory.",
+      "parentUuid": "a76fb396_4352e258",
+      "range": {
+        "startLine": 1758,
+        "startChar": 3,
+        "endLine": 1758,
+        "endChar": 17
+      },
+      "revId": "1f1e4cad023de04c0f979b174e12b1568c160f2f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
