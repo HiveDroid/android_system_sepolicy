@@ -1,5 +1,29 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1ec43ac0_5debec0b",
+        "filename": "private/domain.te",
+        "patchSetId": 4
+      },
+      "lineNbr": 1758,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-11-08T11:39:37Z",
+      "side": 1,
+      "message": "I don\u0027t think this is acceptable. You could say the same thing for any relabling of private application data. We don\u0027t allow it because we need these selinux tests to meaningfully assert that application data is and remains private.",
+      "range": {
+        "startLine": 1758,
+        "startChar": 3,
+        "endLine": 1758,
+        "endChar": 17
+      },
+      "revId": "1f1e4cad023de04c0f979b174e12b1568c160f2f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
