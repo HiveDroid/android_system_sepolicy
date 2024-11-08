@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "62c507f4_c86fbc93",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1115498
+      },
+      "writtenOn": "2024-11-08T19:39:04Z",
+      "side": 1,
+      "message": "Specifically only vendor_init*, based on the property type of bluetooth_config_prop.",
+      "revId": "747be20e68ec5418019a318835f9fc70cd40cb33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
