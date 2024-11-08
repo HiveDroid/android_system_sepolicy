@@ -160,9 +160,20 @@ var (
 		"account":             EXCEPTION_NO_FUZZER,
 		"activity":            EXCEPTION_NO_FUZZER,
 		"activity_task":       EXCEPTION_NO_FUZZER,
+<<<<<<< HEAD   (d6e8ef Merge "Update 24q4 sepolicy.conf file to match aosp/3309521")
 		"adaptive_auth":       EXCEPTION_NO_FUZZER,
 		"adb":                 EXCEPTION_NO_FUZZER,
 		"adservices_manager":  EXCEPTION_NO_FUZZER,
+||||||| BASE
+		"adaptive_authentication": EXCEPTION_NO_FUZZER,
+		"adb":                     EXCEPTION_NO_FUZZER,
+		"adservices_manager":      EXCEPTION_NO_FUZZER,
+		"advanced_protection":     EXCEPTION_NO_FUZZER,
+=======
+		"adb":                 EXCEPTION_NO_FUZZER,
+		"adservices_manager":  EXCEPTION_NO_FUZZER,
+		"advanced_protection": EXCEPTION_NO_FUZZER,
+>>>>>>> CHANGE (6f991b Renaming adaptive authentication selinux entries)
 		"aidl_lazy_test_1":    EXCEPTION_NO_FUZZER,
 		"aidl_lazy_test_2":    EXCEPTION_NO_FUZZER,
 		"aidl_lazy_test_quit": EXCEPTION_NO_FUZZER,
@@ -200,6 +211,7 @@ var (
 		"apexservice":                   EXCEPTION_NO_FUZZER,
 		"archive":                       EXCEPTION_NO_FUZZER,
 		"attestation_verification":      EXCEPTION_NO_FUZZER,
+		"authentication_policy":         EXCEPTION_NO_FUZZER,
 		"blob_store":                    EXCEPTION_NO_FUZZER,
 		"gsiservice":                    EXCEPTION_NO_FUZZER,
 		"appops":                        EXCEPTION_NO_FUZZER,
