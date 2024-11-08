@@ -1,0 +1,5 @@
+typeattribute mmd coredomain;
+
+# Allow mmd to publish a binder service and make binder calls.
+binder_use(mmd)
+add_service(mmd, mmd_service)
