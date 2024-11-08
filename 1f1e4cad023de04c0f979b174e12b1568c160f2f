@@ -46,6 +46,30 @@
       },
       "revId": "1f1e4cad023de04c0f979b174e12b1568c160f2f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a76fb396_4352e258",
+        "filename": "private/domain.te",
+        "patchSetId": 4
+      },
+      "lineNbr": 1758,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-11-08T15:26:56Z",
+      "side": 1,
+      "message": "They should deal with private app data like everything else, with already open FDS.",
+      "parentUuid": "c51cccdf_02f6b7d6",
+      "range": {
+        "startLine": 1758,
+        "startChar": 3,
+        "endLine": 1758,
+        "endChar": 17
+      },
+      "revId": "1f1e4cad023de04c0f979b174e12b1568c160f2f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
