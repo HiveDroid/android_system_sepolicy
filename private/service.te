@@ -1,5 +1,11 @@
+<<<<<<< PATCH SET (82e7ae Renaming adaptive authentication selinux entries)
+||||||| BASE
+type adaptive_authentication_service,         system_server_service, service_manager_type;
+=======
 type adaptive_authentication_service, system_api_service, system_server_service, service_manager_type;
+>>>>>>> BASE      (ac3f6a Renaming adaptive auth selinux entries)
 type ambient_context_service,       app_api_service, system_server_service, service_manager_type;
+type authentication_policy_service, system_api_service, system_server_service, service_manager_type;
 type attention_service,             system_server_service, service_manager_type;
 type bg_install_control_service,    system_api_service, system_server_service, service_manager_type;
 type compos_service,                service_manager_type;
