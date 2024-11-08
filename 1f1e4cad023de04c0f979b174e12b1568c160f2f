@@ -22,6 +22,30 @@
       },
       "revId": "1f1e4cad023de04c0f979b174e12b1568c160f2f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c51cccdf_02f6b7d6",
+        "filename": "private/domain.te",
+        "patchSetId": 4
+      },
+      "lineNbr": 1758,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-11-08T15:04:28Z",
+      "side": 1,
+      "message": "Thanks for chiming in Jeffrey. Then do you think it\u0027s better to let crosvm and virtualizationmanager have rw and open access to privapp_data_file?\n\nI am fine with reverting this and trying another approach.",
+      "parentUuid": "1ec43ac0_5debec0b",
+      "range": {
+        "startLine": 1758,
+        "startChar": 3,
+        "endLine": 1758,
+        "endChar": 17
+      },
+      "revId": "1f1e4cad023de04c0f979b174e12b1568c160f2f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
