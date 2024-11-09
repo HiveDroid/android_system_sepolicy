@@ -142,6 +142,30 @@
       },
       "revId": "1f1e4cad023de04c0f979b174e12b1568c160f2f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8e3012b7_9514c159",
+        "filename": "private/domain.te",
+        "patchSetId": 4
+      },
+      "lineNbr": 1758,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-11-09T12:54:11Z",
+      "side": 1,
+      "message": "Sorry for the delay. I was in the airport when I commented last time. Now I am at home.\n\nre Jeffrey:\n\nAnyone in the Android side doesn\u0027t know what files under the root directory will be asked in the VM side. ex: when `\u003cmountpoint\u003e/foo/bar` is opened in the VM, `\u003crootdir\u003e/foo/bar` should be opened in the Android. Opening `\u003crootdir\u003e/foo/bar `can\u0027t be done before the VM starts.\n\nre Nick:\n\n(I am not insisting to keep this. I am just answering..) The terminal app is a built-in app and thus cannot be uninstalled. So, although your point about installd is correct, it doesn\u0027t (fortunately?) seem to apply to our case.\n\nthe file type being mlstrustedobject is what I missed. Thanks for pointing that out. Yes, I don\u0027t think it\u0027s a right thing. Then do you want me to create a new type that is not mlstrustedobject (and let the app relabel to it)?\n\n\u003e data to leave an application\n\nvirtmgr and crosvm are children of the app process. they share the same UIDs. these children are treated pretty much the same as their parent. for example, if the parent goes background, the children get demoted as well. so, I don\u0027t think we are actually sending files outside of the app.\n\nwe could have run virtmgr and crosvm in appdomain. however, we didn\u0027t choose that path because then we would have to give appdomain access to things like /dev/kvm.",
+      "parentUuid": "36aaa0b4_585688b1",
+      "range": {
+        "startLine": 1758,
+        "startChar": 3,
+        "endLine": 1758,
+        "endChar": 17
+      },
+      "revId": "1f1e4cad023de04c0f979b174e12b1568c160f2f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
