@@ -83,6 +83,7 @@ system_restricted_prop(log_file_logger_prop)
 system_restricted_prop(persist_sysui_builder_extras_prop)
 system_restricted_prop(persist_sysui_ranking_update_prop)
 system_restricted_prop(page_size_prop)
+system_restricted_prop(system_mount_prop)
 
 # Properties with no restrictions
 until_board_api(202504, `
