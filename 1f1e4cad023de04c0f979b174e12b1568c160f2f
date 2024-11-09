@@ -190,6 +190,30 @@
       },
       "revId": "1f1e4cad023de04c0f979b174e12b1568c160f2f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ec280ee9_a1f29384",
+        "filename": "private/domain.te",
+        "patchSetId": 4
+      },
+      "lineNbr": 1758,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2024-11-09T16:18:22Z",
+      "side": 1,
+      "message": "\u003e The terminal app is a built-in app and thus cannot be uninstalled. So, although your point about installd is correct, it doesn\u0027t (fortunately?) seem to apply to our case.\n\nEven pre-installed apps support \"Clear Storage\" / \"Clear Cache\", which operates similar to uninstall. This functionality would now be broken.",
+      "parentUuid": "43fc7def_a0f13c08",
+      "range": {
+        "startLine": 1758,
+        "startChar": 3,
+        "endLine": 1758,
+        "endChar": 17
+      },
+      "revId": "1f1e4cad023de04c0f979b174e12b1568c160f2f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
