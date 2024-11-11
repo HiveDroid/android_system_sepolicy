@@ -58,6 +58,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f9d135da_55366a35",
+        "filename": "flagging/Android.bp",
+        "patchSetId": 5
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1432579
+      },
+      "writtenOn": "2024-11-11T13:51:47Z",
+      "side": 1,
+      "message": "This is a trunk stable flag which guards the feature roll-out. We are going to gradually propagate this flag to the 25q2 release configuration",
+      "parentUuid": "daf8f283_f4eb7390",
+      "range": {
+        "startLine": 26,
+        "startChar": 9,
+        "endLine": 26,
+        "endChar": 59
+      },
+      "revId": "6ad58f5791863406e8e658faaa7343cb68b71ce0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9846f5e6_d9fa55ae",
@@ -71,6 +95,30 @@
       "writtenOn": "2024-10-28T10:07:23Z",
       "side": 1,
       "message": "SUPERNIT: Alignment ?",
+      "range": {
+        "startLine": 813,
+        "startChar": 2,
+        "endLine": 813,
+        "endChar": 5
+      },
+      "revId": "6ad58f5791863406e8e658faaa7343cb68b71ce0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4c2e0d86_57fdcd56",
+        "filename": "private/access_vectors",
+        "patchSetId": 5
+      },
+      "lineNbr": 813,
+      "author": {
+        "id": 1432579
+      },
+      "writtenOn": "2024-11-11T13:51:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9846f5e6_d9fa55ae",
       "range": {
         "startLine": 813,
         "startChar": 2,
