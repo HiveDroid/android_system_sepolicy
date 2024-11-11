@@ -1005,26 +1005,27 @@ persist.sys.test_harness u:object_r:test_harness_prop:s0 exact bool
 ro.arch u:object_r:build_prop:s0 exact string
 
 # ro.boot. properties are set based on kernel commandline arguments, which are vendor owned.
-ro.boot.                   u:object_r:bootloader_prop:s0
-ro.boot.avb_version        u:object_r:bootloader_prop:s0 exact string
-ro.boot.baseband           u:object_r:bootloader_prop:s0 exact string
-ro.boot.bootdevice         u:object_r:bootloader_prop:s0 exact string
-ro.boot.bootloader         u:object_r:bootloader_prop:s0 exact string
-ro.boot.boottime           u:object_r:bootloader_prop:s0 exact string
-ro.boot.console            u:object_r:bootloader_prop:s0 exact string
-ro.boot.ddr_size           u:object_r:bootloader_prop:s0 exact string
-ro.boot.hardware           u:object_r:bootloader_prop:s0 exact string
-ro.boot.hardware.color     u:object_r:bootloader_prop:s0 exact string
-ro.boot.hardware.sku       u:object_r:bootloader_prop:s0 exact string
-ro.boot.keymaster          u:object_r:bootloader_prop:s0 exact string
-ro.boot.mode               u:object_r:bootloader_prop:s0 exact string
+ro.boot.                                    u:object_r:bootloader_prop:s0
+ro.boot.avb_version                         u:object_r:bootloader_prop:s0 exact string
+ro.boot.baseband                            u:object_r:bootloader_prop:s0 exact string
+ro.boot.bootdevice                          u:object_r:bootloader_prop:s0 exact string
+ro.boot.bootloader                          u:object_r:bootloader_prop:s0 exact string
+ro.boot.boottime                            u:object_r:bootloader_prop:s0 exact string
+ro.boot.console                             u:object_r:bootloader_prop:s0 exact string
+ro.boot.ddr_size                            u:object_r:bootloader_prop:s0 exact string
+ro.boot.hardware                            u:object_r:bootloader_prop:s0 exact string
+ro.boot.hardware.color                      u:object_r:bootloader_prop:s0 exact string
+ro.boot.hardware.sku                        u:object_r:bootloader_prop:s0 exact string
+ro.boot.keymaster                           u:object_r:bootloader_prop:s0 exact string
+ro.boot.mode                                u:object_r:bootloader_prop:s0 exact string
 # Populated on Android Studio Emulator (for emulator specific workarounds)
-ro.boot.qemu               u:object_r:bootloader_prop:s0 exact bool
-ro.boot.revision           u:object_r:bootloader_prop:s0 exact string
-ro.boot.serialconsole      u:object_r:bootloader_prop:s0 exact bool
-ro.boot.vbmeta.avb_version u:object_r:bootloader_prop:s0 exact string
-ro.boot.verifiedbootstate  u:object_r:bootloader_prop:s0 exact string
-ro.boot.veritymode         u:object_r:bootloader_prop:s0 exact string
+ro.boot.qemu                                u:object_r:bootloader_prop:s0 exact bool
+ro.boot.revision                            u:object_r:bootloader_prop:s0 exact string
+ro.boot.serialconsole                       u:object_r:bootloader_prop:s0 exact bool
+ro.boot.vbmeta.avb_version                  u:object_r:bootloader_prop:s0 exact string
+ro.boot.vbmeta.public_key_digest            u:object_r:bootloader_prop:s0 exact string
+ro.boot.verifiedbootstate                   u:object_r:bootloader_prop:s0 exact string
+ro.boot.veritymode                          u:object_r:bootloader_prop:s0 exact string
 # Properties specific to virtualized deployments of Android
 ro.boot.hypervisor.protected_vm.supported   u:object_r:hypervisor_prop:s0 exact bool
 ro.boot.hypervisor.version                  u:object_r:hypervisor_prop:s0 exact string
