@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8588e975_010fcb7e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1930744
+      },
+      "writtenOn": "2024-11-11T17:12:44Z",
+      "side": 1,
+      "message": "As per the go/mainline-module-setup",
+      "revId": "7941e1d759a8d883dd2a18a4ec156d84b3418aca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
