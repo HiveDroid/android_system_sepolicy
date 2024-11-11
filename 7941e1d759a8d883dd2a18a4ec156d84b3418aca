@@ -16,6 +16,29 @@
       "message": "As per the go/mainline-module-setup",
       "revId": "7941e1d759a8d883dd2a18a4ec156d84b3418aca",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "04d187cf_151ce2c4",
+        "filename": "apex/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 171,
+      "author": {
+        "id": 1930744
+      },
+      "writtenOn": "2024-11-11T17:28:35Z",
+      "side": 1,
+      "message": "To keep it sorted, maybe move it one step up - just below neuralnetworks.",
+      "range": {
+        "startLine": 165,
+        "startChar": 0,
+        "endLine": 171,
+        "endChar": 0
+      },
+      "revId": "7941e1d759a8d883dd2a18a4ec156d84b3418aca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
