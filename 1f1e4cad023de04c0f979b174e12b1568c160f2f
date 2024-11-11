@@ -214,6 +214,30 @@
       },
       "revId": "1f1e4cad023de04c0f979b174e12b1568c160f2f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d7663140_47c5da2c",
+        "filename": "private/domain.te",
+        "patchSetId": 4
+      },
+      "lineNbr": 1758,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-11-11T02:02:29Z",
+      "side": 1,
+      "message": "I don\u0027t mean to bikeshed... but the terminal app is a priv-app, so clear storage and clear cache buttons are grayed out.\n\nLet\u0027s talk about how we can fix this. Given the restrictions (virtio-fs...), I can think of these two alternatives:\n\n1. run virtmgr and crosvm under appdomain\n\n2. let virtmgr and crosvm open privapp_data_file.\n\n#1 is not deal because appdomain now should have more privileges like the accessing of /dev/kvm. We have a neverllow rule for this as well. [1]\n\n#2 is not ideal as well because other uses of AVF don\u0027t require this. the client (app) passes FDs.\n\n[1] https://cs.android.com/android/platform/superproject/main/+/main:system/sepolicy/private/crosvm.te;drc\u003d6a8e53d5a2112c3ceb867abd4664afe49210e78a;l\u003d10",
+      "parentUuid": "ec280ee9_a1f29384",
+      "range": {
+        "startLine": 1758,
+        "startChar": 3,
+        "endLine": 1758,
+        "endChar": 17
+      },
+      "revId": "1f1e4cad023de04c0f979b174e12b1568c160f2f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
