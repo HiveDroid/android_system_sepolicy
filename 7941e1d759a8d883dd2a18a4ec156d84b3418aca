@@ -18,6 +18,23 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "bc46e05b_37ff0a53",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1074459
+      },
+      "writtenOn": "2024-11-11T18:01:22Z",
+      "side": 1,
+      "message": "Addressed the comment. PTAL, Thanks!",
+      "revId": "7941e1d759a8d883dd2a18a4ec156d84b3418aca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "04d187cf_151ce2c4",
@@ -31,6 +48,30 @@
       "writtenOn": "2024-11-11T17:28:35Z",
       "side": 1,
       "message": "To keep it sorted, maybe move it one step up - just below neuralnetworks.",
+      "range": {
+        "startLine": 165,
+        "startChar": 0,
+        "endLine": 171,
+        "endChar": 0
+      },
+      "revId": "7941e1d759a8d883dd2a18a4ec156d84b3418aca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "95c50240_9fda5b28",
+        "filename": "apex/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 171,
+      "author": {
+        "id": 1074459
+      },
+      "writtenOn": "2024-11-11T18:01:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "04d187cf_151ce2c4",
       "range": {
         "startLine": 165,
         "startChar": 0,
