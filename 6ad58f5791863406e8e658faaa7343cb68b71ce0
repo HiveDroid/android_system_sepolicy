@@ -35,6 +35,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b3037b2e_56aba86f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1432579
+      },
+      "writtenOn": "2024-11-11T15:00:33Z",
+      "side": 1,
+      "message": "\u003e 2. Calling something \"secure\" implies that the other things are not secure, or less secure, which isn\u0027t the case here\n\nRenamed to tee_services.\n\n\u003e 1. I don\u0027t see the value in flag gating the sepolicy. Presumably the code using this is itself gated, so gating the sepolicy seems unnecessary.\n\nI slightly prefer to flag guard it, so to make it easier to figure out what sepolicy changes were required for the feature. Also, if for some reason we decide not to release this feature in 25q2 (even though it is highly unlikely), it makes sense to also not to release updates to sepolicy",
+      "parentUuid": "838e4544_4509bd38",
+      "revId": "6ad58f5791863406e8e658faaa7343cb68b71ce0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "daf8f283_f4eb7390",
