@@ -1,5 +1,23 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1642c42b_657b7cbd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1041813
+      },
+      "writtenOn": "2024-11-11T11:48:47Z",
+      "side": 1,
+      "message": "Hi, Roy, Jiyong\n\nThe change here caused one build error on the db845c builds like this:\n```\n[ 67% 110851/165339] //system/sepolicy:vendor_sepolicy.cil.raw Building cil for vendor_sepolicy.cil.raw [common] (priority: 16)\nFAILED: out/soong/.intermediates/system/sepolicy/vendor_sepolicy.cil.raw/android_common/db845c/vendor_sepolicy.cil.raw\nout/host/linux-x86/bin/checkpolicy -C -M -c 30 -o out/soong/.intermediates/system/sepolicy/vendor_sepolicy.cil.raw/android_common/db845c/vendor_sepolicy.cil.raw out/soong/.intermediates/system/sepolicy/vendor_sepolicy.conf/android_common/db845c/vendor_sepolicy.conf \u0026\u0026 out/host/linux-x86/bin/build_sepolicy filter_out -f out/soong/.intermediates/system/sepolicy/reqd_policy_mask.cil/android_common/reqd_policy_mask.cil -t out/soong/.intermediates/system/sepolicy/vendor_sepolicy.cil.raw/android_common/db845c/vendor_sepolicy.cil.raw # hash of input list: 08ba9de612f0f5d888fc8b8b732b2e21f1124359514f10033b9874b1f647a4ea\ndevice/linaro/dragonboard/sepolicy/set_udc.te:11:ERROR \u0027unknown type sysfs_udc\u0027 at token \u0027;\u0027 on line 22736:\nallow set_udc vendor_toolbox_exec:file { { getattr open read ioctl lock map watch watch_reads } { getattr execute execute_no_trans map } };\nallow set_udc sysfs_udc:dir { open read search };\ncheckpolicy:  error(s) encountered while parsing configuration\n```\nI just submitted one fix on the db845c device repository here:\n    https://android-review.googlesource.com/c/device/linaro/dragonboard/+/3342107\ncould you please help check when you have time if that\u0027s the right solution?\n\nThanks in advance!",
+      "revId": "abfc8b086616ae900f35a356537b60579125eca9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
