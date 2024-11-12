@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b3b16818_3d69ef00",
+        "filename": "private/property_contexts",
+        "patchSetId": 1
+      },
+      "lineNbr": 366,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-11-12T01:28:33Z",
+      "side": 1,
+      "message": "what is the unit? add `_ms` or similar?",
+      "range": {
+        "startLine": 366,
+        "startChar": 17,
+        "endLine": 366,
+        "endChar": 25
+      },
+      "revId": "85f702e97272e98f82c62866dd02b0aa1dcf2fa6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
