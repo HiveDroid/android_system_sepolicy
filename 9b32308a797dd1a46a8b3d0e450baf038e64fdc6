@@ -1,5 +1,23 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2c90dd35_a5987a02",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1041813
+      },
+      "writtenOn": "2024-11-12T16:27:50Z",
+      "side": 1,
+      "message": "Hi, Inseob\n\nThis change seems not label /sys/class/udc to sysfs_udc as mentioned in the comment of aosp/3342107, for details please check the comments there.\n\nPlease let me know if there is anything I need do as well.",
+      "revId": "9b32308a797dd1a46a8b3d0e450baf038e64fdc6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
