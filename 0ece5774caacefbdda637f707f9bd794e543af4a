@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "69beedb8_43ed2b35",
+        "filename": "private/prefetch.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-11-12T01:27:03Z",
+      "side": 1,
+      "message": "just create_dir_perms?",
+      "range": {
+        "startLine": 8,
+        "startChar": 45,
+        "endLine": 8,
+        "endChar": 77
+      },
+      "revId": "0ece5774caacefbdda637f707f9bd794e543af4a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b0860c28_ed6cbaff",
+        "filename": "private/prefetch.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-11-12T01:27:03Z",
+      "side": 1,
+      "message": "rw_file_perms",
+      "range": {
+        "startLine": 9,
+        "startChar": 46,
+        "endLine": 9,
+        "endChar": 73
+      },
+      "revId": "0ece5774caacefbdda637f707f9bd794e543af4a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c2a6ffb8_8792e2be",
+        "filename": "private/prefetch.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-11-12T01:27:03Z",
+      "side": 1,
+      "message": "rw_dir_perms includes search.",
+      "range": {
+        "startLine": 14,
+        "startChar": 42,
+        "endLine": 14,
+        "endChar": 54
+      },
+      "revId": "0ece5774caacefbdda637f707f9bd794e543af4a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
