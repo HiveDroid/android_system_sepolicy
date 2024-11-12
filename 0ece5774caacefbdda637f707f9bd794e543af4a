@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "63f37704_a428a4ab",
+        "filename": "private/prefetch.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1724998
+      },
+      "writtenOn": "2024-11-12T04:50:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "69beedb8_43ed2b35",
+      "range": {
+        "startLine": 8,
+        "startChar": 45,
+        "endLine": 8,
+        "endChar": 77
+      },
+      "revId": "0ece5774caacefbdda637f707f9bd794e543af4a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b0860c28_ed6cbaff",
@@ -47,6 +71,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "223dda5c_535bf4c8",
+        "filename": "private/prefetch.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1724998
+      },
+      "writtenOn": "2024-11-12T04:50:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b0860c28_ed6cbaff",
+      "range": {
+        "startLine": 9,
+        "startChar": 46,
+        "endLine": 9,
+        "endChar": 73
+      },
+      "revId": "0ece5774caacefbdda637f707f9bd794e543af4a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c2a6ffb8_8792e2be",
@@ -60,6 +108,30 @@
       "writtenOn": "2024-11-12T01:27:03Z",
       "side": 1,
       "message": "rw_dir_perms includes search.",
+      "range": {
+        "startLine": 14,
+        "startChar": 42,
+        "endLine": 14,
+        "endChar": 54
+      },
+      "revId": "0ece5774caacefbdda637f707f9bd794e543af4a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ed6cf8f4_b74d0560",
+        "filename": "private/prefetch.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1724998
+      },
+      "writtenOn": "2024-11-12T04:50:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c2a6ffb8_8792e2be",
       "range": {
         "startLine": 14,
         "startChar": 42,
