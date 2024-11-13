@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fe935031_7583cb8a",
+        "filename": "private/shell.te",
+        "patchSetId": 12
+      },
+      "lineNbr": 487,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-11-13T19:39:14Z",
+      "side": 1,
+      "message": "is this safe to allow on production builds?",
+      "range": {
+        "startLine": 487,
+        "startChar": 0,
+        "endLine": 487,
+        "endChar": 50
+      },
+      "revId": "477e8f7ff07a6b811a0b183175ec897438697fce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
