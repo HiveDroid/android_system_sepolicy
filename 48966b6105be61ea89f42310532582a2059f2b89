@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ebb29d3f_889dcac3",
+        "filename": "contexts/plat_file_contexts_test",
+        "patchSetId": 13
+      },
+      "lineNbr": 695,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-11-13T19:37:56Z",
+      "side": 1,
+      "message": "I\u0027m a bit surprised to not see a /vendor/etc/selinux/ file here. Surely we expect some of these on the vendor partition, but not in the odm section?",
+      "range": {
+        "startLine": 695,
+        "startChar": 0,
+        "endLine": 695,
+        "endChar": 16
+      },
+      "revId": "48966b6105be61ea89f42310532582a2059f2b89",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
