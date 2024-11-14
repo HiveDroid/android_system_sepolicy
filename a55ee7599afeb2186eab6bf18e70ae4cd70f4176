@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "41f52271_9fec3b1c",
+        "filename": "private/wifi_mainline_supplicant.te",
+        "patchSetId": 9
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-11-14T07:23:49Z",
+      "side": 1,
+      "message": "Ah ha! Yeah, search is required for directory traversal. Weird that you weren\u0027t seeing a denial when it was missing.",
+      "range": {
+        "startLine": 13,
+        "startChar": 60,
+        "endLine": 13,
+        "endChar": 66
+      },
+      "revId": "a55ee7599afeb2186eab6bf18e70ae4cd70f4176",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

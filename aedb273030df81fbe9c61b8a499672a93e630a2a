@@ -133,6 +133,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "ee80c2a5_d77a70c3",
+        "filename": "build/soong/service_fuzzer_bindings.go",
+        "patchSetId": 3
+      },
+      "lineNbr": 510,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-11-14T07:23:49Z",
+      "side": 1,
+      "message": "I thought wifi was an AOSP-first project? I guess a comment should be fine for now.",
+      "parentUuid": "7970ba7e_d67c0f95",
+      "range": {
+        "startLine": 510,
+        "startChar": 44,
+        "endLine": 510,
+        "endChar": 63
+      },
+      "revId": "aedb273030df81fbe9c61b8a499672a93e630a2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "31a64e89_6a47091b",
         "filename": "private/service_contexts",
         "patchSetId": 3
