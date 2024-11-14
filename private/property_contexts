@@ -664,6 +664,7 @@ bluetooth.profile.ccp.server.enabled                 u:object_r:bluetooth_config
 bluetooth.profile.csip.set_coordinator.enabled       u:object_r:bluetooth_config_prop:s0 exact bool
 bluetooth.profile.gatt.enabled                       u:object_r:bluetooth_config_prop:s0 exact bool
 bluetooth.profile.hap.client.enabled                 u:object_r:bluetooth_config_prop:s0 exact bool
+bluetooth.profile.hap.hearing_aid_unicast_client.enabled  u:object_r:bluetooth_config_prop:s0 exact bool
 bluetooth.profile.hfp.ag.enabled                     u:object_r:bluetooth_config_prop:s0 exact bool
 bluetooth.profile.hfp.hf.enabled                     u:object_r:bluetooth_config_prop:s0 exact bool
 bluetooth.profile.hid.device.enabled                 u:object_r:bluetooth_config_prop:s0 exact bool
@@ -678,6 +679,9 @@ bluetooth.profile.pbap.client.enabled                u:object_r:bluetooth_config
 bluetooth.profile.pbap.server.enabled                u:object_r:bluetooth_config_prop:s0 exact bool
 bluetooth.profile.pbap.sim.enabled                   u:object_r:bluetooth_config_prop:s0 exact bool
 bluetooth.profile.sap.server.enabled                 u:object_r:bluetooth_config_prop:s0 exact bool
+bluetooth.profile.tmap.broadcast_and_unicast_media_sender.enabled  u:object_r:bluetooth_config_prop:s0 exact bool
+bluetooth.profile.tmap.call_gateway.enabled          u:object_r:bluetooth_config_prop:s0 exact bool
+bluetooth.profile.tmap.unicast_media_sender.enabled  u:object_r:bluetooth_config_prop:s0 exact bool
 bluetooth.profile.vcp.controller.enabled             u:object_r:bluetooth_config_prop:s0 exact bool
 
 bluetooth.core.acl.link_supervision_timeout          u:object_r:bluetooth_config_prop:s0 exact uint
