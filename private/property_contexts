@@ -657,6 +657,12 @@ bluetooth.profile.pbap.client.enabled                u:object_r:bluetooth_config
 bluetooth.profile.pbap.server.enabled                u:object_r:bluetooth_config_prop:s0 exact bool
 bluetooth.profile.pbap.sim.enabled                   u:object_r:bluetooth_config_prop:s0 exact bool
 bluetooth.profile.sap.server.enabled                 u:object_r:bluetooth_config_prop:s0 exact bool
+bluetooth.profile.tmap.broadcast_media_sender.enabled  u:object_r:bluetooth_config_prop:s0 exact bool
+bluetooth.profile.tmap.broadcast_media_sender.options  u:object_r:bluetooth_config_prop:s0 exact string
+bluetooth.profile.tmap.call_gateway.enabled            u:object_r:bluetooth_config_prop:s0 exact bool
+bluetooth.profile.tmap.call_gateway.options            u:object_r:bluetooth_config_prop:s0 exact string
+bluetooth.profile.tmap.unicast_media_sender.enabled    u:object_r:bluetooth_config_prop:s0 exact bool
+bluetooth.profile.tmap.unicast_media_sender.options    u:object_r:bluetooth_config_prop:s0 exact string
 bluetooth.profile.vcp.controller.enabled             u:object_r:bluetooth_config_prop:s0 exact bool
 
 bluetooth.core.acl.link_supervision_timeout          u:object_r:bluetooth_config_prop:s0 exact uint
