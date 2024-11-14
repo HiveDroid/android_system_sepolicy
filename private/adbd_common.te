@@ -28,4 +28,9 @@ set_prop(adbd_common, adbd_prop)
 set_prop(adbd_common, adbd_config_prop)
 
 # Read device's serial number from system properties
+<<<<<<< HEAD   (71a269 Merge "Add hypervisor.virtmgr.dump_device_tree" into main)
 get_prop(adbd_common, serialno_prop)
+||||||| BASE
+=======
+get_prop(adbd_common, serialno_prop)
+>>>>>>> BRANCH (c5e403 Add an adb_tradeinmode type for restricted adbd.)

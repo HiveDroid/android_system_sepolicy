@@ -83,6 +83,17 @@ set_prop(adbd, powerctl_prop)
 get_prop(adbd, ffs_config_prop)
 set_prop(adbd, ffs_control_prop)
 set_prop(adbd, adbd_tradeinmode_prop)
+<<<<<<< HEAD   (71a269 Merge "Add hypervisor.virtmgr.dump_device_tree" into main)
+||||||| BASE
+# Set service.adb.tcp.port, service.adb.tls.port, persist.adb.wifi.* properties
+set_prop(adbd, adbd_prop)
+set_prop(adbd, adbd_config_prop)
+=======
+
+# Set service.adb.tcp.port, service.adb.tls.port, persist.adb.wifi.* properties
+set_prop(adbd, adbd_prop)
+set_prop(adbd, adbd_config_prop)
+>>>>>>> BRANCH (c5e403 Add an adb_tradeinmode type for restricted adbd.)
 
 # Allow adbd start/stop mdnsd via ctl.start
 set_prop(adbd, ctl_mdnsd_prop)

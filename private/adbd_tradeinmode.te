@@ -4,9 +4,13 @@ type adbd_tradeinmode, domain, coredomain, adbd_common;
 # Create and use network sockets.
 net_domain(adbd_tradeinmode)
 
+<<<<<<< HEAD   (71a269 Merge "Add hypervisor.virtmgr.dump_device_tree" into main)
 # Run /system/bin/tradeinmode
 domain_auto_trans(adbd_tradeinmode, tradeinmode_exec, tradeinmode)
 
+||||||| BASE
+=======
+>>>>>>> BRANCH (c5e403 Add an adb_tradeinmode type for restricted adbd.)
 # Baseline rules to make adbd work after setcon().
 allow adbd_tradeinmode adbd:unix_stream_socket {
     rw_socket_perms_no_ioctl
