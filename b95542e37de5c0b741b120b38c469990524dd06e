@@ -33,6 +33,23 @@
       "message": "Jiyong, can you please help give owner\u0027s review?  Thanks!",
       "revId": "b95542e37de5c0b741b120b38c469990524dd06e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "62015916_864867e3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-11-14T07:54:35Z",
+      "side": 1,
+      "message": "I don\u0027t understand why do you want to make this tunable? Is this value going to be set differently for each device?",
+      "revId": "b95542e37de5c0b741b120b38c469990524dd06e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
