@@ -16,6 +16,24 @@
       "message": "Unresolving until b/378079539 is in trunk.",
       "revId": "ffa0493ea982056902131ea63d1b9fd0997dd2b9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "714b8b0c_6229684a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1981530
+      },
+      "writtenOn": "2024-11-14T15:05:19Z",
+      "side": 1,
+      "message": "b/378079539 is enabled in trunk.",
+      "parentUuid": "5218c1b0_b6c30ecd",
+      "revId": "ffa0493ea982056902131ea63d1b9fd0997dd2b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
