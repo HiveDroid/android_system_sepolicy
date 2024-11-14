@@ -22,6 +22,30 @@
       },
       "revId": "48966b6105be61ea89f42310532582a2059f2b89",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dc1e3cd0_a58f2435",
+        "filename": "contexts/plat_file_contexts_test",
+        "patchSetId": 13
+      },
+      "lineNbr": 695,
+      "author": {
+        "id": 1432579
+      },
+      "writtenOn": "2024-11-14T01:21:39Z",
+      "side": 1,
+      "message": "I was following other context files. ¯\\_(ツ)_/¯\n\nAdded a comment in b/360102915 to look into in more detail after merging the patch.",
+      "parentUuid": "ebb29d3f_889dcac3",
+      "range": {
+        "startLine": 695,
+        "startChar": 0,
+        "endLine": 695,
+        "endChar": 16
+      },
+      "revId": "48966b6105be61ea89f42310532582a2059f2b89",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
