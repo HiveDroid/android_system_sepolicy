@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3bd7b279_794a52da",
+        "filename": "private/property_contexts",
+        "patchSetId": 2
+      },
+      "lineNbr": 476,
+      "author": {
+        "id": 1883619
+      },
+      "writtenOn": "2024-11-15T06:25:04Z",
+      "side": 1,
+      "message": "ro.audio.ihaladaptervendorextension_symbol",
+      "revId": "1e40eae2fefcc8b223a9a3f7b2b6e5fb883d0b56",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
