@@ -16,6 +16,23 @@
       "message": "added this for device settings, but with this change, it appears to break priv_app (audio client reads).",
       "revId": "6de5d5062f9265ab97a599fabe2d71307f74c9e2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f6be7259_2bde4595",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1040213
+      },
+      "writtenOn": "2024-11-15T18:43:13Z",
+      "side": 1,
+      "message": "let\u0027s revert now, and i\u0027ll check the logs and submit an updated CL, thanks!",
+      "revId": "6de5d5062f9265ab97a599fabe2d71307f74c9e2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
