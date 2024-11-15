@@ -319,7 +319,7 @@ type watchdog_metadata_file, file_type;
 # Repair mode files within /metadata/repair-mode
 type repair_mode_metadata_file, file_type;
 # Aconfig storage file
-type aconfig_storage_metadata_file, file_type;
+type aconfig_storage_metadata_file, file_type, mlstrustedobject;
 # Aconfig storage flag value persistent copy
 type aconfig_storage_flags_metadata_file, file_type;
 
