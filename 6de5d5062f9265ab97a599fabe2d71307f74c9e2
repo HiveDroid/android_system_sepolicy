@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "495b9edb_920a64a5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1040213
+      },
+      "writtenOn": "2024-11-15T18:42:26Z",
+      "side": 1,
+      "message": "added this for device settings, but with this change, it appears to break priv_app (audio client reads).",
+      "revId": "6de5d5062f9265ab97a599fabe2d71307f74c9e2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
