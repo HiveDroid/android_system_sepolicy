@@ -205,6 +205,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "5862e640_37ca2422",
+        "filename": "build/soong/service_fuzzer_bindings.go",
+        "patchSetId": 3
+      },
+      "lineNbr": 510,
+      "author": {
+        "id": 1882601
+      },
+      "writtenOn": "2024-11-18T18:24:04Z",
+      "side": 1,
+      "message": "Yes, I think we merged this type of fuzzer internally at [ag/30362615](http://ag/30362615).\n\nJust to check, would that fuzzer work for the AIDL surface?\n\nAlso, since that fuzzer is merged internally, what should we put in the `service_fuzzer_bindings.go` file?",
+      "parentUuid": "2d5f8479_1265d62c",
+      "range": {
+        "startLine": 510,
+        "startChar": 44,
+        "endLine": 510,
+        "endChar": 63
+      },
+      "revId": "aedb273030df81fbe9c61b8a499672a93e630a2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "31a64e89_6a47091b",
         "filename": "private/service_contexts",
         "patchSetId": 3
