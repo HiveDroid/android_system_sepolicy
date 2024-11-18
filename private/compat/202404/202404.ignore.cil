@@ -11,6 +11,7 @@
     binderfs_logs_transactions
     binderfs_logs_transaction_history
     proc_cgroups
+<<<<<<< HEAD   (87931a Merge "microdroid_manager: allow tcdain" into main)
     ranging_service
     supervision_service
     app_function_service
@@ -23,4 +24,8 @@
     advanced_protection_service
     sysfs_firmware_acpi_tables
     dynamic_instrumentation_service
+||||||| BASE
+    sysfs_udc
+=======
+>>>>>>> BRANCH (93d17c Revert^5 "Allow system server to access udc sysfs")
   ))
