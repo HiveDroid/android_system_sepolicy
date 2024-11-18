@@ -181,6 +181,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "2d5f8479_1265d62c",
+        "filename": "build/soong/service_fuzzer_bindings.go",
+        "patchSetId": 3
+      },
+      "lineNbr": 510,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-11-18T18:19:30Z",
+      "side": 1,
+      "message": "This fuzzer is a hand-rolled fuzzer, but the request here is to use AIDL fuzzService so that the entire AIDL interface can be covered (not whatever happens to be handwritten). We need to fuzz the AIDL surface itself.\n\nIt\u0027s \u003c10 lines of code:\nhttps://source.android.com/docs/core/architecture/aidl/aidl-fuzzing\n\nCan you set this up? AOSP is preferred, but either location is fine.",
+      "parentUuid": "25204da7_094f4bf0",
+      "range": {
+        "startLine": 510,
+        "startChar": 44,
+        "endLine": 510,
+        "endChar": 63
+      },
+      "revId": "aedb273030df81fbe9c61b8a499672a93e630a2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "31a64e89_6a47091b",
         "filename": "private/service_contexts",
         "patchSetId": 3
