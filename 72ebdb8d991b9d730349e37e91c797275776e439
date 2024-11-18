@@ -22,6 +22,30 @@
       },
       "revId": "72ebdb8d991b9d730349e37e91c797275776e439",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c2342424_91a4ff34",
+        "filename": "contexts/plat_file_contexts_test",
+        "patchSetId": 1
+      },
+      "lineNbr": 329,
+      "author": {
+        "id": 1299283
+      },
+      "writtenOn": "2024-11-18T15:36:03Z",
+      "side": 0,
+      "message": "@williskung@google.com This is worth looking into and correcting, if this CL is still relevant.",
+      "parentUuid": "854c90aa_0b014510",
+      "range": {
+        "startLine": 329,
+        "startChar": 0,
+        "endLine": 329,
+        "endChar": 89
+      },
+      "revId": "72ebdb8d991b9d730349e37e91c797275776e439",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
