@@ -229,6 +229,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "06fd8c99_ffae6fec",
+        "filename": "build/soong/service_fuzzer_bindings.go",
+        "patchSetId": 3
+      },
+      "lineNbr": 510,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-11-18T20:45:15Z",
+      "side": 1,
+      "message": "Oh, I see, I was looking at the wrong file. Yes, that should be it, thanks!\n\nCan you add it to the list internally, or move the fuzzer here? thanks!",
+      "parentUuid": "5862e640_37ca2422",
+      "range": {
+        "startLine": 510,
+        "startChar": 44,
+        "endLine": 510,
+        "endChar": 63
+      },
+      "revId": "aedb273030df81fbe9c61b8a499672a93e630a2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "31a64e89_6a47091b",
         "filename": "private/service_contexts",
         "patchSetId": 3
