@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d7e588cb_6986f236",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1882770
+      },
+      "writtenOn": "2024-11-18T15:01:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4bc17d43_17ac0389",
+      "range": {
+        "startLine": 7,
+        "startChar": 42,
+        "endLine": 7,
+        "endChar": 50
+      },
+      "revId": "0549b22c415bdc02f2f610519f379f4041803d9c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "269e0b39_7a7b4180",
@@ -37,6 +61,30 @@
       "writtenOn": "2024-11-18T12:23:14Z",
       "side": 1,
       "message": "nit/tip, if you just list the bug number without the \"b/\" then gerrit will automatically link it to buganizer.",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 16
+      },
+      "revId": "0549b22c415bdc02f2f610519f379f4041803d9c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a261d4c0_9beb3dab",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1882770
+      },
+      "writtenOn": "2024-11-18T15:01:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "269e0b39_7a7b4180",
       "range": {
         "startLine": 9,
         "startChar": 0,
