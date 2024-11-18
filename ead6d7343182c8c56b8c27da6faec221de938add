@@ -16,6 +16,24 @@
       "message": "Sorry, this change won\u0027t work: while it removes `adaptive_auth` which will make the test pass on recent builds; it will also introduced `authentication_policy` (`adaptive_authentication`) which won\u0027t be available on the original dessert release, and therefore break the test (go/ts-nextmilestones#no-regressions).\n\nYou will have to create a new change, which just removes the service_contexts line for `adaptive_auth` and doesn\u0027t add anything. Thanks.",
       "revId": "ead6d7343182c8c56b8c27da6faec221de938add",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "738d2868_4d706721",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1769541
+      },
+      "writtenOn": "2024-11-18T23:43:20Z",
+      "side": 1,
+      "message": "as discussed offline, abandoning aosp/3359366 and updating this CL to only remove adaptive_auth",
+      "parentUuid": "99209cfd_5453746f",
+      "revId": "ead6d7343182c8c56b8c27da6faec221de938add",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
