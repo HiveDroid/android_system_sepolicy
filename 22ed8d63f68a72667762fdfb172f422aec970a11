@@ -33,6 +33,24 @@
       "message": "Hi Inseob,\n\nCould you shed some lights on how this failure is supposed to be fixed?\n\n```\nFAILED: out/soong/.intermediates/system/sepolicy/contexts/system_ext_property_contexts_test/android_common/timestamp\n...ouch out/soong/.intermediates/system/sepolicy/contexts/system_ext_property_contexts_test/android_common/timestamp # hash of input list: 83d2c0ff42ad9c446dc5a552463d742441f0e8deadfbbeaf5f9c59c8206add16\nlibsepol.context_from_record: type trusty_security_vm_sys_vendor_prop is not defined\nlibsepol.context_from_record: could not create context structure\nSepol context check failed for u:object_r:trusty_security_vm_sys_vendor_prop:s0\n```",
       "revId": "22ed8d63f68a72667762fdfb172f422aec970a11",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5bf9c195_7b4accb4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1958315
+      },
+      "writtenOn": "2024-11-18T08:59:44Z",
+      "side": 1,
+      "message": "Hi Inseob, friendly ping. Could you help take a look at the error above?",
+      "parentUuid": "2d6d6b10_010bcd1e",
+      "revId": "22ed8d63f68a72667762fdfb172f422aec970a11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
