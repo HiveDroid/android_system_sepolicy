@@ -1,5 +1,47 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fb3b9130_370aa697",
+        "filename": "build/soong/service_fuzzer_bindings.go",
+        "patchSetId": 8
+      },
+      "lineNbr": 517,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-11-19T18:54:16Z",
+      "side": 1,
+      "message": "for posterity, clarified with Mahesh over chat that this service is written in Java.",
+      "range": {
+        "startLine": 517,
+        "startChar": 44,
+        "endLine": 517,
+        "endChar": 63
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "e6b55b1d_897937c3",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "build/soong/service_fuzzer_bindings.go",
+              "range": {
+                "startLine": 517,
+                "startChar": 0,
+                "endLine": 518,
+                "endChar": 0
+              },
+              "replacement": "\t\t\"wifi_usd\":                               EXCEPTION_NO_FUZZER, // written in Java\n"
+            }
+          ]
+        }
+      ],
+      "revId": "ed2d5a61b7518de5c1498846fe5f9ada9794783e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
