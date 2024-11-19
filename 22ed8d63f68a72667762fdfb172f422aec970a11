@@ -51,6 +51,24 @@
       "parentUuid": "2d6d6b10_010bcd1e",
       "revId": "22ed8d63f68a72667762fdfb172f422aec970a11",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "53a211f3_d03d08d6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-11-19T01:08:41Z",
+      "side": 1,
+      "message": "you need to add this to `private/property.te`.\n\n```\nuntil_board_api(202504, `\n    system_vendor_config_prop(trusty_security_vm_sys_vendor_prop)\n\u0027)\n```",
+      "parentUuid": "5bf9c195_7b4accb4",
+      "revId": "22ed8d63f68a72667762fdfb172f422aec970a11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
