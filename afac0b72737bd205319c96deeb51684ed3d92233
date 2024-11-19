@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "60324251_6401950d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1149384
+      },
+      "writtenOn": "2024-11-19T16:59:19Z",
+      "side": 1,
+      "message": "Thanks Inseob for the support! Now that aosp/3345976 has landed, we don\u0027t need this sepolicy. I will update this CL to instead address b/366252028.",
+      "revId": "afac0b72737bd205319c96deeb51684ed3d92233",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "392fe81e_ee38a891",
@@ -37,6 +54,54 @@
       "writtenOn": "2024-10-10T01:43:16Z",
       "side": 1,
       "message": "can you confirm that we really need `ro.`? this seems like we may want to change this runtime.",
+      "range": {
+        "startLine": 302,
+        "startChar": 0,
+        "endLine": 302,
+        "endChar": 3
+      },
+      "revId": "afac0b72737bd205319c96deeb51684ed3d92233",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "18689fba_6c4111a3",
+        "filename": "private/property_contexts",
+        "patchSetId": 3
+      },
+      "lineNbr": 302,
+      "author": {
+        "id": 1149384
+      },
+      "writtenOn": "2024-11-19T16:59:19Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "392fe81e_ee38a891",
+      "range": {
+        "startLine": 302,
+        "startChar": 9,
+        "endLine": 302,
+        "endChar": 30
+      },
+      "revId": "afac0b72737bd205319c96deeb51684ed3d92233",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bdb4a78b_de28bd93",
+        "filename": "private/property_contexts",
+        "patchSetId": 3
+      },
+      "lineNbr": 302,
+      "author": {
+        "id": 1149384
+      },
+      "writtenOn": "2024-11-19T16:59:19Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "85600a54_17ed303e",
       "range": {
         "startLine": 302,
         "startChar": 0,
