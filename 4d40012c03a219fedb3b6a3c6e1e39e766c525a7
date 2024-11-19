@@ -46,6 +46,30 @@
       },
       "revId": "4d40012c03a219fedb3b6a3c6e1e39e766c525a7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d1c4c26f_40b8953a",
+        "filename": "private/property_contexts",
+        "patchSetId": 3
+      },
+      "lineNbr": 1765,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-11-19T08:48:53Z",
+      "side": 1,
+      "message": "yes, it seems more consistent with above properties.",
+      "parentUuid": "0ce71583_6f920dc3",
+      "range": {
+        "startLine": 1765,
+        "startChar": 0,
+        "endLine": 1765,
+        "endChar": 12
+      },
+      "revId": "4d40012c03a219fedb3b6a3c6e1e39e766c525a7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
