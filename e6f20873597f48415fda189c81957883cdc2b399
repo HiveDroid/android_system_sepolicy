@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "69d3bb99_d14a45a3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1149384
+      },
+      "writtenOn": "2024-11-19T20:14:53Z",
+      "side": 1,
+      "message": "With the current set of edits, the build completes and I\u0027m observing the following on my device:\n\n$ adb shell\n\u003credacted\u003e:/ # ls -ladZ /vendor /vendor/usr /vendor/usr/idc\ndrwxr-xr-x 15 root root  u:object_r:vendor_file:s0      4096 2024-11-19 20:06 /vendor\ndrwxr-xr-x  3 root shell u:object_r:vendor_file:s0      4096 2024-11-19 20:06 /vendor/usr\ndrwxr-xr-x  2 root shell u:object_r:vendor_idc_file:s0  4096 2024-11-19 20:06 /vendor/usr/idc\n\u003credacted\u003e:/ # ls -laRZ /vendor/usr/idc\n/vendor/usr/idc:\ntotal 24\ndrwxr-xr-x 2 root shell u:object_r:vendor_idc_file:s0  4096 2024-11-19 20:06 .\ndrwxr-xr-x 3 root shell u:object_r:vendor_file:s0      4096 2024-11-19 20:06 ..\n-rw-r--r-- 1 root root  u:object_r:vendor_idc_file:s0   113 2024-09-17 03:29 \u003credacted\u003e.idc\n-rw-r--r-- 1 root root  u:object_r:vendor_idc_file:s0    34 2024-09-17 03:29 \u003credacted\u003e.idc\n-rw-r--r-- 1 root root  u:object_r:vendor_idc_file:s0   113 2024-09-17 03:29 \u003credacted\u003e.idc\n-rw-r--r-- 1 root root  u:object_r:vendor_idc_file:s0   163 2024-09-17 03:29 \u003credacted\u003e.idc",
+      "revId": "e6f20873597f48415fda189c81957883cdc2b399",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
