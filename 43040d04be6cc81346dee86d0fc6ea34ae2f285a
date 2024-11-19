@@ -109,6 +109,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "d03d33b1_bc152a2a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1981633
+      },
+      "writtenOn": "2024-11-19T03:20:41Z",
+      "side": 1,
+      "message": "Can this be abandoned since the other one has been merged?",
+      "parentUuid": "0c8e413f_fcb6b341",
+      "revId": "43040d04be6cc81346dee86d0fc6ea34ae2f285a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "ce071d65_8387595c",
         "filename": "private/bpfloader.te",
         "patchSetId": 2
