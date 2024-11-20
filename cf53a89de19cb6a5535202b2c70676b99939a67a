@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7360c0df_65b53fe9",
+        "filename": "compat/libgenfslabelsversion/include/genfslabelsversion.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-11-20T13:20:37Z",
+      "side": 1,
+      "message": "#pragma once?",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 2,
+        "endChar": 76
+      },
+      "revId": "cf53a89de19cb6a5535202b2c70676b99939a67a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2c1dc451_33713900",
+        "filename": "compat/libgenfslabelsversion/src/lib.rs",
+        "patchSetId": 4
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-11-20T13:20:37Z",
+      "side": 1,
+      "message": "I think this is anti-pattern. You are not sure if your caller has initialized the logger.",
+      "range": {
+        "startLine": 38,
+        "startChar": 0,
+        "endLine": 38,
+        "endChar": 69
+      },
+      "revId": "cf53a89de19cb6a5535202b2c70676b99939a67a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
