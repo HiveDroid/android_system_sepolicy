@@ -74,6 +74,30 @@
       },
       "revId": "6f6008cf16ee275a71519a69068764bc4330fe7c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d7b9a6ff_acf14eef",
+        "filename": "build/soong/service_fuzzer_bindings.go",
+        "patchSetId": 1
+      },
+      "lineNbr": 154,
+      "author": {
+        "id": 1141048
+      },
+      "writtenOn": "2024-11-20T19:02:41Z",
+      "side": 1,
+      "message": "The service is entirely implemented in Java.",
+      "parentUuid": "b2cc1bbd_7e5002a6",
+      "range": {
+        "startLine": 154,
+        "startChar": 77,
+        "endLine": 154,
+        "endChar": 96
+      },
+      "revId": "6f6008cf16ee275a71519a69068764bc4330fe7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
