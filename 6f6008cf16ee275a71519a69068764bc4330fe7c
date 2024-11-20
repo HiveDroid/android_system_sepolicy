@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5dd17556_6c8d4f48",
+        "filename": "build/soong/service_fuzzer_bindings.go",
+        "patchSetId": 1
+      },
+      "lineNbr": 154,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-11-20T03:58:44Z",
+      "side": 1,
+      "message": "where is the service defined?\n\nC++ -\u003e write fuzzer please, thank you!",
+      "range": {
+        "startLine": 154,
+        "startChar": 77,
+        "endLine": 154,
+        "endChar": 96
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "d26ce65e_df06ee6c",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "build/soong/service_fuzzer_bindings.go",
+              "range": {
+                "startLine": 154,
+                "startChar": 0,
+                "endLine": 155,
+                "endChar": 0
+              },
+              "replacement": ""
+            },
+            {
+              "path": "build/soong/service_fuzzer_bindings.go",
+              "range": {
+                "startLine": 211,
+                "startChar": 0,
+                "endLine": 211,
+                "endChar": 0
+              },
+              "replacement": "\t\t\"devicestate\":                   EXCEPTION_NO_FUZZER,\n"
+            }
+          ]
+        }
+      ],
+      "revId": "6f6008cf16ee275a71519a69068764bc4330fe7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
