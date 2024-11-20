@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "44ceae64_8c069390",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-11-20T13:17:21Z",
+      "side": 1,
+      "message": "This is already fixed and doesn\u0027t say anything about this sepolicy.",
+      "range": {
+        "startLine": 12,
+        "startChar": 7,
+        "endLine": 12,
+        "endChar": 16
+      },
+      "revId": "141e4396f1a03e06fb9aaa3933a3a41b471d93a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5c3b3b05_5382df51",
+        "filename": "private/hal_neverallows.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-11-20T13:17:21Z",
+      "side": 1,
+      "message": "As mentioned here, touching this neverallow rule should be done carefully. Could you explain how the HAL uses the UDP socket? What is on the other end of the socket connection?",
+      "range": {
+        "startLine": 18,
+        "startChar": 0,
+        "endLine": 23,
+        "endChar": 29
+      },
+      "revId": "141e4396f1a03e06fb9aaa3933a3a41b471d93a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
