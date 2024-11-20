@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c3ed0e60_3bf3a238",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1951990
+      },
+      "writtenOn": "2024-11-20T22:40:31Z",
+      "side": 1,
+      "message": "We made similar change for fingerprint vhal (aosp/3285154), thanks",
+      "revId": "c9ee779b66efefc6928aa0939dd526dd4ecb76d0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
