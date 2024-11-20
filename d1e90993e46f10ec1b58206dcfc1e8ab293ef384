@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c9b132ee_dcc5fbc6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1958315
+      },
+      "writtenOn": "2024-11-20T10:10:07Z",
+      "side": 1,
+      "message": "Hi Inseob, could you take another look at this cl? I\u0027ve renamed as you suggested 😊",
+      "revId": "d1e90993e46f10ec1b58206dcfc1e8ab293ef384",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
