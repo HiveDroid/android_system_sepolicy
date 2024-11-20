@@ -35,6 +35,7 @@ neverallow {
   -hal_uwb_vendor_server
   -hal_nlinterceptor_server
   -hal_bluetooth_server
+  -hal_threadnetwork_server
   -hal_tv_tuner_server
 } domain:{ udp_socket rawip_socket } *;
 
