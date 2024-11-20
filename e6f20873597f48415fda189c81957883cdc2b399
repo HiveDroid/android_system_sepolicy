@@ -16,6 +16,52 @@
       "message": "With the current set of edits, the build completes and I\u0027m observing the following on my device:\n\n$ adb shell\n\u003credacted\u003e:/ # ls -ladZ /vendor /vendor/usr /vendor/usr/idc\ndrwxr-xr-x 15 root root  u:object_r:vendor_file:s0      4096 2024-11-19 20:06 /vendor\ndrwxr-xr-x  3 root shell u:object_r:vendor_file:s0      4096 2024-11-19 20:06 /vendor/usr\ndrwxr-xr-x  2 root shell u:object_r:vendor_idc_file:s0  4096 2024-11-19 20:06 /vendor/usr/idc\n\u003credacted\u003e:/ # ls -laRZ /vendor/usr/idc\n/vendor/usr/idc:\ntotal 24\ndrwxr-xr-x 2 root shell u:object_r:vendor_idc_file:s0  4096 2024-11-19 20:06 .\ndrwxr-xr-x 3 root shell u:object_r:vendor_file:s0      4096 2024-11-19 20:06 ..\n-rw-r--r-- 1 root root  u:object_r:vendor_idc_file:s0   113 2024-09-17 03:29 \u003credacted\u003e.idc\n-rw-r--r-- 1 root root  u:object_r:vendor_idc_file:s0    34 2024-09-17 03:29 \u003credacted\u003e.idc\n-rw-r--r-- 1 root root  u:object_r:vendor_idc_file:s0   113 2024-09-17 03:29 \u003credacted\u003e.idc\n-rw-r--r-- 1 root root  u:object_r:vendor_idc_file:s0   163 2024-09-17 03:29 \u003credacted\u003e.idc",
       "revId": "e6f20873597f48415fda189c81957883cdc2b399",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "be67ae7e_7368ee05",
+        "filename": "private/file_contexts",
+        "patchSetId": 7
+      },
+      "lineNbr": 470,
+      "author": {
+        "id": 1407716
+      },
+      "writtenOn": "2024-11-20T03:53:05Z",
+      "side": 1,
+      "message": "Let\u0027s do the same for the keychars and keylayout dirs?",
+      "range": {
+        "startLine": 470,
+        "startChar": 43,
+        "endLine": 470,
+        "endChar": 51
+      },
+      "revId": "e6f20873597f48415fda189c81957883cdc2b399",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bc5d1580_bb311f87",
+        "filename": "private/file_contexts",
+        "patchSetId": 7
+      },
+      "lineNbr": 472,
+      "author": {
+        "id": 1407716
+      },
+      "writtenOn": "2024-11-20T03:53:05Z",
+      "side": 1,
+      "message": "I think that means we can remove this line since it\u0027s redundant, right?",
+      "range": {
+        "startLine": 472,
+        "startChar": 0,
+        "endLine": 472,
+        "endChar": 99
+      },
+      "revId": "e6f20873597f48415fda189c81957883cdc2b399",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
