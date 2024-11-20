@@ -195,6 +195,9 @@ unix_socket_send(apexd, statsdw, statsd)
 allow apexd statsbootstrap_service:service_manager find;
 binder_call(apexd, system_server) # system_server serves statsbootstrap_service
 
+# Allow apexd to call Keystore's `setModuleInfo`.
+allow apexd keystore:keystore2 set_module_info;
+
 ###
 ### Neverallow rules
 ###
