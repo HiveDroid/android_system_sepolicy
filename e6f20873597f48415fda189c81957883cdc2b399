@@ -41,6 +41,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "20b545db_82d81d70",
+        "filename": "private/file_contexts",
+        "patchSetId": 7
+      },
+      "lineNbr": 470,
+      "author": {
+        "id": 1149384
+      },
+      "writtenOn": "2024-11-20T06:03:25Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "be67ae7e_7368ee05",
+      "range": {
+        "startLine": 470,
+        "startChar": 43,
+        "endLine": 470,
+        "endChar": 51
+      },
+      "revId": "e6f20873597f48415fda189c81957883cdc2b399",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "bc5d1580_bb311f87",
@@ -54,6 +78,30 @@
       "writtenOn": "2024-11-20T03:53:05Z",
       "side": 1,
       "message": "I think that means we can remove this line since it\u0027s redundant, right?",
+      "range": {
+        "startLine": 472,
+        "startChar": 0,
+        "endLine": 472,
+        "endChar": 99
+      },
+      "revId": "e6f20873597f48415fda189c81957883cdc2b399",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2c443cd8_42fc6d65",
+        "filename": "private/file_contexts",
+        "patchSetId": 7
+      },
+      "lineNbr": 472,
+      "author": {
+        "id": 1149384
+      },
+      "writtenOn": "2024-11-20T06:03:25Z",
+      "side": 1,
+      "message": "unfortunately, no. I tried that in PS6 and it didn\u0027t work. Not sure why",
+      "parentUuid": "bc5d1580_bb311f87",
       "range": {
         "startLine": 472,
         "startChar": 0,
