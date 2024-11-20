@@ -94,6 +94,30 @@
       },
       "revId": "4d40012c03a219fedb3b6a3c6e1e39e766c525a7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "85722b1a_d4a75c7d",
+        "filename": "private/property_contexts",
+        "patchSetId": 3
+      },
+      "lineNbr": 1765,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-11-20T05:35:05Z",
+      "side": 1,
+      "message": "it\u0027s fine. we don\u0027t distinguish properties by prefixes but by selinux labels and permissions.",
+      "parentUuid": "11637557_031e7b51",
+      "range": {
+        "startLine": 1765,
+        "startChar": 0,
+        "endLine": 1765,
+        "endChar": 12
+      },
+      "revId": "4d40012c03a219fedb3b6a3c6e1e39e766c525a7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
