@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0cd65a9e_0cd50fd9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1965132
+      },
+      "writtenOn": "2024-11-21T02:47:21Z",
+      "side": 1,
+      "message": "Do we need `public/mmd.te`?",
+      "revId": "9c7d306429f3ef12ce53fdf5ee868cf75c91d8e2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
