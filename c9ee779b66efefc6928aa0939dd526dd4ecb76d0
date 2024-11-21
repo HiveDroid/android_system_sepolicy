@@ -16,6 +16,29 @@
       "message": "We made similar change for fingerprint vhal (aosp/3285154), thanks",
       "revId": "c9ee779b66efefc6928aa0939dd526dd4ecb76d0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "254758f0_db02e27a",
+        "filename": "private/compat/202404/202404.cil",
+        "patchSetId": 1
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-11-21T01:39:44Z",
+      "side": 1,
+      "message": "I don\u0027t think we need this, can you check?",
+      "range": {
+        "startLine": 4,
+        "startChar": 0,
+        "endLine": 4,
+        "endChar": 28
+      },
+      "revId": "c9ee779b66efefc6928aa0939dd526dd4ecb76d0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
