@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "64b02e8e_2598ea06",
+        "filename": "private/apexd.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 198,
+      "author": {
+        "id": 1115498
+      },
+      "writtenOn": "2024-11-21T22:28:04Z",
+      "side": 1,
+      "message": "This sentence is effectively just the SELinux allow policy written below. Can this be changed to be more semantically meaningful, like \"Allow apexd to provide Keystore with information on which mainline modules have been loaded\" ?",
+      "range": {
+        "startLine": 198,
+        "startChar": 8,
+        "endLine": 198,
+        "endChar": 49
+      },
+      "revId": "57b3b903713b4c0110a12572fb2188ec54cb68bb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
