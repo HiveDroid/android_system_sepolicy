@@ -16,6 +16,23 @@
       "message": "Hi Inseob, could you take another look at this cl? I\u0027ve renamed as you suggested 😊",
       "revId": "d1e90993e46f10ec1b58206dcfc1e8ab293ef384",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "212ca378_5a76dde2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1019013
+      },
+      "writtenOn": "2024-11-21T06:34:38Z",
+      "side": 1,
+      "message": "Gentle reminder for inseob.",
+      "revId": "d1e90993e46f10ec1b58206dcfc1e8ab293ef384",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
