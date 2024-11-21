@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "65543af7_c397112b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1943561
+      },
+      "writtenOn": "2024-11-21T22:59:19Z",
+      "side": 1,
+      "message": "Obsolete.",
+      "parentUuid": "c5d83744_93d16198",
+      "revId": "ddeb817a278b64e85f282d7a5b1e3b5bbd026229",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "42524e8b_fa890f18",
@@ -35,6 +53,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "81fd1ea0_9ec83eae",
+        "filename": "private/mmd.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1943561
+      },
+      "writtenOn": "2024-11-21T22:59:19Z",
+      "side": 1,
+      "message": "Obsolete.",
+      "parentUuid": "42524e8b_fa890f18",
+      "revId": "ddeb817a278b64e85f282d7a5b1e3b5bbd026229",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "02b0bd68_5307f559",
@@ -48,6 +84,30 @@
       "writtenOn": "2024-11-21T02:12:52Z",
       "side": 1,
       "message": "Let\u0027s split these policies for zram setup into another CL.",
+      "range": {
+        "startLine": 13,
+        "startChar": 0,
+        "endLine": 26,
+        "endChar": 36
+      },
+      "revId": "ddeb817a278b64e85f282d7a5b1e3b5bbd026229",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e657685a_cea34922",
+        "filename": "private/mmd.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1943561
+      },
+      "writtenOn": "2024-11-21T22:59:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "02b0bd68_5307f559",
       "range": {
         "startLine": 13,
         "startChar": 0,
