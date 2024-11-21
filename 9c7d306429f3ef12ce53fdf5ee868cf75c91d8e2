@@ -16,6 +16,24 @@
       "message": "Do we need `public/mmd.te`?",
       "revId": "9c7d306429f3ef12ce53fdf5ee868cf75c91d8e2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2caf7834_4ec24673",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-11-21T06:07:00Z",
+      "side": 1,
+      "message": "It\u0027s better to not have that. The purpose of public policy is to expose functionality and customization across the system/vendor boundary. Ideally mmd doesn\u0027t need that. Not having it provides you with much greater flexibility since you don\u0027t have constraints around how the vendor partition is interacting with your component.",
+      "parentUuid": "0cd65a9e_0cd50fd9",
+      "revId": "9c7d306429f3ef12ce53fdf5ee868cf75c91d8e2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
