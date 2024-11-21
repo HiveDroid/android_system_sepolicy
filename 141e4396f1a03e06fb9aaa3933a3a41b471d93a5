@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "52413a5d_a13a209d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1837411
+      },
+      "writtenOn": "2024-11-21T02:05:01Z",
+      "side": 1,
+      "message": "The submitted CL was reverted by the issue b/379818258. I just re-opened the issue b/378777255 again and added more detailed information.",
+      "parentUuid": "44ceae64_8c069390",
+      "range": {
+        "startLine": 12,
+        "startChar": 7,
+        "endLine": 12,
+        "endChar": 16
+      },
+      "revId": "141e4396f1a03e06fb9aaa3933a3a41b471d93a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "5c3b3b05_5382df51",
         "filename": "private/hal_neverallows.te",
         "patchSetId": 1
@@ -37,6 +61,30 @@
       "writtenOn": "2024-11-20T13:17:21Z",
       "side": 1,
       "message": "As mentioned here, touching this neverallow rule should be done carefully. Could you explain how the HAL uses the UDP socket? What is on the other end of the socket connection?",
+      "range": {
+        "startLine": 18,
+        "startChar": 0,
+        "endLine": 23,
+        "endChar": 29
+      },
+      "revId": "141e4396f1a03e06fb9aaa3933a3a41b471d93a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ee047af7_27658306",
+        "filename": "private/hal_neverallows.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1837411
+      },
+      "writtenOn": "2024-11-21T02:05:01Z",
+      "side": 1,
+      "message": "Some build targets of the cuttlefish doesn\u0027t have the network interface `eth1`. The Threadnetwork HAL calls the `if_nametoindex()` to check whether the `eth1` interface exists before sending the interface name `eth1` to the [ot-rcp](https://openthread.io/platforms/co-processor#radio_co-processor_rcp) (ot-rcp is the simulated Thread Radio Coprocessor device). The ot-rcp sends Threadnetwork frames to specified network interface to simulate the real Thread radio in cuttlefish instance.The ot-rcp has the permission to use the UDP socket (https://android.googlesource.com/platform/system/sepolicy/+/refs/heads/main/vendor/ot_rcp.te).",
+      "parentUuid": "5c3b3b05_5382df51",
       "range": {
         "startLine": 18,
         "startChar": 0,
