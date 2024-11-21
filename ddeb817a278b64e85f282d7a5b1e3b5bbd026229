@@ -1,0 +1,61 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c5d83744_93d16198",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1965132
+      },
+      "writtenOn": "2024-11-21T02:12:52Z",
+      "side": 1,
+      "message": "Let\u0027s add `build/soong/service_fuzzer_bindings.go` support in https://r.android.com/3342577",
+      "revId": "ddeb817a278b64e85f282d7a5b1e3b5bbd026229",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "42524e8b_fa890f18",
+        "filename": "private/mmd.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1965132
+      },
+      "writtenOn": "2024-11-21T02:12:52Z",
+      "side": 1,
+      "message": "Why we need this?",
+      "revId": "ddeb817a278b64e85f282d7a5b1e3b5bbd026229",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "02b0bd68_5307f559",
+        "filename": "private/mmd.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1965132
+      },
+      "writtenOn": "2024-11-21T02:12:52Z",
+      "side": 1,
+      "message": "Let\u0027s split these policies for zram setup into another CL.",
+      "range": {
+        "startLine": 13,
+        "startChar": 0,
+        "endLine": 26,
+        "endChar": 36
+      },
+      "revId": "ddeb817a278b64e85f282d7a5b1e3b5bbd026229",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
