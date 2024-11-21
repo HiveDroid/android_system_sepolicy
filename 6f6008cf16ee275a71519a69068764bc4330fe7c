@@ -98,6 +98,30 @@
       },
       "revId": "6f6008cf16ee275a71519a69068764bc4330fe7c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5809874b_4a8a7cd8",
+        "filename": "build/soong/service_fuzzer_bindings.go",
+        "patchSetId": 1
+      },
+      "lineNbr": 154,
+      "author": {
+        "id": 1141048
+      },
+      "writtenOn": "2024-11-21T23:37:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d7b9a6ff_acf14eef",
+      "range": {
+        "startLine": 154,
+        "startChar": 77,
+        "endLine": 154,
+        "endChar": 96
+      },
+      "revId": "6f6008cf16ee275a71519a69068764bc4330fe7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
