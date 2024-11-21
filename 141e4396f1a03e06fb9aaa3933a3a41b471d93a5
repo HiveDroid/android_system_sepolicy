@@ -93,6 +93,30 @@
       },
       "revId": "141e4396f1a03e06fb9aaa3933a3a41b471d93a5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fdbbe944_fe558f8c",
+        "filename": "private/hal_neverallows.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-11-21T03:27:00Z",
+      "side": 1,
+      "message": "Am I correct to understand that ..\n\nWhen eth1 exists, ot-rcp and the HAL uses eth1 to exchange frames. When eth1 is not found, they use UDP instead, right?\n\nThen my question would be that why can\u0027t we ensure that eth1 exists always?",
+      "parentUuid": "ee047af7_27658306",
+      "range": {
+        "startLine": 18,
+        "startChar": 0,
+        "endLine": 23,
+        "endChar": 29
+      },
+      "revId": "141e4396f1a03e06fb9aaa3933a3a41b471d93a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
