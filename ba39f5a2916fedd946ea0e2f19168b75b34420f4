@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "537b042c_504c2f6c",
+        "filename": "compat/libgenfslabelsversion/include/genfslabelsversion.h",
+        "patchSetId": 6
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-11-21T01:05:43Z",
+      "side": 1,
+      "message": "nit: missing license header",
+      "revId": "ba39f5a2916fedd946ea0e2f19168b75b34420f4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
