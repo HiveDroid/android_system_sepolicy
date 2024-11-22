@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "10cf8505_18c3c9cc",
+        "filename": "private/crosvm.te",
+        "patchSetId": 14
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-11-22T01:13:27Z",
+      "side": 0,
+      "message": "If you\u0027re removing `RELEASE_AVF_ENABLE_EARLY_VM` guards, please remove it from `flagging/Android.bp` too.",
+      "range": {
+        "startLine": 25,
+        "startChar": 18,
+        "endLine": 25,
+        "endChar": 45
+      },
+      "revId": "f75e3f6cfa2fb9a297ffdc54f7ffd0e269685c0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
