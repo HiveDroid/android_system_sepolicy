@@ -292,6 +292,9 @@ set_prop(vendor_init, logd_prop)
 set_prop(vendor_init, log_tag_prop)
 set_prop(vendor_init, log_prop)
 set_prop(vendor_init, graphics_config_writable_prop)
+starting_at_board_api(202504, `
+	set_prop(vendor_init, prefetch_boot_prop);
+')
 set_prop(vendor_init, qemu_hw_prop)
 set_prop(vendor_init, radio_control_prop)
 set_prop(vendor_init, rebootescrow_hal_prop)
@@ -314,6 +317,9 @@ set_prop(vendor_init, zram_control_prop)
 get_prop(vendor_init, boot_status_prop)
 get_prop(vendor_init, exported3_system_prop)
 get_prop(vendor_init, ota_prop)
+starting_at_board_api(202504, `
+	get_prop(vendor_init, prefetch_boot_prop);
+')
 get_prop(vendor_init, power_debug_prop)
 get_prop(vendor_init, provisioned_prop)
 get_prop(vendor_init, retaildemo_prop)
