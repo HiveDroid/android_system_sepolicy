@@ -54,6 +54,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8f0ed31a_df5d6484",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3460192
+      },
+      "writtenOn": "2024-11-22T03:56:05Z",
+      "side": 1,
+      "message": "Done. \nMoved early_vms.xml in this topic:\nhttps://android-review.git.corp.google.com/q/topic:%22Generlaize+early_vms.xml+for+reusability%22",
+      "parentUuid": "1735ff46_d0b6b074",
+      "revId": "eaf0ebf7f71efee7dd655bd656fa49f094c7ed93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "bcad6f21_146a78de",
@@ -67,6 +85,30 @@
       "writtenOn": "2024-11-04T08:07:25Z",
       "side": 1,
       "message": "Could we also remove the line [1] if we add the declaration here?\n\n[1] https://cs.android.com/android/platform/superproject/main/+/main:device/google/cuttlefish/shared/sepolicy/system_ext/private/file_contexts;l\u003d4;drc\u003d13dab8199491f6993833bd3cd6e36639064cab1e",
+      "range": {
+        "startLine": 945,
+        "startChar": 0,
+        "endLine": 945,
+        "endChar": 63
+      },
+      "revId": "eaf0ebf7f71efee7dd655bd656fa49f094c7ed93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e584464d_69786f53",
+        "filename": "private/file_contexts",
+        "patchSetId": 1
+      },
+      "lineNbr": 945,
+      "author": {
+        "id": 3460192
+      },
+      "writtenOn": "2024-11-22T03:56:05Z",
+      "side": 1,
+      "message": "Done (on CL: https://android-review.git.corp.google.com/c/device/google/cuttlefish/+/3367703/3/shared/sepolicy/system_ext/private/file_contexts)",
+      "parentUuid": "bcad6f21_146a78de",
       "range": {
         "startLine": 945,
         "startChar": 0,

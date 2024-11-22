@@ -22,6 +22,30 @@
       },
       "revId": "f75e3f6cfa2fb9a297ffdc54f7ffd0e269685c0f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fb7845b4_3d5e960b",
+        "filename": "private/crosvm.te",
+        "patchSetId": 14
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 3460192
+      },
+      "writtenOn": "2024-11-22T03:56:05Z",
+      "side": 0,
+      "message": "Done.",
+      "parentUuid": "10cf8505_18c3c9cc",
+      "range": {
+        "startLine": 25,
+        "startChar": 18,
+        "endLine": 25,
+        "endChar": 45
+      },
+      "revId": "f75e3f6cfa2fb9a297ffdc54f7ffd0e269685c0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
