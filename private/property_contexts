@@ -1772,3 +1772,6 @@ ro.system_settings.service.backgound_install_control_enabled   u:object_r:system
 # Properties related to Trusty VMs
 trusty.security_vm.nonsecure_vm_ready u:object_r:trusty_security_vm_sys_prop:s0 exact bool
 trusty.security_vm.vm_cid u:object_r:trusty_security_vm_sys_prop:s0 exact int
+
+# Properties for mmd
+mmd.enabled_aconfig u:object_r:mmd_prop:s0 exact bool
