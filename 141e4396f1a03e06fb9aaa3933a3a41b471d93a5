@@ -117,6 +117,30 @@
       },
       "revId": "141e4396f1a03e06fb9aaa3933a3a41b471d93a5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0906f0f4_37803c72",
+        "filename": "private/hal_neverallows.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1837411
+      },
+      "writtenOn": "2024-11-22T02:36:37Z",
+      "side": 1,
+      "message": "Your understand is correct. The ThreadNetwork requires the special hardware support, only the Phone and TV support the Phone and TV devices. Other Android targets, such as Automotive, doesn\u0027t support ThreadNetwork. So that we can\u0027t not require them to support the `eth1`.",
+      "parentUuid": "fdbbe944_fe558f8c",
+      "range": {
+        "startLine": 18,
+        "startChar": 0,
+        "endLine": 23,
+        "endChar": 29
+      },
+      "revId": "141e4396f1a03e06fb9aaa3933a3a41b471d93a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
