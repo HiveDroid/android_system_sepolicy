@@ -75,6 +75,8 @@ allow virtualizationservice virtualizationservice_data_file:file create_file_per
 allow virtualizationservice adbd:fd use;
 allow virtualizationservice adbd:unix_stream_socket { read write };
 
+allow virtualizationservice virtualizationservice_data_file:sock_file getattr;
+
 # Allow to connnect to and run VirtMgr to start the service VM for remote attestation.
 virtualizationservice_use(virtualizationservice)
 

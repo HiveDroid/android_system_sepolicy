@@ -12,6 +12,18 @@ allow vmlauncher_app shell_data_file:file { read open write };
 virtualizationservice_use(vmlauncher_app)
 
 allow vmlauncher_app fsck_exec:file { r_file_perms execute execute_no_trans };
+allow vmlauncher_app crosvm:fd use;
+allow vmlauncher_app crosvm_tmpfs:file { map read write };
+
+allow vmlauncher_app crosvm_exec:file { execute execute_no_trans getattr map open read };
+allow vmlauncher_app virtualizationservice_data_file:dir search;
+allow vmlauncher_app virtualizationservice_data_file:dir { add_name write remove_name };
+allow vmlauncher_app virtualizationservice_data_file:sock_file { create write unlink };
+
+# Allow vmlauncher to mount fuse path in guest VM through virtiofs
+allow vmlauncher_app fuse:file create_file_perms;
+allow vmlauncher_app fuse:dir create_dir_perms;
+allow vmlauncher_app mnt_user_file:dir search;
 
 allow vmlauncher_app virtualizationservice_data_file:file { read relabelto open write unlink rename };
 allow vmlauncher_app privapp_data_file:file { relabelfrom };
