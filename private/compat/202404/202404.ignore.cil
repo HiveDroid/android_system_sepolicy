@@ -5,6 +5,7 @@
 (typeattribute new_objects)
 (typeattributeset new_objects
   ( new_objects
+    hal_authgraph_mgmt_service
     bluetooth_finder_prop
     profcollectd_etr_prop
     fstype_prop
