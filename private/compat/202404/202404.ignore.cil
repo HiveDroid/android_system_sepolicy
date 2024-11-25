@@ -15,6 +15,7 @@
     enable_16k_pages_prop
     forensic_service
     fstype_prop
+    hal_authgraph_mgmt_service
     hal_mediaquality_service
     hal_vm_capabilities_service
     intrusion_detection_service
