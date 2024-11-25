@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c584320a_f6ddaebe",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 16
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-11-25T06:47:32Z",
+      "side": 1,
+      "message": "Relaxing neverallow rules will break CTS, so you also want to patch `202404_general_sepolicy.conf` and then cherry-pick this change to `android15-tests-dev` once merged.\n\nPlease update corresponding neverallow rules in `202404_general_sepolicy.conf` by adding `-early_virtmgr` to the neverallow rules.\n\n* [Line 47993](https://cs.android.com/android/platform/superproject/main/+/main:system/sepolicy/prebuilts/api/202404/202404_general_sepolicy.conf;l\u003d47993;drc\u003d262fb0702c0a8b00c51e4328b9ccbd5d6e7d8c08)\n* [Line 80512](https://cs.android.com/android/platform/superproject/main/+/main:system/sepolicy/prebuilts/api/202404/202404_general_sepolicy.conf;l\u003d80512;drc\u003d262fb0702c0a8b00c51e4328b9ccbd5d6e7d8c08)\n* [Line 80517](https://cs.android.com/android/platform/superproject/main/+/main:system/sepolicy/prebuilts/api/202404/202404_general_sepolicy.conf;l\u003d80517;drc\u003d262fb0702c0a8b00c51e4328b9ccbd5d6e7d8c08)",
+      "revId": "6e4ca71947b9b5e092f71d4f870aecc28fe50485",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
