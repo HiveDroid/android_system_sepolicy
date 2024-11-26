@@ -332,6 +332,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "69c2fb72_dc904d2c",
+        "filename": "public/property.te",
+        "patchSetId": 5
+      },
+      "lineNbr": 180,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-11-26T05:13:40Z",
+      "side": 1,
+      "message": "I just saw aosp/3368783. So these properties are to start services, right? Then using `ro.` properties doesn\u0027t seem correct to me.\n\n* If it\u0027s accidentally set to `false`, there\u0027s no way to set it to `true` again.\n* We normally use `start {service_name}` to start services, rather than adding intermediate properties.\n\nIn this case, instead of `PRODUCT_VENDOR_PROPERTIES +\u003d ro.prefetech_boot.enabled\u003dtrue`, please consider granting `set_prop(vendor_init, ctl_prefetch_prop)` and using `start prefetech` directly in vendor\u0027s init scripts.",
+      "parentUuid": "2a50c2ae_6b1e3bfd",
+      "range": {
+        "startLine": 180,
+        "startChar": 0,
+        "endLine": 180,
+        "endChar": 49
+      },
+      "revId": "259f54917435a934b0fdac24f5f512aebdc71aaf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "33341d5f_2a648d88",
         "filename": "public/property.te",
         "patchSetId": 5
