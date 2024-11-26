@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b4f079e1_c72cd66d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-11-26T07:46:34Z",
+      "side": 1,
+      "message": "How do we know that none of the other XFRM perms are used? \n\nhttps://cs.android.com/android/kernel/superproject/+/common-android-mainline:common/security/selinux/nlmsgtab.c;l\u003d106?q\u003dXFRM_MSG_GETPOLICY\u0026start\u003d71\n\nOne upside to this being in 6.13 is that it\u0027ll receive a lot of soak time, and then bring up time on devices.",
+      "revId": "33aa78805aed2dd84598178818c54361ee5c9497",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
