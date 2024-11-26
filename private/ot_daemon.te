@@ -26,8 +26,8 @@ allow ot_daemon tun_device:chr_file {read write};
 # Allow OT daemon to read/write on the socket created by System Server
 allow ot_daemon system_server:rawip_socket rw_socket_perms_no_ioctl;
 
-# Allow OT daemon to read/write on the UDP sockets created by system server
-allow ot_daemon system_server:udp_socket rw_socket_perms;
+# Allow OT daemon to create socket and bind to the DNS server port 53
+allow ot_daemon self:global_capability_class_set { net_bind_service };
 
 hal_client_domain(ot_daemon, hal_threadnetwork)
 
