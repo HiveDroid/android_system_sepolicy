@@ -16,6 +16,23 @@
       "message": "j",
       "revId": "4b800fbc5c0454dcb020c11522a867577c97855c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f4bc9c61_44d3ca7d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2024-11-26T07:29:11Z",
+      "side": 1,
+      "message": "I don\u0027t think we should be allowing multiple system daemons to share port 53. The resulting design will be complex and racy because those daemons will need to coordinate with each other.\n\nAs previously discussed, it seems better to teach the MDNS code how to do service discovery on unicast as well.\n\nAdditionally: we are working on a replacement for dnsmasq (and for general on-device usage) which will allow us to fix these issues. That could be a solution as well.",
+      "revId": "4b800fbc5c0454dcb020c11522a867577c97855c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
