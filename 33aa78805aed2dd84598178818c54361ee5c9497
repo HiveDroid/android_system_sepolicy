@@ -16,6 +16,24 @@
       "message": "How do we know that none of the other XFRM perms are used? \n\nhttps://cs.android.com/android/kernel/superproject/+/common-android-mainline:common/security/selinux/nlmsgtab.c;l\u003d106?q\u003dXFRM_MSG_GETPOLICY\u0026start\u003d71\n\nOne upside to this being in 6.13 is that it\u0027ll receive a lot of soak time, and then bring up time on devices.",
       "revId": "33aa78805aed2dd84598178818c54361ee5c9497",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4140aa41_06085248",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2024-11-26T23:52:57Z",
+      "side": 1,
+      "message": "For dumpstate.te, there is an explicit [call](https://cs.android.com/android/platform/superproject/main/+/main:frameworks/native/cmds/dumpstate/dumpstate.cpp;l\u003d1957;drc\u003d5f9c7861f33b706634bc87019870c87c16bd2954) to `ip xfrm policy`. From my understanding, this is the only place that requires such a permission (the access to `/proc/net/xfrm_stat` is not protected for instance). \n\nBut yes, as you mentioned, a lot of soak time will help to know if this is an issue. Also we have a CTS test that checks that no denials are triggered for dumpstate (testNoBugreportDenials), so this will also be a good indicator if a rule is missing.",
+      "parentUuid": "b4f079e1_c72cd66d",
+      "revId": "33aa78805aed2dd84598178818c54361ee5c9497",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
