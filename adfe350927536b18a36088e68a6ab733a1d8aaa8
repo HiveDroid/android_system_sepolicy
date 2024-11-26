@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e6f54403_3b1ef0e4",
+        "filename": "private/net.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-11-26T07:38:00Z",
+      "side": 1,
+      "message": "I\u0027d really like to get out of this state where we\u0027re denylisting domains like this, when we really should be allowlisting permissions.\n\nGiven that this change occurs at a kernel version and thus avoids the risk of breaking existing devices, I wonder if this is a perfect opportunity to move to an allow list for future devices?",
+      "range": {
+        "startLine": 21,
+        "startChar": 0,
+        "endLine": 28,
+        "endChar": 79
+      },
+      "revId": "adfe350927536b18a36088e68a6ab733a1d8aaa8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
