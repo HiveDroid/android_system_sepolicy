@@ -1,0 +1,188 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "93c863f0_76ec40d6",
+        "filename": "private/prefetch.te",
+        "patchSetId": 5
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-11-26T01:00:39Z",
+      "side": 1,
+      "message": "remove",
+      "range": {
+        "startLine": 16,
+        "startChar": 0,
+        "endLine": 16,
+        "endChar": 31
+      },
+      "revId": "259f54917435a934b0fdac24f5f512aebdc71aaf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b366e93d_620f4f05",
+        "filename": "private/prefetch.te",
+        "patchSetId": 5
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-11-26T01:00:39Z",
+      "side": 1,
+      "message": "remove",
+      "range": {
+        "startLine": 19,
+        "startChar": 0,
+        "endLine": 19,
+        "endChar": 42
+      },
+      "revId": "259f54917435a934b0fdac24f5f512aebdc71aaf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "82512f6c_db36e20e",
+        "filename": "private/property_contexts",
+        "patchSetId": 5
+      },
+      "lineNbr": 364,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-11-26T01:00:39Z",
+      "side": 1,
+      "message": "remove",
+      "range": {
+        "startLine": 364,
+        "startChar": 0,
+        "endLine": 364,
+        "endChar": 31
+      },
+      "revId": "259f54917435a934b0fdac24f5f512aebdc71aaf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7d2e77d5_95f38044",
+        "filename": "private/property_contexts",
+        "patchSetId": 5
+      },
+      "lineNbr": 374,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-11-26T01:00:39Z",
+      "side": 1,
+      "message": "Given that it\u0027s intention is to send start/stop signals at runtime, I don\u0027t think we need `ro.` prefix.",
+      "range": {
+        "startLine": 373,
+        "startChar": 0,
+        "endLine": 374,
+        "endChar": 70
+      },
+      "revId": "259f54917435a934b0fdac24f5f512aebdc71aaf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d8106900_0b8b2a07",
+        "filename": "private/vendor_init.te",
+        "patchSetId": 5
+      },
+      "lineNbr": 295,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-11-26T01:00:39Z",
+      "side": 1,
+      "message": "remove",
+      "range": {
+        "startLine": 295,
+        "startChar": 0,
+        "endLine": 295,
+        "endChar": 31
+      },
+      "revId": "259f54917435a934b0fdac24f5f512aebdc71aaf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "80a42ced_97de8184",
+        "filename": "private/vendor_init.te",
+        "patchSetId": 5
+      },
+      "lineNbr": 322,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-11-26T01:00:39Z",
+      "side": 1,
+      "message": "`set_prop` includes `get_prop` so remove",
+      "range": {
+        "startLine": 320,
+        "startChar": 0,
+        "endLine": 322,
+        "endChar": 2
+      },
+      "revId": "259f54917435a934b0fdac24f5f512aebdc71aaf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2f332253_4484ef6d",
+        "filename": "public/property.te",
+        "patchSetId": 5
+      },
+      "lineNbr": 180,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-11-26T01:00:39Z",
+      "side": 1,
+      "message": "It was `system_internal_prop` and only `init` could write this property. It means that originally `/system`, `/system_ext`, or `/product` are setting these properties, probably with `build.prop`.\n\nIf vendors also set these properties with `/vendor/build.prop`, both will conflict. How are you going to manage this?",
+      "range": {
+        "startLine": 180,
+        "startChar": 0,
+        "endLine": 180,
+        "endChar": 49
+      },
+      "revId": "259f54917435a934b0fdac24f5f512aebdc71aaf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "33341d5f_2a648d88",
+        "filename": "public/property.te",
+        "patchSetId": 5
+      },
+      "lineNbr": 181,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-11-26T01:00:39Z",
+      "side": 1,
+      "message": "If `vendor_init` is the only domain required, you can move this to `private/property.te` and remove `starting_at_board_api` guard.\n\nExposing types to `system/sepolicy/public` is required when vendors need to **customize their SEPolicy**. This is not the case.",
+      "range": {
+        "startLine": 179,
+        "startChar": 0,
+        "endLine": 181,
+        "endChar": 2
+      },
+      "revId": "259f54917435a934b0fdac24f5f512aebdc71aaf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
