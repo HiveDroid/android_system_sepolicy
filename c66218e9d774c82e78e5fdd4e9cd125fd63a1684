@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f2f8ba30_d0591b0c",
+        "filename": "private/bpfloader.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-11-26T18:52:06Z",
+      "side": 1,
+      "message": "absolute nittiest of nits, but these were previously in alphabetical order - here and below.",
+      "range": {
+        "startLine": 9,
+        "startChar": 82,
+        "endLine": 9,
+        "endChar": 91
+      },
+      "revId": "c66218e9d774c82e78e5fdd4e9cd125fd63a1684",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
