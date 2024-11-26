@@ -356,6 +356,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "5eddcb9c_2c7c16ec",
+        "filename": "public/property.te",
+        "patchSetId": 5
+      },
+      "lineNbr": 180,
+      "author": {
+        "id": 1724998
+      },
+      "writtenOn": "2024-11-26T05:25:30Z",
+      "side": 1,
+      "message": "No. They are not about starting the service. These properites are tunables allowing vendor to configure and enable the feature.\n\nThe starting of services is done by: \n\nprefetch_boot.record u:object_r:prefetch_service_prop:s0 exact bool\nprefetch_boot.replay u:object_r:prefetch_service_prop:s0 exact bool\n\nand these are \"set\" only by prefetch process. Prefetch process will start/stop the service based \n\nThe tunables property are decided by Vendor/OEMs and hence they should be ro.* property - Those have to be set by PRODUCT_VENDOR_PROPERITES\n\nro.prefetch_boot.enabled - Enable the feature\nro.prefetch_boot.trace_buffer_size_kib - Size of the buffer\nro.prefetch_boot.duration_s - Duration of prefetch\nro.prefetch_boot.io_depth - Required io_depth\nro.prefetch_boot.max_fds - Max fds\n\nThese are OEM device specific.\n\nSo, the use case would be:\n\n1: Enable the feature and set any other required tunable\n\nPRODUCT_VENDOR_PROPERTIES +\u003d \\\n       ro.prefetch_boot.enabled\u003dtrue\n\nStop the recording as required by vendor\u0027s .rc: \n\n2: on property:sys.boot_completed\u003d1 \u0026\u0026 property:ro.prefetch_boot.enabled\u003dtrue\n    setprop prefetch_boot.record_stop 1\n    \nThe control flow of the prefetch.rc is here:\n\nhttps://source.corp.google.com/h/googleplex-android/platform/superproject/main/+/main:system/core/init/libprefetch/prefetch/prefetch.rc\n\nPlease let me know if you have questions or something is off.",
+      "parentUuid": "69c2fb72_dc904d2c",
+      "range": {
+        "startLine": 180,
+        "startChar": 0,
+        "endLine": 180,
+        "endChar": 49
+      },
+      "revId": "259f54917435a934b0fdac24f5f512aebdc71aaf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "33341d5f_2a648d88",
         "filename": "public/property.te",
         "patchSetId": 5
