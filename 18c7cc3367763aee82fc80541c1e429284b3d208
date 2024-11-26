@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7c9923b4_bcccb74a",
+        "filename": "public/nlmsg_macros",
+        "patchSetId": 2
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-11-26T07:52:41Z",
+      "side": 1,
+      "message": "I\u0027d be very interested in cutting this list down. Not sure how yet since there\u0027s an app-compat risk :/",
+      "range": {
+        "startLine": 10,
+        "startChar": 8,
+        "endLine": 10,
+        "endChar": 34
+      },
+      "revId": "18c7cc3367763aee82fc80541c1e429284b3d208",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
