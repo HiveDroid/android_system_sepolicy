@@ -16,6 +16,75 @@
       "message": "Thank you Akilesh. This looks good to me. Jeff, please take a look.",
       "revId": "12bc421c5df85cc3d50da11974ecafc4a55283b8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bb459a89_e147e827",
+        "filename": "private/virtualizationservice.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-11-26T08:02:18Z",
+      "side": 1,
+      "message": "Nit: Include in line 70?",
+      "range": {
+        "startLine": 78,
+        "startChar": 0,
+        "endLine": 78,
+        "endChar": 78
+      },
+      "revId": "12bc421c5df85cc3d50da11974ecafc4a55283b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "59483f76_bccc3d61",
+        "filename": "private/vmlauncher_app.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-11-26T08:02:18Z",
+      "side": 1,
+      "message": "This sharing of a data area between these two seems unnecessary, and potentially error prone. I wonder if it would be better to make a separate data dir for this socket sharing.\n\nI think it would be even better to put this socket in /dev/sockets/, allow init to manage it, and grant access there.",
+      "range": {
+        "startLine": 19,
+        "startChar": 0,
+        "endLine": 21,
+        "endChar": 87
+      },
+      "revId": "12bc421c5df85cc3d50da11974ecafc4a55283b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5bb3d03c_3b262d25",
+        "filename": "private/vmlauncher_app.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-11-26T08:02:18Z",
+      "side": 1,
+      "message": "Can you explain what\u0027s happening here? It\u0027s mounting this where? It makes me wonder if something else shouldn\u0027t be doing this on vmlauncher_app\u0027s behalf. It just seems like a very privileged thing to be granting to this app.",
+      "range": {
+        "startLine": 23,
+        "startChar": 0,
+        "endLine": 23,
+        "endChar": 66
+      },
+      "revId": "12bc421c5df85cc3d50da11974ecafc4a55283b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
