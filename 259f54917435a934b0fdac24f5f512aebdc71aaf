@@ -378,6 +378,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5aa732ee_3ced06b9",
+        "filename": "public/property.te",
+        "patchSetId": 5
+      },
+      "lineNbr": 180,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-11-26T05:26:36Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "5eddcb9c_2c7c16ec",
+      "range": {
+        "startLine": 180,
+        "startChar": 0,
+        "endLine": 180,
+        "endChar": 49
+      },
+      "revId": "259f54917435a934b0fdac24f5f512aebdc71aaf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "33341d5f_2a648d88",
