@@ -22,6 +22,30 @@
       },
       "revId": "24dcdf4c2dfb9966590c19d1e566e52ffe9e2542",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4b91c86c_b7641ebb",
+        "filename": "public/nlmsg_macros",
+        "patchSetId": 3
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2024-11-27T09:36:06Z",
+      "side": 1,
+      "message": "I think this is something to try but I\u0027d rather not in this change (I\u0027m trying to get as close as possible to the current policy here, to make sure we don\u0027t have to revert these changes).\n\nLet\u0027s have a bug to discuss the entries here, audit them and potentially remove them?",
+      "parentUuid": "a46ea55c_404fa733",
+      "range": {
+        "startLine": 10,
+        "startChar": 8,
+        "endLine": 10,
+        "endChar": 34
+      },
+      "revId": "24dcdf4c2dfb9966590c19d1e566e52ffe9e2542",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
