@@ -262,6 +262,30 @@
       },
       "revId": "e05b15f90d93f10505a3cb4f4d5187ae7dfa43b9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "34391ca9_84dc9f27",
+        "filename": "private/vmlauncher_app.te",
+        "patchSetId": 4
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-11-27T15:14:05Z",
+      "side": 1,
+      "message": "That sgtm. Note that I\u0027m not opposed to you coming up with a way to do #2 or #3 as long as you can avoid exposing the existence of (1) an app being installed or (2) running.\n\nI just suspect that that will be more work than going with #1.",
+      "parentUuid": "ebfbe78e_ba13487e",
+      "range": {
+        "startLine": 18,
+        "startChar": 0,
+        "endLine": 19,
+        "endChar": 81
+      },
+      "revId": "e05b15f90d93f10505a3cb4f4d5187ae7dfa43b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
