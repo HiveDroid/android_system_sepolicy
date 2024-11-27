@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "df3717c3_884a6a09",
+        "filename": "private/vmlauncher_app.te",
+        "patchSetId": 4
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-11-27T08:44:44Z",
+      "side": 1,
+      "message": "Typically these sockets are created by an init in an init.rc file. Why not do that here? I would much prefer that over giving vmlauncher_app the ability to make changes in /dev.",
+      "range": {
+        "startLine": 18,
+        "startChar": 0,
+        "endLine": 19,
+        "endChar": 81
+      },
+      "revId": "e05b15f90d93f10505a3cb4f4d5187ae7dfa43b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
