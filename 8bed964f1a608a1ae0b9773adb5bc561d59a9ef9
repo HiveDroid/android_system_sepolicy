@@ -70,6 +70,24 @@
       "parentUuid": "2133987a_8f5e6ae3",
       "revId": "8bed964f1a608a1ae0b9773adb5bc561d59a9ef9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "19072b4e_b054accc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1141048
+      },
+      "writtenOn": "2024-11-27T01:31:59Z",
+      "side": 1,
+      "message": "Thank you for the feedback, I pushed a new patch set. I don\u0027t think vendors need to modify this particular SE Policy.",
+      "parentUuid": "69acb74d_58a86f03",
+      "revId": "8bed964f1a608a1ae0b9773adb5bc561d59a9ef9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
