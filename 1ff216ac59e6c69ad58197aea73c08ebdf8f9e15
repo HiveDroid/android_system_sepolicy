@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5d022a6a_3152fabe",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-11-27T08:52:34Z",
+      "side": 1,
+      "message": "I also wonder if this is overly permissive? Not blocking for this change, but worth discussing.",
+      "revId": "1ff216ac59e6c69ad58197aea73c08ebdf8f9e15",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
