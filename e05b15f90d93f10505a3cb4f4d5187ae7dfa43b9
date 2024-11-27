@@ -190,6 +190,30 @@
       },
       "revId": "e05b15f90d93f10505a3cb4f4d5187ae7dfa43b9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "89917c58_b26aec8c",
+        "filename": "private/vmlauncher_app.te",
+        "patchSetId": 4
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-11-27T14:32:22Z",
+      "side": 1,
+      "message": "\u003e Good point. But the scope of exposure is very limited. Only the apps using this directory will be potentially revealed.\n\nIf the goal is to ramp up VM usage, then we have to consider these things such that they scale without causing problems\n\n\u003e In addition, we already have APIs like [1]\n\nThat\u0027s no longer how that API works. Unfortunately, the documentation is rather misleading (sorry about that). See https://developer.android.com/about/versions/11/privacy/package-visibility",
+      "parentUuid": "0b46352b_445024b8",
+      "range": {
+        "startLine": 18,
+        "startChar": 0,
+        "endLine": 19,
+        "endChar": 81
+      },
+      "revId": "e05b15f90d93f10505a3cb4f4d5187ae7dfa43b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
