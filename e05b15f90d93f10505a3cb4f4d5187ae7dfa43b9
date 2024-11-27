@@ -238,6 +238,30 @@
       },
       "revId": "e05b15f90d93f10505a3cb4f4d5187ae7dfa43b9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ebfbe78e_ba13487e",
+        "filename": "private/vmlauncher_app.te",
+        "patchSetId": 4
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-11-27T15:09:34Z",
+      "side": 1,
+      "message": "Thank you all. Just to make sure we are on the same page. (there already have been several rounds for this :))\n\nWe take #1.\n\n1. app spawns crosvm(virtiofs).\n2. crosvm(virtiofs) creates a socket in the app local directory. it then listens on the socket.\n3. app connects to the socket and gets an FD.\n4. app puts that FD into a parcelable and passes it over to virtmgr\n5. virtmgr spawns crosvm(vmm). the FD is inherited to crosvm(vmm). virtmgr passes the FD number as an argument. (--socket-fd\u003d11 for example)\n6. crosvm(vmm) uses FD and talks to crovm(virtiofs).\n\nAlternatively, steps 2 and 3 can be done with a socket pair, but this depends on whether crosvm(virtiofs) can accept an FD of an already connected socket.",
+      "parentUuid": "f6339b8a_64585a07",
+      "range": {
+        "startLine": 18,
+        "startChar": 0,
+        "endLine": 19,
+        "endChar": 81
+      },
+      "revId": "e05b15f90d93f10505a3cb4f4d5187ae7dfa43b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
