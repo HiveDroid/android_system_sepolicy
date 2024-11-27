@@ -166,6 +166,30 @@
       },
       "revId": "e05b15f90d93f10505a3cb4f4d5187ae7dfa43b9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ba0d3748_5f03d83a",
+        "filename": "private/vmlauncher_app.te",
+        "patchSetId": 4
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1724998
+      },
+      "writtenOn": "2024-11-27T14:25:56Z",
+      "side": 1,
+      "message": "We would probably need this as well:\n\n`allow crosvm privapp_data_file:dir search;`\n\nIs this really ok ? crosvm allowed to traverse the internal storage directory.",
+      "parentUuid": "5f51412a_f0bc68b4",
+      "range": {
+        "startLine": 18,
+        "startChar": 0,
+        "endLine": 19,
+        "endChar": 81
+      },
+      "revId": "e05b15f90d93f10505a3cb4f4d5187ae7dfa43b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
