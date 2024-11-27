@@ -70,6 +70,30 @@
       },
       "revId": "e05b15f90d93f10505a3cb4f4d5187ae7dfa43b9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b82d1d06_6247e841",
+        "filename": "private/vmlauncher_app.te",
+        "patchSetId": 4
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1724998
+      },
+      "writtenOn": "2024-11-27T14:22:10Z",
+      "side": 1,
+      "message": "#1 would probably break neverallow policy in domain.te.\n\n#1 would mean crosvm (vmm) running in crosvm domain accessing apps internal storage. We are going back to square one here as all of this is being done to avoid this isn\u0027t it.\n\nSockets are removed when app is killed or destroyed. Specifically when one end of the socket is terminated, sockets are removed.\n\n#2 and #3 both are safe because it is primarily restricted only to the app process or the children of apps with the same UID.",
+      "parentUuid": "47fd83dd_d61af75c",
+      "range": {
+        "startLine": 18,
+        "startChar": 0,
+        "endLine": 19,
+        "endChar": 81
+      },
+      "revId": "e05b15f90d93f10505a3cb4f4d5187ae7dfa43b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
