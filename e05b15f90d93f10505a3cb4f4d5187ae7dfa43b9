@@ -118,6 +118,30 @@
       },
       "revId": "e05b15f90d93f10505a3cb4f4d5187ae7dfa43b9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1195918f_a4c71d7d",
+        "filename": "private/vmlauncher_app.te",
+        "patchSetId": 4
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-11-27T14:23:23Z",
+      "side": 1,
+      "message": "I think your questions are about #2. \n\n\u003e What cleans them up when an app is uninstalled?\n\nAVF, specifically a system service called virtualizationservice, is responsible for that. When a VM is destroyed (either gracefully, or forcibly by an event like the uninstallation of the app), the \u003cvm_name\u003e directory is deleted.\n\n\u003e How do you prevent sockets from revealing what apps are installed and running?\n\nGood point. But the scope of exposure is very limited. Only the apps using this directory will be potentially revealed. In addition, we already have APIs like [1]\n\n[1] https://developer.android.com/reference/android/content/pm/PackageManager#getInstalledApplications(int)",
+      "parentUuid": "47fd83dd_d61af75c",
+      "range": {
+        "startLine": 18,
+        "startChar": 0,
+        "endLine": 19,
+        "endChar": 81
+      },
+      "revId": "e05b15f90d93f10505a3cb4f4d5187ae7dfa43b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
