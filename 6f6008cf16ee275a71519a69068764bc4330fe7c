@@ -122,6 +122,52 @@
       },
       "revId": "6f6008cf16ee275a71519a69068764bc4330fe7c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "78ff182f_36c1f73a",
+        "filename": "private/service_contexts",
+        "patchSetId": 1
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-11-27T01:17:01Z",
+      "side": 1,
+      "message": "remove this",
+      "range": {
+        "startLine": 6,
+        "startChar": 0,
+        "endLine": 6,
+        "endChar": 31
+      },
+      "revId": "6f6008cf16ee275a71519a69068764bc4330fe7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fe173ba1_96a2229a",
+        "filename": "public/service.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 156,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-11-27T01:17:01Z",
+      "side": 1,
+      "message": "Please do either one.\n\n1) If you want vendors to customize SEPolicy with `fwk_devicestate_service`, please add this to `private/service.te`.\n\n```\nuntil_board_api(202504, `\n    type fwk_devicestate_service, system_server_service, service_manager_type;\n\u0027)\n```\n\n2) Otherwise, remove `starting_at_board_api` guard and move `type fwk_devicestate_service, system_server_service, service_manager_type;` to `private/service.te`",
+      "range": {
+        "startLine": 154,
+        "startChar": 0,
+        "endLine": 156,
+        "endChar": 2
+      },
+      "revId": "6f6008cf16ee275a71519a69068764bc4330fe7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
