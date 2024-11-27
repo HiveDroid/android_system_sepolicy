@@ -34,6 +34,24 @@
       "parentUuid": "a01484aa_2471aae9",
       "revId": "8bed964f1a608a1ae0b9773adb5bc561d59a9ef9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2133987a_8f5e6ae3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-11-27T01:19:07Z",
+      "side": 1,
+      "message": "Please see email \"Avoiding SELinux denial messages in next builds when introducing a new service\"",
+      "parentUuid": "0254e145_ae5b866a",
+      "revId": "8bed964f1a608a1ae0b9773adb5bc561d59a9ef9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
