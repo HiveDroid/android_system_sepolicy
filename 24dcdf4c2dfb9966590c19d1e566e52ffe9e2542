@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a46ea55c_404fa733",
+        "filename": "public/nlmsg_macros",
+        "patchSetId": 3
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-11-27T09:08:01Z",
+      "side": 1,
+      "message": "@brambonne@google.com, thoughts on if we should be trying to cut down on this list?",
+      "range": {
+        "startLine": 10,
+        "startChar": 8,
+        "endLine": 10,
+        "endChar": 34
+      },
+      "revId": "24dcdf4c2dfb9966590c19d1e566e52ffe9e2542",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
