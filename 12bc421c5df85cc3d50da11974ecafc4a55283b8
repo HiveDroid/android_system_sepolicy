@@ -64,6 +64,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "bc292cea_b57168f2",
+        "filename": "private/vmlauncher_app.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1724998
+      },
+      "writtenOn": "2024-11-27T01:02:33Z",
+      "side": 1,
+      "message": "Thanks for the review.\n\nI moved this to /dev/sockets/vmterminal wherein this is now safely shared and has its dedicated labelled directory.",
+      "parentUuid": "59483f76_bccc3d61",
+      "range": {
+        "startLine": 19,
+        "startChar": 0,
+        "endLine": 21,
+        "endChar": 87
+      },
+      "revId": "12bc421c5df85cc3d50da11974ecafc4a55283b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5bb3d03c_3b262d25",
@@ -77,6 +101,30 @@
       "writtenOn": "2024-11-26T08:02:18Z",
       "side": 1,
       "message": "Can you explain what\u0027s happening here? It\u0027s mounting this where? It makes me wonder if something else shouldn\u0027t be doing this on vmlauncher_app\u0027s behalf. It just seems like a very privileged thing to be granting to this app.",
+      "range": {
+        "startLine": 23,
+        "startChar": 0,
+        "endLine": 23,
+        "endChar": 66
+      },
+      "revId": "12bc421c5df85cc3d50da11974ecafc4a55283b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b3434d4c_6c487de8",
+        "filename": "private/vmlauncher_app.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1724998
+      },
+      "writtenOn": "2024-11-27T01:02:33Z",
+      "side": 1,
+      "message": "This isn\u0027t required. I have removed it. App can access internal storage. sorry for the noise.",
+      "parentUuid": "5bb3d03c_3b262d25",
       "range": {
         "startLine": 23,
         "startChar": 0,
