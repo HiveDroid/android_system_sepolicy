@@ -46,6 +46,30 @@
       },
       "revId": "e05b15f90d93f10505a3cb4f4d5187ae7dfa43b9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "47fd83dd_d61af75c",
+        "filename": "private/vmlauncher_app.te",
+        "patchSetId": 4
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-11-27T14:09:57Z",
+      "side": 1,
+      "message": "Thanks for that additional context. That definitely changes my advice.\n\n\u003e  It\u0027s against our (future) goal of opening this to many - potentially 3p - apps.\n\nIn that case, #1 seems to be the best fit to me. Otherwise how do you manage per-vm sockets? What cleans them up when an app is uninstalled? How do you prevent sockets from revealing what apps are installed and running?",
+      "parentUuid": "22e0ae52_ba7fe7af",
+      "range": {
+        "startLine": 18,
+        "startChar": 0,
+        "endLine": 19,
+        "endChar": 81
+      },
+      "revId": "e05b15f90d93f10505a3cb4f4d5187ae7dfa43b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
