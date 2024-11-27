@@ -46,6 +46,30 @@
       },
       "revId": "adfe350927536b18a36088e68a6ab733a1d8aaa8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bc6d09ab_7d49c647",
+        "filename": "private/net.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1363994
+      },
+      "writtenOn": "2024-11-27T08:56:30Z",
+      "side": 1,
+      "message": "Not sure if this is helpful, but https://android-review.git.corp.google.com/q/topic:%22netlink-route-default-deny%22 might have some information on potentially impacted domains (notably, I see bluetooth in there).",
+      "parentUuid": "3633effb_e7390bea",
+      "range": {
+        "startLine": 21,
+        "startChar": 0,
+        "endLine": 28,
+        "endChar": 79
+      },
+      "revId": "adfe350927536b18a36088e68a6ab733a1d8aaa8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
