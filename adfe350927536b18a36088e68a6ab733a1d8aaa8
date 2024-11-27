@@ -22,6 +22,30 @@
       },
       "revId": "adfe350927536b18a36088e68a6ab733a1d8aaa8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3633effb_e7390bea",
+        "filename": "private/net.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2024-11-27T02:13:50Z",
+      "side": 1,
+      "message": "LGTM. I removed the allowxperm rule.\n\nThe only domain that could potentially be an issue is `platform_app` as this domain has been used for everything. Having said that, it could be a good reason to move the offending apps to their own domains.",
+      "parentUuid": "e6f54403_3b1ef0e4",
+      "range": {
+        "startLine": 21,
+        "startChar": 0,
+        "endLine": 28,
+        "endChar": 79
+      },
+      "revId": "adfe350927536b18a36088e68a6ab733a1d8aaa8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
