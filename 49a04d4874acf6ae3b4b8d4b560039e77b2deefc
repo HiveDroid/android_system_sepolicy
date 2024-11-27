@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d470af45_b872d603",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-11-27T16:01:36Z",
+      "side": 1,
+      "message": "Thanks Dennis! The cleanup is greatly appreciated!",
+      "revId": "49a04d4874acf6ae3b4b8d4b560039e77b2deefc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
