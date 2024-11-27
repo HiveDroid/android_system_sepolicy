@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0a7c8782_d3e6f031",
+        "filename": "private/mmd.te",
+        "patchSetId": 4
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-11-27T14:34:36Z",
+      "side": 1,
+      "message": "I\u0027m a bit surprised to see this is needed for mkswap?",
+      "range": {
+        "startLine": 23,
+        "startChar": 0,
+        "endLine": 23,
+        "endChar": 40
+      },
+      "revId": "b98a00a3b1aeaf1e16527c41b67e7e909872e56e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
