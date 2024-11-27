@@ -22,6 +22,30 @@
       },
       "revId": "e05b15f90d93f10505a3cb4f4d5187ae7dfa43b9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "22e0ae52_ba7fe7af",
+        "filename": "private/vmlauncher_app.te",
+        "patchSetId": 4
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-11-27T13:33:48Z",
+      "side": 1,
+      "message": "I am against of creating the sockets by init in priori. It\u0027s against our (future) goal of opening this to many - potentially 3p - apps.\n\nActually, I should have chimed in when you asked to move the sockets to /dev/sockets. These sockets are used for the communication between the two crosvm processes (both of which are children of the app process). One crosvm instance is running in the app domain (as you suggested before) and this creates the socket. The other crosvm instance runs in the crosvm domain and this connects to the socket.\n\nSo, where should we create the sockets? Three options:\n\n1. app local directory (/data/data/\u003cappname\u003e/...)\n2. vm-specific directory (/data/misc/virtualization/\u003cvm_name\u003e/...)\n3. a completely new directory. (ex: /data/socket/...)\n\nAkilesh\u0027s original change was #2 and what you suggested (and this patchset) is #3. Then what about #1? \n\nFor #1, we will need to have a rule like `allow crovm privapp_data_file:sock_file { read write getattr }` Does this look better to you?\n\nMy personal preference is #2 because it has the most limited scope.",
+      "parentUuid": "df3717c3_884a6a09",
+      "range": {
+        "startLine": 18,
+        "startChar": 0,
+        "endLine": 19,
+        "endChar": 81
+      },
+      "revId": "e05b15f90d93f10505a3cb4f4d5187ae7dfa43b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
