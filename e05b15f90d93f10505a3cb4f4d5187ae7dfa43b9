@@ -94,6 +94,30 @@
       },
       "revId": "e05b15f90d93f10505a3cb4f4d5187ae7dfa43b9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5f51412a_f0bc68b4",
+        "filename": "private/vmlauncher_app.te",
+        "patchSetId": 4
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-11-27T14:22:37Z",
+      "side": 1,
+      "message": "Oops, missed one of your questions...\n\n`allow crosvm privapp_data_file:sock_file { read write getattr };`\n\nYeah, I think we could even expand that to: \n\n`allow crosvm { app_data_file privapp_data_file }:sock_file { read write getattr };`\n\nThis is reasonable because crosvm can only have access to this socket because the app is passing it.",
+      "parentUuid": "47fd83dd_d61af75c",
+      "range": {
+        "startLine": 18,
+        "startChar": 0,
+        "endLine": 19,
+        "endChar": 81
+      },
+      "revId": "e05b15f90d93f10505a3cb4f4d5187ae7dfa43b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
