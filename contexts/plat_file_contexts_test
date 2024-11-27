@@ -230,6 +230,7 @@
 /dev/socket/traced_producer                                       traced_producer_socket
 /dev/socket/heapprofd                                             heapprofd_socket
 /dev/socket/uncrypt                                               uncrypt_socket
+/dev/socket/vmterminal/                                           vmterminal_socket
 /dev/socket/wpa_eth0                                              wpa_socket
 /dev/socket/wpa_eth9                                              wpa_socket
 /dev/socket/wpa_wlan0                                             wpa_socket
