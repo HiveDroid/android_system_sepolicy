@@ -52,6 +52,24 @@
       "parentUuid": "0254e145_ae5b866a",
       "revId": "8bed964f1a608a1ae0b9773adb5bc561d59a9ef9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "69acb74d_58a86f03",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-11-27T01:23:38Z",
+      "side": 1,
+      "message": "I haven\u0027t seen the denial messages but I guess it\u0027s because aosp/3348954 didn\u0027t add `until_board_api(...)` in `private/service.te` so the service is missing in `next` builds.\n\nCan you please follow my suggestion on the change?",
+      "parentUuid": "2133987a_8f5e6ae3",
+      "revId": "8bed964f1a608a1ae0b9773adb5bc561d59a9ef9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
