@@ -22,6 +22,30 @@
       },
       "revId": "b98a00a3b1aeaf1e16527c41b67e7e909872e56e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "42c9706b_a7641061",
+        "filename": "private/mmd.te",
+        "patchSetId": 4
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1943561
+      },
+      "writtenOn": "2024-11-28T03:31:03Z",
+      "side": 1,
+      "message": "Turned out that we don\u0027t need this rule. This was needed for `logwrap_fork_execvp` that the C++ version of mmd uses. Thanks for the catch!",
+      "parentUuid": "0a7c8782_d3e6f031",
+      "range": {
+        "startLine": 23,
+        "startChar": 0,
+        "endLine": 23,
+        "endChar": 40
+      },
+      "revId": "b98a00a3b1aeaf1e16527c41b67e7e909872e56e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
