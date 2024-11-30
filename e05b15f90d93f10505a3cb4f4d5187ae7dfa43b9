@@ -310,6 +310,30 @@
       },
       "revId": "e05b15f90d93f10505a3cb4f4d5187ae7dfa43b9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fb8ee62a_40a63f82",
+        "filename": "private/vmlauncher_app.te",
+        "patchSetId": 4
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1724998
+      },
+      "writtenOn": "2024-11-30T16:43:30Z",
+      "side": 1,
+      "message": "As discussed, #1 is implemented. Thanks.",
+      "parentUuid": "090bd8d4_da5cbe60",
+      "range": {
+        "startLine": 18,
+        "startChar": 0,
+        "endLine": 19,
+        "endChar": 81
+      },
+      "revId": "e05b15f90d93f10505a3cb4f4d5187ae7dfa43b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
