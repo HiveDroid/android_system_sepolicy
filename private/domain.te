@@ -2271,3 +2271,9 @@ neverallow { domain -init -vendor_init -ueventd } sysfs_pgsize_migration:file no
 
 # We need to be able to rely on vsock labels, so disallow changing them.
 neverallow domain *:vsock_socket { relabelfrom relabelto };
+
+# ioctls are not implemented for netlink sockets. Prevent adding rules for them,
+# which could trigger a BUG on older kernels. If this assertion breaks your
+# build, please review your policy and remove any rule which grants such access
+# (e.g., allowxperm my_domain self:netlink_route_socket ioctl { SIOCG... }).
+neverallow domain *:netlink_socket_class_set ioctl;
