@@ -16,6 +16,29 @@
       "message": "Steven, could you please review as an owner.",
       "revId": "4c90381b2e4145becb379175af3bbf2bc1092c9d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "138ab45e_53951b71",
+        "filename": "private/property_contexts",
+        "patchSetId": 5
+      },
+      "lineNbr": 474,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-12-02T23:37:43Z",
+      "side": 1,
+      "message": "hey - if this is not set, can you put in a default that zero\u0027s it out in a prop file or early during boot?",
+      "range": {
+        "startLine": 474,
+        "startChar": 0,
+        "endLine": 474,
+        "endChar": 95
+      },
+      "revId": "4c90381b2e4145becb379175af3bbf2bc1092c9d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
