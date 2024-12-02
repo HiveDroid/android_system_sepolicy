@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "89e12712_cd508ee2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-12-02T00:19:16Z",
+      "side": 1,
+      "message": "looks good to me. thanks!!",
+      "revId": "f17af6e907743c1f7f6df26db5bfe80e6e1db96c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a9403d77_34ec82be",
+        "filename": "private/vmlauncher_app.te",
+        "patchSetId": 6
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-12-02T00:19:16Z",
+      "side": 1,
+      "message": "nit: could be `rx_file_perms`",
+      "range": {
+        "startLine": 17,
+        "startChar": 38,
+        "endLine": 17,
+        "endChar": 88
+      },
+      "revId": "f17af6e907743c1f7f6df26db5bfe80e6e1db96c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
