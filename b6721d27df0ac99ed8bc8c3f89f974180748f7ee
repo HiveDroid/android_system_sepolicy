@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3121ecfe_e616ac51",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2024-12-02T00:34:52Z",
+      "side": 1,
+      "message": "Tracked at b/381754752. A fix is available at aosp/3385919.",
+      "revId": "b6721d27df0ac99ed8bc8c3f89f974180748f7ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
