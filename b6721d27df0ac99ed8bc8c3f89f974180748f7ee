@@ -16,6 +16,24 @@
       "message": "Tracked at b/381754752. A fix is available at aosp/3385919.",
       "revId": "b6721d27df0ac99ed8bc8c3f89f974180748f7ee",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f38cbd4d_20dff5ca",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1046320
+      },
+      "writtenOn": "2024-12-02T16:09:48Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "3121ecfe_e616ac51",
+      "revId": "b6721d27df0ac99ed8bc8c3f89f974180748f7ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
