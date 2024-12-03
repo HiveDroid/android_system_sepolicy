@@ -39,6 +39,30 @@
       },
       "revId": "4c90381b2e4145becb379175af3bbf2bc1092c9d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "69a787b0_ee8e1262",
+        "filename": "private/property_contexts",
+        "patchSetId": 5
+      },
+      "lineNbr": 474,
+      "author": {
+        "id": 3447051
+      },
+      "writtenOn": "2024-12-03T10:39:00Z",
+      "side": 1,
+      "message": "Sorry, I couldn\u0027t get the complete context here, Do we need to assign default value for string properties becoz we are not doing same for the ro.audio.ihaladaptervendorextension_enabled property and taht property is being checked here https://android-review.googlesource.com/c/platform/frameworks/av/+/3313691/17/services/audioparameterparser/main.cpp in service registartion and going ahead only when this is defined",
+      "parentUuid": "138ab45e_53951b71",
+      "range": {
+        "startLine": 474,
+        "startChar": 0,
+        "endLine": 474,
+        "endChar": 95
+      },
+      "revId": "4c90381b2e4145becb379175af3bbf2bc1092c9d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
