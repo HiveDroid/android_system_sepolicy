@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "85b1666e_d69b5447",
+        "filename": "private/aconfigd.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-12-03T10:36:00Z",
+      "side": 1,
+      "message": "If you don\u0027t actually need the permission, then it\u0027s better to dontaudit it. That denies access, but doesn\u0027t generate the denial.",
+      "range": {
+        "startLine": 36,
+        "startChar": 0,
+        "endLine": 36,
+        "endChar": 5
+      },
+      "revId": "4dd20da1a0b2fccb5162682e8935e5c3ad12b80f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
