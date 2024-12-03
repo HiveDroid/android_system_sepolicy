@@ -72,6 +72,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9e1e731d_8135625b",
+        "filename": "private/aconfigd_mainline.te",
+        "patchSetId": 4
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1882770
+      },
+      "writtenOn": "2024-12-03T19:49:14Z",
+      "side": 1,
+      "message": "Resolved in the latest patch.",
+      "parentUuid": "e7314059_544d3a1b",
+      "range": {
+        "startLine": 5,
+        "startChar": 0,
+        "endLine": 5,
+        "endChar": 43
+      },
+      "revId": "7eb34d8c05635fa225d99c5b775b01ff823294db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9c347f9f_98df05ba",

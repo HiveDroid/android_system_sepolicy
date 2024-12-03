@@ -71,6 +71,54 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b7d35c08_0228ec28",
+        "filename": "private/aconfigd_mainline.te",
+        "patchSetId": 9
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1882770
+      },
+      "writtenOn": "2024-12-03T19:49:14Z",
+      "side": 1,
+      "message": "Great catch, it should be aconfigd_mainline_socket. I changed the socket name in the mainline module, but forget to update it here when I revive this change. Will fix and move it to gmscore_app.te",
+      "parentUuid": "e85a9081_6cbd9713",
+      "range": {
+        "startLine": 25,
+        "startChar": 18,
+        "endLine": 25,
+        "endChar": 33
+      },
+      "revId": "8ce9a56ac9f2079031ade00e00e0889882ccb056",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "332b0dbb_3a11de80",
+        "filename": "private/aconfigd_mainline.te",
+        "patchSetId": 9
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1882770
+      },
+      "writtenOn": "2024-12-03T19:49:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b980e67e_24c582f0",
+      "range": {
+        "startLine": 25,
+        "startChar": 44,
+        "endLine": 25,
+        "endChar": 45
+      },
+      "revId": "8ce9a56ac9f2079031ade00e00e0889882ccb056",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ce29a20f_74368a6b",
@@ -118,6 +166,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "41250e02_cd2a889c",
+        "filename": "private/aconfigd_mainline.te",
+        "patchSetId": 9
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1882770
+      },
+      "writtenOn": "2024-12-03T19:49:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bea9aa55_cfd433b4",
+      "range": {
+        "startLine": 24,
+        "startChar": 0,
+        "endLine": 26,
+        "endChar": 56
+      },
+      "revId": "8ce9a56ac9f2079031ade00e00e0889882ccb056",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6bbb5ef2_37e3c82e",
@@ -131,6 +203,30 @@
       "writtenOn": "2024-12-03T18:50:16Z",
       "side": 1,
       "message": "r_file_perms.\n\nIt\u0027s generally better to have atest use a different folder in /data/local instead of /data/local/tmp. The problem with /data/local/tmp is that applications can write there, so you\u0027re exposing aconfigd to potentially malicious input, which we\u0027d prefer you not do if possible (even if it\u0027s only on debug builds).",
+      "range": {
+        "startLine": 31,
+        "startChar": 49,
+        "endLine": 31,
+        "endChar": 74
+      },
+      "revId": "8ce9a56ac9f2079031ade00e00e0889882ccb056",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7a7fd8bc_e3434883",
+        "filename": "private/aconfigd_mainline.te",
+        "patchSetId": 9
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1882770
+      },
+      "writtenOn": "2024-12-03T19:49:14Z",
+      "side": 1,
+      "message": "Removed the allow clause for shell test processes, test side have build setup to make test target root, thus eliminating the need to grant the access.",
+      "parentUuid": "6bbb5ef2_37e3c82e",
       "range": {
         "startLine": 31,
         "startChar": 49,
