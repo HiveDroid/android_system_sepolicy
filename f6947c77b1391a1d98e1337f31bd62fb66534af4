@@ -22,6 +22,30 @@
       },
       "revId": "f6947c77b1391a1d98e1337f31bd62fb66534af4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6d2f466e_05b9206d",
+        "filename": "private/property_contexts",
+        "patchSetId": 2
+      },
+      "lineNbr": 1008,
+      "author": {
+        "id": 2035397
+      },
+      "writtenOn": "2024-12-03T16:31:23Z",
+      "side": 1,
+      "message": "Good point about the blame layer - that\u0027s a good enough reason on its own to leave the existing entries as-is. Reverted the indentation changes.",
+      "parentUuid": "4020de7f_fb6556ea",
+      "range": {
+        "startLine": 1008,
+        "startChar": 27,
+        "endLine": 1008,
+        "endChar": 44
+      },
+      "revId": "f6947c77b1391a1d98e1337f31bd62fb66534af4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
