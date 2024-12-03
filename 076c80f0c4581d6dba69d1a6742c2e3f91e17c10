@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "90998a03_e6440ccc",
+        "filename": "private/property.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1958315
+      },
+      "writtenOn": "2024-12-03T09:16:15Z",
+      "side": 1,
+      "message": "nit: Can we adjust the naming a bit to make it consistent with the KM names? Actually there are two types of KM system properties:\n\n- trusty_security_vm_sys_prop: system internal property, used only within system components.\n- trusty_security_vm_sys_vendor_prop: only writable by vendor init, while read-only for system components.",
+      "range": {
+        "startLine": 111,
+        "startChar": 30,
+        "endLine": 111,
+        "endChar": 50
+      },
+      "revId": "076c80f0c4581d6dba69d1a6742c2e3f91e17c10",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
