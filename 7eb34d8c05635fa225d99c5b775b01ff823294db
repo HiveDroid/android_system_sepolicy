@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "0e7d9604_610c1e68",
+        "filename": "private/aconfigd_mainline.te",
+        "patchSetId": 4
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1882770
+      },
+      "writtenOn": "2024-12-03T18:43:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "eea888e7_a69e7756",
+      "range": {
+        "startLine": 5,
+        "startChar": 0,
+        "endLine": 5,
+        "endChar": 43
+      },
+      "revId": "7eb34d8c05635fa225d99c5b775b01ff823294db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9c347f9f_98df05ba",
@@ -37,6 +61,24 @@
       "writtenOn": "2024-10-07T01:10:11Z",
       "side": 1,
       "message": "We usually add comments on \"why\" a certain allow rule is needed.",
+      "revId": "7eb34d8c05635fa225d99c5b775b01ff823294db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2a20d8d5_07658725",
+        "filename": "private/aconfigd_mainline.te",
+        "patchSetId": 4
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1882770
+      },
+      "writtenOn": "2024-12-03T18:43:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9c347f9f_98df05ba",
       "revId": "7eb34d8c05635fa225d99c5b775b01ff823294db",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -64,6 +106,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "09c39f9b_89e8f4f9",
+        "filename": "private/aconfigd_mainline.te",
+        "patchSetId": 4
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1882770
+      },
+      "writtenOn": "2024-12-03T18:43:29Z",
+      "side": 1,
+      "message": "thanks for the review. actually, aconfigd_mainline does not need to access /vendor files. removed this allow rule.",
+      "parentUuid": "46e86cd9_faef1f96",
+      "range": {
+        "startLine": 33,
+        "startChar": 34,
+        "endLine": 33,
+        "endChar": 40
+      },
+      "revId": "7eb34d8c05635fa225d99c5b775b01ff823294db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "779e0057_2f862b30",
@@ -77,6 +143,30 @@
       "writtenOn": "2024-10-07T01:10:11Z",
       "side": 1,
       "message": "Could you add the \"reason\" for this?",
+      "range": {
+        "startLine": 37,
+        "startChar": 0,
+        "endLine": 37,
+        "endChar": 43
+      },
+      "revId": "7eb34d8c05635fa225d99c5b775b01ff823294db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "07be7df7_430f38e7",
+        "filename": "private/aconfigd_mainline.te",
+        "patchSetId": 4
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1882770
+      },
+      "writtenOn": "2024-12-03T18:43:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "779e0057_2f862b30",
       "range": {
         "startLine": 37,
         "startChar": 0,
