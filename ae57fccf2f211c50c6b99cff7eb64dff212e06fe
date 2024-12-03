@@ -72,6 +72,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6b438c04_e140c66b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2024-12-03T22:12:51Z",
+      "side": 1,
+      "message": "FWIW, I had this exact same question. I\u0027m glad to see there was a discussion about it, but it still feels odd to me. Especially because I\u0027m finding issues in this code review which were fixed in previous code reviews.",
+      "parentUuid": "ebcb5a27_3cb4e13b",
+      "revId": "ae57fccf2f211c50c6b99cff7eb64dff212e06fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "231aecb5_72af0ea0",
