@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "27f75dfe_06328184",
+        "filename": "private/aconfigd_mainline.te",
+        "patchSetId": 15
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2024-12-03T22:14:33Z",
+      "side": 1,
+      "message": "Sorry duplicate comment. Ignore this one.",
+      "parentUuid": "559fd6ff_cb82571a",
+      "revId": "c550748ad94690ee43c8435d993ab67647a477e2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6575c2ad_b30843d2",
