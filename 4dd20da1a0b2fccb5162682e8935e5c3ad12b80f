@@ -22,6 +22,30 @@
       },
       "revId": "4dd20da1a0b2fccb5162682e8935e5c3ad12b80f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b4b16ae2_c02b56a8",
+        "filename": "private/aconfigd.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1882770
+      },
+      "writtenOn": "2024-12-03T15:08:26Z",
+      "side": 1,
+      "message": "Thanks, aconfigd don\u0027t really need it. go/how-to-track-an-selinux-denial pointed me to add the permission. When you say dontaudit it, does it means add it in the track list so that it is filtered out as mentioned in the doc. Or some other ways?",
+      "parentUuid": "85b1666e_d69b5447",
+      "range": {
+        "startLine": 36,
+        "startChar": 0,
+        "endLine": 36,
+        "endChar": 5
+      },
+      "revId": "4dd20da1a0b2fccb5162682e8935e5c3ad12b80f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
