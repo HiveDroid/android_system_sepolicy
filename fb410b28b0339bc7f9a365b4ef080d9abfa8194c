@@ -88,6 +88,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "871341fa_582ccc9c",
+        "filename": "private/domain.te",
+        "patchSetId": 13
+      },
+      "lineNbr": 2183,
+      "author": {
+        "id": 1882770
+      },
+      "writtenOn": "2024-12-03T21:11:55Z",
+      "side": 1,
+      "message": "True, they are no longer needed as we setup test target as root. Removed these no longer needed lines.",
+      "parentUuid": "933260bf_848bf38e",
+      "range": {
+        "startLine": 2183,
+        "startChar": 0,
+        "endLine": 2183,
+        "endChar": 40
+      },
+      "revId": "fb410b28b0339bc7f9a365b4ef080d9abfa8194c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3a720ad9_f0e55f84",
@@ -101,6 +125,30 @@
       "writtenOn": "2024-12-03T20:53:34Z",
       "side": 1,
       "message": "no longer needed",
+      "range": {
+        "startLine": 2232,
+        "startChar": 0,
+        "endLine": 2232,
+        "endChar": 40
+      },
+      "revId": "fb410b28b0339bc7f9a365b4ef080d9abfa8194c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b66fc473_3639bf44",
+        "filename": "private/domain.te",
+        "patchSetId": 13
+      },
+      "lineNbr": 2232,
+      "author": {
+        "id": 1882770
+      },
+      "writtenOn": "2024-12-03T21:11:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3a720ad9_f0e55f84",
       "range": {
         "startLine": 2232,
         "startChar": 0,
