@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4020de7f_fb6556ea",
+        "filename": "private/property_contexts",
+        "patchSetId": 2
+      },
+      "lineNbr": 1008,
+      "author": {
+        "id": 1115498
+      },
+      "writtenOn": "2024-12-03T15:23:18Z",
+      "side": 1,
+      "message": "Nit: It\u0027s relatively uncommon to refactor spacing after a block is already set at a certain indentation level.\n\nThere are enough other instances[1][2][3] where new lines that don\u0027t fit into the current spacing simply change that line\u0027s indentation as opposed to changing the rest of the block that I would recommend not changing the rest of these ro.boot property lines, which also has the added benefit of keeping the blame clearer.\n\n[1](https://cs.android.com/android/platform/superproject/main/+/main:system/sepolicy/private/property_contexts;l\u003d34-36)\n[2](https://cs.android.com/android/platform/superproject/main/+/main:system/sepolicy/private/property_contexts;l\u003d939-941)\n[3](https://cs.android.com/android/platform/superproject/main/+/main:system/sepolicy/private/property_contexts;l\u003d842)",
+      "range": {
+        "startLine": 1008,
+        "startChar": 27,
+        "endLine": 1008,
+        "endChar": 44
+      },
+      "revId": "f6947c77b1391a1d98e1337f31bd62fb66534af4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
