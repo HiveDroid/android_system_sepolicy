@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2710d9ce_0c430e7c",
+        "filename": "private/virtual_camera.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-12-03T14:07:12Z",
+      "side": 1,
+      "message": "wasn\u0027t ion deprecated long ago?",
+      "range": {
+        "startLine": 48,
+        "startChar": 19,
+        "endLine": 48,
+        "endChar": 29
+      },
+      "revId": "f9127cc053c7e99d85007283afa22a052c7e1b30",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
