@@ -16,6 +16,29 @@
       "message": "Bummer. I don\u0027t see the value in flag-gating this. There\u0027s zero compat risk in making a type public that was previously private.",
       "revId": "9b9f8a5a59649948d6fef79be8a560f487d51bb1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f065cf47_423ac91c",
+        "filename": "private/virtual_camera.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-12-03T21:16:09Z",
+      "side": 1,
+      "message": "recommend removing flag gating and just unconditionally making the change.",
+      "range": {
+        "startLine": 3,
+        "startChar": 0,
+        "endLine": 4,
+        "endChar": 25
+      },
+      "revId": "9b9f8a5a59649948d6fef79be8a560f487d51bb1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
