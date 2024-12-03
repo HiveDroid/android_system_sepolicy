@@ -16,6 +16,29 @@
       "message": "Hi Jeffrey, \n\nCould you take a look at this change?",
       "revId": "e7cd0eb225f50e61a92202c300839df7da88fa8e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "80a0ad35_6ec082d6",
+        "filename": "private/vmlauncher_app.te",
+        "patchSetId": 8
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-12-03T10:48:51Z",
+      "side": 1,
+      "message": "should this just be create_file_perms",
+      "range": {
+        "startLine": 19,
+        "startChar": 49,
+        "endLine": 19,
+        "endChar": 80
+      },
+      "revId": "e7cd0eb225f50e61a92202c300839df7da88fa8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
