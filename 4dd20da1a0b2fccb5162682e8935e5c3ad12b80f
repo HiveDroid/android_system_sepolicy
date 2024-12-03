@@ -70,6 +70,30 @@
       },
       "revId": "4dd20da1a0b2fccb5162682e8935e5c3ad12b80f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c850e89f_65fe6596",
+        "filename": "private/aconfigd.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1882770
+      },
+      "writtenOn": "2024-12-03T15:54:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d9148d32_e9db2dc9",
+      "range": {
+        "startLine": 36,
+        "startChar": 0,
+        "endLine": 36,
+        "endChar": 5
+      },
+      "revId": "4dd20da1a0b2fccb5162682e8935e5c3ad12b80f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
