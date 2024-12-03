@@ -22,6 +22,30 @@
       },
       "revId": "0addd9aee2ff1bd80cac6b1026a5e089df1ef0a5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "22bf7146_ba730353",
+        "filename": "private/gmscore_app.te",
+        "patchSetId": 11
+      },
+      "lineNbr": 139,
+      "author": {
+        "id": 1882770
+      },
+      "writtenOn": "2024-12-03T19:50:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "883929c4_31fa9ffc",
+      "range": {
+        "startLine": 139,
+        "startChar": 64,
+        "endLine": 139,
+        "endChar": 65
+      },
+      "revId": "0addd9aee2ff1bd80cac6b1026a5e089df1ef0a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
