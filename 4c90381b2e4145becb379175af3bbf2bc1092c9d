@@ -63,6 +63,30 @@
       },
       "revId": "4c90381b2e4145becb379175af3bbf2bc1092c9d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "340e7ae0_b4b9195b",
+        "filename": "private/property_contexts",
+        "patchSetId": 5
+      },
+      "lineNbr": 474,
+      "author": {
+        "id": 1042638
+      },
+      "writtenOn": "2024-12-03T18:14:22Z",
+      "side": 1,
+      "message": "Steven, your comment is unclear to me as well. Do you mean setting an empty string value to this property via .mk files, or by some other means? In that case, why setting an empty value is better than having this property unset? As Harika mentioned, when reading this property a default value is used when its unset.",
+      "parentUuid": "69a787b0_ee8e1262",
+      "range": {
+        "startLine": 474,
+        "startChar": 0,
+        "endLine": 474,
+        "endChar": 95
+      },
+      "revId": "4c90381b2e4145becb379175af3bbf2bc1092c9d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
