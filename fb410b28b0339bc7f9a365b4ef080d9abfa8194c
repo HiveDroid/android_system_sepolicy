@@ -1,0 +1,113 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a02caad5_eeb47e11",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 13
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-12-03T20:53:34Z",
+      "side": 1,
+      "message": "+2\u0027ing with nits.",
+      "revId": "fb410b28b0339bc7f9a365b4ef080d9abfa8194c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5b457384_c71e644c",
+        "filename": "private/aconfigd_mainline.te",
+        "patchSetId": 13
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-12-03T20:53:34Z",
+      "side": 1,
+      "message": "presumably this should be aconfigd_mainline?\n\n(sorry I missed this before).",
+      "range": {
+        "startLine": 34,
+        "startChar": 10,
+        "endLine": 34,
+        "endChar": 18
+      },
+      "revId": "fb410b28b0339bc7f9a365b4ef080d9abfa8194c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "933260bf_848bf38e",
+        "filename": "private/domain.te",
+        "patchSetId": 13
+      },
+      "lineNbr": 2183,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-12-03T20:53:34Z",
+      "side": 1,
+      "message": "no longer needed.\n\nFollow-up nit, can aconfigd also be removed?",
+      "range": {
+        "startLine": 2183,
+        "startChar": 0,
+        "endLine": 2183,
+        "endChar": 40
+      },
+      "revId": "fb410b28b0339bc7f9a365b4ef080d9abfa8194c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3a720ad9_f0e55f84",
+        "filename": "private/domain.te",
+        "patchSetId": 13
+      },
+      "lineNbr": 2232,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-12-03T20:53:34Z",
+      "side": 1,
+      "message": "no longer needed",
+      "range": {
+        "startLine": 2232,
+        "startChar": 0,
+        "endLine": 2232,
+        "endChar": 40
+      },
+      "revId": "fb410b28b0339bc7f9a365b4ef080d9abfa8194c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "37c31f2d_e1e8b834",
+        "filename": "private/gmscore_app.te",
+        "patchSetId": 13
+      },
+      "lineNbr": 139,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-12-03T20:53:34Z",
+      "side": 1,
+      "message": "Wasn\u0027t there an issue with this socket not being mlstrustedobject previously?",
+      "range": {
+        "startLine": 139,
+        "startChar": 18,
+        "endLine": 139,
+        "endChar": 42
+      },
+      "revId": "fb410b28b0339bc7f9a365b4ef080d9abfa8194c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
