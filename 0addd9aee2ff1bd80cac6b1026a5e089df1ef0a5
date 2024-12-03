@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "883929c4_31fa9ffc",
+        "filename": "private/gmscore_app.te",
+        "patchSetId": 11
+      },
+      "lineNbr": 139,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-12-03T18:52:51Z",
+      "side": 1,
+      "message": "nit, spaces between permissions and brackets.",
+      "range": {
+        "startLine": 139,
+        "startChar": 64,
+        "endLine": 139,
+        "endChar": 65
+      },
+      "revId": "0addd9aee2ff1bd80cac6b1026a5e089df1ef0a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

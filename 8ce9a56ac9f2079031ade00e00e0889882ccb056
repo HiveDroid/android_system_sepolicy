@@ -49,6 +49,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "e85a9081_6cbd9713",
+        "filename": "private/aconfigd_mainline.te",
+        "patchSetId": 9
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-12-03T18:52:51Z",
+      "side": 1,
+      "message": "Looks like you already have the right thing in private/gmscore_app.te, so you can delete these lines.",
+      "parentUuid": "d6b53b8f_e34f9186",
+      "range": {
+        "startLine": 25,
+        "startChar": 18,
+        "endLine": 25,
+        "endChar": 33
+      },
+      "revId": "8ce9a56ac9f2079031ade00e00e0889882ccb056",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "ce29a20f_74368a6b",
         "filename": "private/aconfigd_mainline.te",
         "patchSetId": 9
@@ -60,6 +84,30 @@
       "writtenOn": "2024-12-03T18:50:16Z",
       "side": 1,
       "message": "policy is organized by source context. So this should go into gmscore_app.te.",
+      "range": {
+        "startLine": 24,
+        "startChar": 0,
+        "endLine": 26,
+        "endChar": 56
+      },
+      "revId": "8ce9a56ac9f2079031ade00e00e0889882ccb056",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bea9aa55_cfd433b4",
+        "filename": "private/aconfigd_mainline.te",
+        "patchSetId": 9
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-12-03T18:52:51Z",
+      "side": 1,
+      "message": "Looks like you already have the right thing in private/gmscore_app.te, so you can delete these lines.",
+      "parentUuid": "ce29a20f_74368a6b",
       "range": {
         "startLine": 24,
         "startChar": 0,
