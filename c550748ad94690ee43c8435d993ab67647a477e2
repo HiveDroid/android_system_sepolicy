@@ -59,6 +59,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a0dfc5e2_3d947fa0",
+        "filename": "private/aconfigd_mainline.te",
+        "patchSetId": 15
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1882770
+      },
+      "writtenOn": "2024-12-03T23:37:26Z",
+      "side": 1,
+      "message": "ah, thanks so much for the clean up cl, I was not aware of that. I made this copy for aconfigd_mainline before the clean up. Removed this allow clause.",
+      "parentUuid": "6575c2ad_b30843d2",
+      "range": {
+        "startLine": 22,
+        "startChar": 0,
+        "endLine": 25,
+        "endChar": 0
+      },
+      "revId": "c550748ad94690ee43c8435d993ab67647a477e2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ffd2f1ce_93cd2857",
@@ -72,6 +96,30 @@
       "writtenOn": "2024-12-03T22:12:51Z",
       "side": 1,
       "message": "I believe this should be `write` not `w_file_perms`. IIRC init opens `kmsg_device` and passes the already open file descriptor to `aconfigd`.\n\nThis was previously fixed for `aconfigd` in https://android-review.git.corp.google.com/c/platform/system/sepolicy/+/3305844/6/private/aconfigd.te . The cut/paste is having the effect of reintroducing this bug.",
+      "range": {
+        "startLine": 27,
+        "startChar": 45,
+        "endLine": 27,
+        "endChar": 57
+      },
+      "revId": "c550748ad94690ee43c8435d993ab67647a477e2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "893dcf8b_8dd92f37",
+        "filename": "private/aconfigd_mainline.te",
+        "patchSetId": 15
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1882770
+      },
+      "writtenOn": "2024-12-03T23:37:26Z",
+      "side": 1,
+      "message": "Done, thanks for cleaning up aconfigd.te, following the same convention here.",
+      "parentUuid": "ffd2f1ce_93cd2857",
       "range": {
         "startLine": 27,
         "startChar": 45,
