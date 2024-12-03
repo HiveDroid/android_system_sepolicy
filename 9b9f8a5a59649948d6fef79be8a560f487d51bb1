@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d0d6e50f_dfb28f20",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-12-03T21:15:36Z",
+      "side": 1,
+      "message": "Bummer. I don\u0027t see the value in flag-gating this. There\u0027s zero compat risk in making a type public that was previously private.",
+      "revId": "9b9f8a5a59649948d6fef79be8a560f487d51bb1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
