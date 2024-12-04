@@ -1,0 +1,118 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cc9b24f6_63fa90c7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 17
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2024-12-04T00:01:25Z",
+      "side": 1,
+      "message": "I\u0027m sorry for the fragmented review. More comments.",
+      "revId": "d48f17f31c533d2213ddd75086c06f1f2ae15cd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "695aa510_79932abe",
+        "filename": "private/domain.te",
+        "patchSetId": 17
+      },
+      "lineNbr": 2283,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2024-12-04T00:01:25Z",
+      "side": 1,
+      "message": "If possible, I suggest merging this with line 2267, eg\n\n```\nneverallow {\n  ...\n} {\n  aconfig_storage_metadata_file \n  aconfig_storage_flags_metadata_file\n}:dir no_w_dir_perms;\n```",
+      "revId": "d48f17f31c533d2213ddd75086c06f1f2ae15cd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bfae4be8_8706af16",
+        "filename": "private/domain.te",
+        "patchSetId": 17
+      },
+      "lineNbr": 2289,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2024-12-04T00:01:25Z",
+      "side": 1,
+      "message": "if possible, I suggest merging this with line 2273, eg\n\n```\nneverallow {\n  ...\n} {\n  aconfig_storage_metadata_file \n  aconfig_storage_flags_metadata_file\n}:file no_w_file_perms;\n```",
+      "revId": "d48f17f31c533d2213ddd75086c06f1f2ae15cd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "84f74755_6a6d59e6",
+        "filename": "private/gmscore_app.te",
+        "patchSetId": 17
+      },
+      "lineNbr": 136,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2024-12-04T00:01:25Z",
+      "side": 1,
+      "message": "a macro is available which performs the same operation. This can be replaced by:\n\n```\nunix_socket_connect(gmscore_app, aconfigd_socket, aconfigd)\n```",
+      "range": {
+        "startLine": 135,
+        "startChar": 0,
+        "endLine": 136,
+        "endChar": 56
+      },
+      "revId": "d48f17f31c533d2213ddd75086c06f1f2ae15cd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "da6cb895_624007ce",
+        "filename": "private/gmscore_app.te",
+        "patchSetId": 17
+      },
+      "lineNbr": 138,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2024-12-04T00:01:25Z",
+      "side": 1,
+      "message": "If you think it\u0027s more readable, you could consider consolidating this block and the block at line 134 into:\n\n\n```\nunix_socket_connect(gmscore_app, { aconfigd_socket aconfigd_mainline_socket }, { aconfigd aconfigd_mainline })\n```",
+      "revId": "d48f17f31c533d2213ddd75086c06f1f2ae15cd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8780b815_20313452",
+        "filename": "private/gmscore_app.te",
+        "patchSetId": 17
+      },
+      "lineNbr": 140,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2024-12-04T00:01:25Z",
+      "side": 1,
+      "message": "a macro is available which accomplishes the same thing. This can be replaced by:\n\n```\nunix_socket_connect(gmscore_app, aconfigd_mainline_socket, aconfigd_mainline)\n```",
+      "range": {
+        "startLine": 139,
+        "startChar": 0,
+        "endLine": 140,
+        "endChar": 65
+      },
+      "revId": "d48f17f31c533d2213ddd75086c06f1f2ae15cd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
