@@ -54,6 +54,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "18aa7bf3_57c4f1a7",
+        "filename": "private/domain.te",
+        "patchSetId": 17
+      },
+      "lineNbr": 2289,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2024-12-04T00:07:45Z",
+      "side": 1,
+      "message": "since the goal of these assertions is to protect aconfigd / aconfigd_mainline files, I would suggest moving these assertions out of this file, and into `aconfigd.te` and/or `aconfigd_mainline.te`. In this way, it\u0027s clear what security assumptions are being made when reviewing aconfigd policy.",
+      "range": {
+        "startLine": 2259,
+        "startChar": 0,
+        "endLine": 2289,
+        "endChar": 60
+      },
+      "revId": "d48f17f31c533d2213ddd75086c06f1f2ae15cd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "84f74755_6a6d59e6",
         "filename": "private/gmscore_app.te",
         "patchSetId": 17
