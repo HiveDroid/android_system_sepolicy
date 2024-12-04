@@ -53,6 +53,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "dcbffe39_ff973b96",
+        "filename": "private/domain.te",
+        "patchSetId": 17
+      },
+      "lineNbr": 2283,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2024-12-04T00:14:15Z",
+      "side": 1,
+      "message": "Ah sorry, I missed that. Thank you for correcting me.",
+      "parentUuid": "6c5b6077_da1a002e",
+      "revId": "d48f17f31c533d2213ddd75086c06f1f2ae15cd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "bfae4be8_8706af16",
