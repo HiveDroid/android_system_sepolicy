@@ -154,6 +154,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "23d3bed1_fa581bf3",
+        "filename": "private/gmscore_app.te",
+        "patchSetId": 17
+      },
+      "lineNbr": 136,
+      "author": {
+        "id": 1882770
+      },
+      "writtenOn": "2024-12-04T00:16:57Z",
+      "side": 1,
+      "message": "the macro seems to only grant write permission to sock file but not read. Here gmscore_app also need to read from this socket for request return.",
+      "parentUuid": "84f74755_6a6d59e6",
+      "range": {
+        "startLine": 135,
+        "startChar": 0,
+        "endLine": 136,
+        "endChar": 56
+      },
+      "revId": "d48f17f31c533d2213ddd75086c06f1f2ae15cd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "da6cb895_624007ce",
         "filename": "private/gmscore_app.te",
         "patchSetId": 17
