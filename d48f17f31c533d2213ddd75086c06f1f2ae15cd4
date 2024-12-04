@@ -129,6 +129,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f9650256_bebdf04a",
+        "filename": "private/domain.te",
+        "patchSetId": 17
+      },
+      "lineNbr": 2289,
+      "author": {
+        "id": 1882770
+      },
+      "writtenOn": "2024-12-04T00:23:56Z",
+      "side": 1,
+      "message": "Thanks for the suggestion, done!",
+      "parentUuid": "18aa7bf3_57c4f1a7",
+      "range": {
+        "startLine": 2259,
+        "startChar": 0,
+        "endLine": 2289,
+        "endChar": 60
+      },
+      "revId": "d48f17f31c533d2213ddd75086c06f1f2ae15cd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "84f74755_6a6d59e6",
