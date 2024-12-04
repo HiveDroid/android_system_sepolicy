@@ -35,6 +35,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6c5b6077_da1a002e",
+        "filename": "private/domain.te",
+        "patchSetId": 17
+      },
+      "lineNbr": 2283,
+      "author": {
+        "id": 1882770
+      },
+      "writtenOn": "2024-12-04T00:11:32Z",
+      "side": 1,
+      "message": "aconfig_storage_metadata_file and aconfig_storage_flags_metadata_file have different default permissions to domain. For aconfig_storage_metadata_file, we still allow read for domains. But for aconfig_storage_flags_metadata_file we allow no access, not even read.",
+      "parentUuid": "695aa510_79932abe",
+      "revId": "d48f17f31c533d2213ddd75086c06f1f2ae15cd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "bfae4be8_8706af16",
@@ -71,6 +89,24 @@
         "endLine": 2289,
         "endChar": 60
       },
+      "revId": "d48f17f31c533d2213ddd75086c06f1f2ae15cd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b3372757_db785705",
+        "filename": "private/domain.te",
+        "patchSetId": 17
+      },
+      "lineNbr": 2289,
+      "author": {
+        "id": 1882770
+      },
+      "writtenOn": "2024-12-04T00:11:32Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bfae4be8_8706af16",
       "revId": "d48f17f31c533d2213ddd75086c06f1f2ae15cd4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
