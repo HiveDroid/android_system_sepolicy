@@ -111,6 +111,30 @@
       },
       "revId": "4c90381b2e4145becb379175af3bbf2bc1092c9d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c66f3d24_65cf2805",
+        "filename": "private/property_contexts",
+        "patchSetId": 5
+      },
+      "lineNbr": 474,
+      "author": {
+        "id": 3447051
+      },
+      "writtenOn": "2024-12-04T12:30:45Z",
+      "side": 1,
+      "message": "Few open points here: \nIf this property is not set to empty string we may allocate some memory or it may point to some garbage value.\nSo,If it assigned with default value,sepolicy code will discard it and prevents its usage further in the code.\n\nIf above understanding is correct, can you pls help to point me to the code where and how can we handle /assign from system side.",
+      "parentUuid": "d98cb0eb_11e99385",
+      "range": {
+        "startLine": 474,
+        "startChar": 0,
+        "endLine": 474,
+        "endChar": 95
+      },
+      "revId": "4c90381b2e4145becb379175af3bbf2bc1092c9d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
