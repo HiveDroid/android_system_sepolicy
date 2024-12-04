@@ -135,6 +135,30 @@
       },
       "revId": "4c90381b2e4145becb379175af3bbf2bc1092c9d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "73b21323_533b7613",
+        "filename": "private/property_contexts",
+        "patchSetId": 5
+      },
+      "lineNbr": 474,
+      "author": {
+        "id": 1042638
+      },
+      "writtenOn": "2024-12-04T21:52:29Z",
+      "side": 1,
+      "message": "I think what Steven means here is that even `ro.` properties can be set dynamically, at runtime, but only once. So if we don\u0027t set its value at build time, someone can set its value at runtime. In order to set the value at build time, we need to use `PRODUCT_SYSTEM_EXT_PROPERTIES` (`SYSTEM_EXT` because it\u0027s used by the code from the `system_ext` partition).\n\nSo I think, we need to add something like:\n\n```\nPRODUCT_SYSTEM_EXT_PROPERTIES +\u003d ro.audio.ihaladaptervendorextension_libname?\u003d \\\n```\n\ninto this file:\n\nhttps://cs.android.com/android/platform/superproject/main/+/main:build/make/target/product/base_system_ext.mk\n\nThis will ensure that it\u0027s set to an empty string if the vendor did not define their own value. That\u0027s my understanding, at least. Please see the documentation for details:\n\nhttps://source.android.com/docs/core/architecture/configuration/add-system-properties#step5-set-properties-at-build",
+      "parentUuid": "c66f3d24_65cf2805",
+      "range": {
+        "startLine": 474,
+        "startChar": 0,
+        "endLine": 474,
+        "endChar": 95
+      },
+      "revId": "4c90381b2e4145becb379175af3bbf2bc1092c9d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
