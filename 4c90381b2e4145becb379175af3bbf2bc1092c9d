@@ -87,6 +87,30 @@
       },
       "revId": "4c90381b2e4145becb379175af3bbf2bc1092c9d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d98cb0eb_11e99385",
+        "filename": "private/property_contexts",
+        "patchSetId": 5
+      },
+      "lineNbr": 474,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-12-04T00:54:42Z",
+      "side": 1,
+      "message": "I mean, specifically set this property to empty string, if it is not set by vendors, so that there is no chance it could be set later. It\u0027s a minor thing.",
+      "parentUuid": "340e7ae0_b4b9195b",
+      "range": {
+        "startLine": 474,
+        "startChar": 0,
+        "endLine": 474,
+        "endChar": 95
+      },
+      "revId": "4c90381b2e4145becb379175af3bbf2bc1092c9d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
