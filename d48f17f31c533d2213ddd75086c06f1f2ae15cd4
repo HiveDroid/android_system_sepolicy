@@ -248,6 +248,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a7bbdfd7_152eece0",
+        "filename": "private/gmscore_app.te",
+        "patchSetId": 17
+      },
+      "lineNbr": 136,
+      "author": {
+        "id": 1882770
+      },
+      "writtenOn": "2024-12-04T01:19:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2ed59d8a_24af8463",
+      "range": {
+        "startLine": 135,
+        "startChar": 0,
+        "endLine": 136,
+        "endChar": 56
+      },
+      "revId": "d48f17f31c533d2213ddd75086c06f1f2ae15cd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "da6cb895_624007ce",
@@ -265,6 +289,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "be07fa9c_0b90cf03",
+        "filename": "private/gmscore_app.te",
+        "patchSetId": 17
+      },
+      "lineNbr": 138,
+      "author": {
+        "id": 1882770
+      },
+      "writtenOn": "2024-12-04T01:19:57Z",
+      "side": 1,
+      "message": "The macro does not support list unravelling, when I consolidate them, it failed to build. So have to make them separate.",
+      "parentUuid": "da6cb895_624007ce",
+      "revId": "d48f17f31c533d2213ddd75086c06f1f2ae15cd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8780b815_20313452",
@@ -278,6 +320,30 @@
       "writtenOn": "2024-12-04T00:01:25Z",
       "side": 1,
       "message": "a macro is available which accomplishes the same thing. This can be replaced by:\n\n```\nunix_socket_connect(gmscore_app, aconfigd_mainline_socket, aconfigd_mainline)\n```",
+      "range": {
+        "startLine": 139,
+        "startChar": 0,
+        "endLine": 140,
+        "endChar": 65
+      },
+      "revId": "d48f17f31c533d2213ddd75086c06f1f2ae15cd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e8a57069_170e8d8c",
+        "filename": "private/gmscore_app.te",
+        "patchSetId": 17
+      },
+      "lineNbr": 140,
+      "author": {
+        "id": 1882770
+      },
+      "writtenOn": "2024-12-04T01:19:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8780b815_20313452",
       "range": {
         "startLine": 139,
         "startChar": 0,
