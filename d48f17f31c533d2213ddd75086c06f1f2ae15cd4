@@ -202,6 +202,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "2ed59d8a_24af8463",
+        "filename": "private/gmscore_app.te",
+        "patchSetId": 17
+      },
+      "lineNbr": 136,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2024-12-04T00:23:02Z",
+      "side": 1,
+      "message": "Please see https://man7.org/linux/man-pages/man7/unix.7.html\n\n\u003e On Linux, connecting to a stream socket object requires write permission on that socket; sending a datagram to a datagram socket likewise requires write permission on that socket.\n\nread shouldn\u0027t be required.",
+      "parentUuid": "5dea70e2_0390d20a",
+      "range": {
+        "startLine": 135,
+        "startChar": 0,
+        "endLine": 136,
+        "endChar": 56
+      },
+      "revId": "d48f17f31c533d2213ddd75086c06f1f2ae15cd4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "da6cb895_624007ce",
         "filename": "private/gmscore_app.te",
         "patchSetId": 17
