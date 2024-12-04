@@ -367,6 +367,7 @@ allow domain crash_dump:process sigchld;
 # necessary SELinux permissions.
 get_prop(domain, heapprofd_prop);
 
+
 # See private/crash_dump.te
 define(`dumpable_domain',`{
   domain
