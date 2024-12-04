@@ -39,6 +39,99 @@
       },
       "revId": "9b9f8a5a59649948d6fef79be8a560f487d51bb1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bfd2cb3c_497bd217",
+        "filename": "private/virtual_camera.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-12-04T01:01:35Z",
+      "side": 1,
+      "message": "We need API guard here. We can\u0027t add a type to `public` to 202404 which is already frozen. And `-next` is still 202404.\n\nProbably you meant permissions for `virutal_camera` and `virtual_camera_exec`, not the types themselves.",
+      "parentUuid": "f065cf47_423ac91c",
+      "range": {
+        "startLine": 3,
+        "startChar": 0,
+        "endLine": 4,
+        "endChar": 25
+      },
+      "revId": "9b9f8a5a59649948d6fef79be8a560f487d51bb1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0077f4a7_717cc1ff",
+        "filename": "private/virtual_camera.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-12-04T01:01:35Z",
+      "side": 1,
+      "message": "202504",
+      "range": {
+        "startLine": 4,
+        "startChar": 16,
+        "endLine": 4,
+        "endChar": 22
+      },
+      "revId": "9b9f8a5a59649948d6fef79be8a560f487d51bb1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "be3405fd_e1ee70e7",
+        "filename": "public/virtual_camera.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-12-04T01:01:35Z",
+      "side": 1,
+      "message": "202504",
+      "range": {
+        "startLine": 3,
+        "startChar": 22,
+        "endLine": 3,
+        "endChar": 28
+      },
+      "revId": "9b9f8a5a59649948d6fef79be8a560f487d51bb1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "edab4fbe_e39b34c8",
+        "filename": "public/virtual_camera.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-12-04T01:01:35Z",
+      "side": 1,
+      "message": "you\u0027ll need to edit `private/compat/202404/202404.ignore.cil`.",
+      "range": {
+        "startLine": 4,
+        "startChar": 0,
+        "endLine": 4,
+        "endChar": 44
+      },
+      "revId": "9b9f8a5a59649948d6fef79be8a560f487d51bb1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
