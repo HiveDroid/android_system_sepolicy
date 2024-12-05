@@ -108,6 +108,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "4894a16d_0e86d3de",
+        "filename": "private/virtual_camera.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1143408
+      },
+      "writtenOn": "2024-12-05T10:07:18Z",
+      "side": 1,
+      "message": "There is no way to make it available to vendors earlier ?",
+      "parentUuid": "0077f4a7_717cc1ff",
+      "range": {
+        "startLine": 4,
+        "startChar": 16,
+        "endLine": 4,
+        "endChar": 22
+      },
+      "revId": "9b9f8a5a59649948d6fef79be8a560f487d51bb1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "be3405fd_e1ee70e7",
         "filename": "public/virtual_camera.te",
         "patchSetId": 2
