@@ -159,6 +159,30 @@
       },
       "revId": "4c90381b2e4145becb379175af3bbf2bc1092c9d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3075ee20_02b02123",
+        "filename": "private/property_contexts",
+        "patchSetId": 5
+      },
+      "lineNbr": 474,
+      "author": {
+        "id": 3447051
+      },
+      "writtenOn": "2024-12-05T12:26:46Z",
+      "side": 1,
+      "message": "Updated property with default value base_system_ext.mk file https://android-review.googlesource.com/c/platform/build/+/3391524",
+      "parentUuid": "73b21323_533b7613",
+      "range": {
+        "startLine": 474,
+        "startChar": 0,
+        "endLine": 474,
+        "endChar": 95
+      },
+      "revId": "4c90381b2e4145becb379175af3bbf2bc1092c9d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
