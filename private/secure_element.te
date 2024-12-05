@@ -1,6 +1,7 @@
 # secure element subsystem
 typeattribute secure_element coredomain;
 app_domain(secure_element)
+init_daemon_domain(secure_element)
 
 binder_service(secure_element)
 add_service(secure_element, secure_element_service)

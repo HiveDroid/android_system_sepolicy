@@ -359,6 +359,7 @@
 /system/bin/update_engine_nostats   u:object_r:update_engine_exec:s0
 /system/bin/profcollectd            u:object_r:profcollectd_exec:s0
 /system/bin/profcollectctl          u:object_r:profcollectd_exec:s0
+/system/bin/secure_element_service  u:object_r:secure_element_exec:s0
 /system/bin/storaged                u:object_r:storaged_exec:s0
 /system/bin/virtual_touchpad        u:object_r:virtual_touchpad_exec:s0
 /system/bin/virtual_camera          u:object_r:virtual_camera_exec:s0
