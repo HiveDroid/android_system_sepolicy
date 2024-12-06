@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "751ed8b4_c0bcec12",
+        "filename": "private/system_server.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 1537,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-12-06T01:10:27Z",
+      "side": 1,
+      "message": "the allow rules themselves look fine to me, but I don\u0027t understand how system_server represents gms core app.",
+      "range": {
+        "startLine": 1533,
+        "startChar": 0,
+        "endLine": 1537,
+        "endChar": 73
+      },
+      "revId": "50961429768ab36a32ea97ff5c5cb62518792c53",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
