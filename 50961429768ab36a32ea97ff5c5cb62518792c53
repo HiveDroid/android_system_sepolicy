@@ -22,6 +22,30 @@
       },
       "revId": "50961429768ab36a32ea97ff5c5cb62518792c53",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5daa484f_d298a186",
+        "filename": "private/system_server.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 1537,
+      "author": {
+        "id": 1882770
+      },
+      "writtenOn": "2024-12-06T01:34:24Z",
+      "side": 1,
+      "message": "oops, my bad, I copied over from gmscore_app.te to use the unix_socket_connect macro, but forgot to change the comment. fixed.",
+      "parentUuid": "751ed8b4_c0bcec12",
+      "range": {
+        "startLine": 1533,
+        "startChar": 0,
+        "endLine": 1537,
+        "endChar": 73
+      },
+      "revId": "50961429768ab36a32ea97ff5c5cb62518792c53",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
