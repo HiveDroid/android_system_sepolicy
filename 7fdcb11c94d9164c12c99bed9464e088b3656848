@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "2f1e6aa2_c90ddb84",
+        "filename": "private/property_contexts",
+        "patchSetId": 3
+      },
+      "lineNbr": 1787,
+      "author": {
+        "id": 1942645
+      },
+      "writtenOn": "2024-12-09T18:46:59Z",
+      "side": 1,
+      "message": "Added the usage in more comments (and renamed the `system`, I think the name got mangled while doing some other name changes). Please let me know if it is more clear now.",
+      "parentUuid": "601c5a24_f2d0a43d",
+      "range": {
+        "startLine": 1786,
+        "startChar": 0,
+        "endLine": 1787,
+        "endChar": 74
+      },
+      "revId": "7fdcb11c94d9164c12c99bed9464e088b3656848",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "cf040381_a8a81b86",
         "filename": "public/property.te",
         "patchSetId": 3
@@ -37,6 +61,30 @@
       "writtenOn": "2024-12-09T01:33:35Z",
       "side": 1,
       "message": "we don\u0027t need to make this public. adding `system_vendor_config_prop` to `system/sepolicy/private` still grants permission to `vendor_init`.",
+      "range": {
+        "startLine": 212,
+        "startChar": 0,
+        "endLine": 214,
+        "endChar": 2
+      },
+      "revId": "7fdcb11c94d9164c12c99bed9464e088b3656848",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "74143bc4_3dc2b9d9",
+        "filename": "public/property.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 214,
+      "author": {
+        "id": 1942645
+      },
+      "writtenOn": "2024-12-09T18:46:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cf040381_a8a81b86",
       "range": {
         "startLine": 212,
         "startChar": 0,
