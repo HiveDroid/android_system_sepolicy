@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "601c5a24_f2d0a43d",
+        "filename": "private/property_contexts",
+        "patchSetId": 3
+      },
+      "lineNbr": 1787,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-12-09T01:33:35Z",
+      "side": 1,
+      "message": "Can you elaborate? It\u0027s hard to understand what these properties do. What\u0027s `system`? What\u0027s different between `trusty.widevine_vm` and `widevine`?",
+      "range": {
+        "startLine": 1786,
+        "startChar": 0,
+        "endLine": 1787,
+        "endChar": 74
+      },
+      "revId": "7fdcb11c94d9164c12c99bed9464e088b3656848",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cf040381_a8a81b86",
+        "filename": "public/property.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 214,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-12-09T01:33:35Z",
+      "side": 1,
+      "message": "we don\u0027t need to make this public. adding `system_vendor_config_prop` to `system/sepolicy/private` still grants permission to `vendor_init`.",
+      "range": {
+        "startLine": 212,
+        "startChar": 0,
+        "endLine": 214,
+        "endChar": 2
+      },
+      "revId": "7fdcb11c94d9164c12c99bed9464e088b3656848",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
