@@ -183,6 +183,30 @@
       },
       "revId": "4c90381b2e4145becb379175af3bbf2bc1092c9d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f033b780_0fa8ed9c",
+        "filename": "private/property_contexts",
+        "patchSetId": 5
+      },
+      "lineNbr": 474,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-12-09T09:44:11Z",
+      "side": 1,
+      "message": "Steven, this property cannot be set at runtime; there\u0027s no allow rule for this.\n\nIf needed, the team could assert this further using neverallow. ex:\n\n`neverallow { domain -init } system_audio_config_prop:property_service set;`\n\n(optionally) initializing properties with an empty string is not a common practice.",
+      "parentUuid": "3075ee20_02b02123",
+      "range": {
+        "startLine": 474,
+        "startChar": 0,
+        "endLine": 474,
+        "endChar": 95
+      },
+      "revId": "4c90381b2e4145becb379175af3bbf2bc1092c9d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
