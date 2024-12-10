@@ -36,5 +36,10 @@ userdebug_or_eng(`
   allow vmlauncher_app vmlauncher_app_devpts:chr_file setattr;
 ')
 
+# To clean up the previous data file, which was created when relabeling logic existed.
+# TODO(b/383026786): Remove this rule once the there is no
+# `virtualizationservice_data_file` in terminal app anymore..
+allow vmlauncher_app virtualizationservice_data_file:file unlink;
+
 # TODO(b/372664601): Remove this when we don't need linux_vm_setup
 set_prop(vmlauncher_app, debug_prop);
