@@ -16,6 +16,24 @@
       "message": "virtualizationservice doesn\u0027t implement the dump method. I think it\u0027s better to dontaudit this denial.",
       "revId": "4318d57556349b4bf724c80ff43a91e3aacf5ff5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6b07cc92_380709af",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3564171
+      },
+      "writtenOn": "2024-12-10T06:06:55Z",
+      "side": 1,
+      "message": "we are facing CTS testcase failure as below:\nTest Command:\nrun cts-on-gsi -m CtsSecurityHostTestCases -t android.security.cts.SELinuxHostTest#testNoBugreportDenials\n\n\u003d\u003d Error \u003d\u003d\njava.lang.AssertionError: Found illegal SELinux denial(s): avc:  denied  { call } for  scontext\u003du:r:dumpstate:s0 tcontext\u003du:r:virtualizationservice:s0 tclass\u003dbinder permissive\u003d0\navc:  denied  { call } for  scontext\u003du:r:dumpstate:s0 tcontext\u003du:r:virtualizationservice:s0 tclass\u003dbinder permissive\u003d0\n        at org.junit.Assert.fail(Assert.java:89)\n        at org.junit.Assert.assertTrue(Assert.java:42)\n        at android.security.cts.SELinuxHostTest.testNoBugreportDenials(SELinuxHostTest.java:1092)",
+      "parentUuid": "ce8550c9_08b8d1e6",
+      "revId": "4318d57556349b4bf724c80ff43a91e3aacf5ff5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
