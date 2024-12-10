@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ce8550c9_08b8d1e6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-12-10T05:51:56Z",
+      "side": 1,
+      "message": "virtualizationservice doesn\u0027t implement the dump method. I think it\u0027s better to dontaudit this denial.",
+      "revId": "4318d57556349b4bf724c80ff43a91e3aacf5ff5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
