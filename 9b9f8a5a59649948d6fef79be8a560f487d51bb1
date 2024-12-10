@@ -156,6 +156,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "68f0b78f_c1f07e5f",
+        "filename": "private/virtual_camera.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1644679
+      },
+      "writtenOn": "2024-12-10T16:33:46Z",
+      "side": 1,
+      "message": "vFRC and VINTF Finalization is Q2 2025 (releases around March/April - go/android-25q2). We only do one bump of the vendor interface per year and have no plans to change it.",
+      "parentUuid": "d6aec666_2c6aceed",
+      "range": {
+        "startLine": 4,
+        "startChar": 16,
+        "endLine": 4,
+        "endChar": 22
+      },
+      "revId": "9b9f8a5a59649948d6fef79be8a560f487d51bb1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "be3405fd_e1ee70e7",
         "filename": "public/virtual_camera.te",
         "patchSetId": 2
