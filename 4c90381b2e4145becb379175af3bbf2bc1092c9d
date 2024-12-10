@@ -207,6 +207,30 @@
       },
       "revId": "4c90381b2e4145becb379175af3bbf2bc1092c9d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "268bed9d_a2081c6b",
+        "filename": "private/property_contexts",
+        "patchSetId": 5
+      },
+      "lineNbr": 474,
+      "author": {
+        "id": 1042638
+      },
+      "writtenOn": "2024-12-10T00:20:32Z",
+      "side": 1,
+      "message": "Thank you Jiyong! In that case, we can just submit this CL w/o the CL for the build file that we have created.",
+      "parentUuid": "f033b780_0fa8ed9c",
+      "range": {
+        "startLine": 474,
+        "startChar": 0,
+        "endLine": 474,
+        "endChar": 95
+      },
+      "revId": "4c90381b2e4145becb379175af3bbf2bc1092c9d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
