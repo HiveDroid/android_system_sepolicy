@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "fec28657_13aa8df1",
+        "filename": "private/property_contexts",
+        "patchSetId": 5
+      },
+      "lineNbr": 1790,
+      "author": {
+        "id": 1942645
+      },
+      "writtenOn": "2024-12-10T02:12:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e114bc71_ee901ba1",
+      "range": {
+        "startLine": 1790,
+        "startChar": 0,
+        "endLine": 1790,
+        "endChar": 75
+      },
+      "revId": "506d6866c45dd07f81bec51595935a112adb9b3b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "255358ac_c8c9cc03",
@@ -65,6 +89,54 @@
         "startChar": 0,
         "endLine": 1793,
         "endChar": 74
+      },
+      "revId": "506d6866c45dd07f81bec51595935a112adb9b3b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e474b11c_966524ca",
+        "filename": "private/property_contexts",
+        "patchSetId": 5
+      },
+      "lineNbr": 1793,
+      "author": {
+        "id": 1942645
+      },
+      "writtenOn": "2024-12-10T02:12:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ab280372_978a29a5",
+      "range": {
+        "startLine": 1793,
+        "startChar": 0,
+        "endLine": 1793,
+        "endChar": 74
+      },
+      "revId": "506d6866c45dd07f81bec51595935a112adb9b3b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "968b1020_5b1890c0",
+        "filename": "private/property_contexts",
+        "patchSetId": 5
+      },
+      "lineNbr": 1793,
+      "author": {
+        "id": 1942645
+      },
+      "writtenOn": "2024-12-10T02:12:01Z",
+      "side": 1,
+      "message": "That was the original name, but the widevine team requested this to be separated from trusty, because they can also use the properties on systems where we are not using a trusty vm.",
+      "parentUuid": "255358ac_c8c9cc03",
+      "range": {
+        "startLine": 1793,
+        "startChar": 0,
+        "endLine": 1793,
+        "endChar": 26
       },
       "revId": "506d6866c45dd07f81bec51595935a112adb9b3b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
