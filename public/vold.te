@@ -2,6 +2,9 @@
 type vold, domain;
 type vold_exec, exec_type, file_type, system_file_type;
 
+# Publish vendor-acessible Binder interface
+add_service(vold, vold_vendor_service)
+
 # system/sepolicy/public is for vendor-facing type and attribute definitions.
 # DO NOT ADD allow, neverallow, or dontaudit statements here.
 # Instead, add such policy rules to system/sepolicy/private/*.te.
