@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e114bc71_ee901ba1",
+        "filename": "private/property_contexts",
+        "patchSetId": 5
+      },
+      "lineNbr": 1790,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-12-10T00:57:25Z",
+      "side": 1,
+      "message": "add `exact bool`",
+      "range": {
+        "startLine": 1790,
+        "startChar": 0,
+        "endLine": 1790,
+        "endChar": 75
+      },
+      "revId": "506d6866c45dd07f81bec51595935a112adb9b3b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "255358ac_c8c9cc03",
+        "filename": "private/property_contexts",
+        "patchSetId": 5
+      },
+      "lineNbr": 1793,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-12-10T00:57:25Z",
+      "side": 1,
+      "message": "can\u0027t we rename this to `trusty.widevine_vm.liboemcrypto.path` for consistency?",
+      "range": {
+        "startLine": 1793,
+        "startChar": 0,
+        "endLine": 1793,
+        "endChar": 26
+      },
+      "revId": "506d6866c45dd07f81bec51595935a112adb9b3b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ab280372_978a29a5",
+        "filename": "private/property_contexts",
+        "patchSetId": 5
+      },
+      "lineNbr": 1793,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-12-10T00:57:25Z",
+      "side": 1,
+      "message": "add `exact string`",
+      "range": {
+        "startLine": 1793,
+        "startChar": 0,
+        "endLine": 1793,
+        "endChar": 74
+      },
+      "revId": "506d6866c45dd07f81bec51595935a112adb9b3b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
