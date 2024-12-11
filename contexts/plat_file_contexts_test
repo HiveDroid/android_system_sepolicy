@@ -441,6 +441,12 @@
 /system/etc/task_profiles/cgroups_0.json                          cgroup_desc_file
 /system/etc/task_profiles/cgroups_999.json                        cgroup_desc_file
 /system/etc/event-log-tags                                        system_event_log_tags_file
+/vendor/etc/event-log-tags                                        system_event_log_tags_file
+/system/vendor/etc/event-log-tags                                 system_event_log_tags_file
+/product/etc/event-log-tags                                       system_event_log_tags_file
+/system/product/etc/event-log-tags                                system_event_log_tags_file
+/system_ext/etc/event-log-tags                                    system_event_log_tags_file
+/system/system_ext/etc/event-log-tags                             system_event_log_tags_file
 /system/etc/font_fallback.xml                                     system_font_fallback_file
 /system/etc/group                                                 system_group_file
 /system/etc/ld.config.                                            system_linker_config_file
