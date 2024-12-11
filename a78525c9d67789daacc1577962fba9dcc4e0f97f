@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b99cb6a8_2aa30732",
+        "filename": "build/soong/service_fuzzer_bindings.go",
+        "patchSetId": 1
+      },
+      "lineNbr": 200,
+      "author": {
+        "id": 1962190
+      },
+      "writtenOn": "2024-12-11T18:17:38Z",
+      "side": 1,
+      "message": "`gofmt` decided to realign this whole thing, but this line is the only change.",
+      "range": {
+        "startLine": 200,
+        "startChar": 0,
+        "endLine": 200,
+        "endChar": 93
+      },
+      "revId": "a78525c9d67789daacc1577962fba9dcc4e0f97f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
