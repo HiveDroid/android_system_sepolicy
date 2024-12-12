@@ -16,6 +16,24 @@
       "message": "Hi Jeffrey,\n\nThis is to support upgrading from 25Q1 beta2 to 25Q1 public. I\u0027ve learned that we need to support a wipe-less upgrade in that case.\n\nOnce we are sure that 25Q1 beta2 can be safely discarded, we can remove the allow rule.",
       "revId": "8ca831ba9d1f4bb0fda39ee084e19297cedb0cf4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9ceb2f31_622805ea",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1386891
+      },
+      "writtenOn": "2024-12-12T14:39:15Z",
+      "side": 1,
+      "message": "because Jeffrey had reviewed this CL, I resolved this comment.",
+      "parentUuid": "e133e5e9_45c67757",
+      "revId": "8ca831ba9d1f4bb0fda39ee084e19297cedb0cf4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
