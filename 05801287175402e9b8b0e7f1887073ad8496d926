@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bd41f8a5_3e8f9a88",
+        "filename": "build/soong/service_fuzzer_bindings.go",
+        "patchSetId": 3
+      },
+      "lineNbr": 200,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-12-12T01:59:17Z",
+      "side": 1,
+      "message": "is this written in C++? Can you add or extend the existing vold fuzzer?",
+      "range": {
+        "startLine": 200,
+        "startChar": 73,
+        "endLine": 200,
+        "endChar": 92
+      },
+      "revId": "05801287175402e9b8b0e7f1887073ad8496d926",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dea75485_e74419b1",
+        "filename": "private/service_contexts",
+        "patchSetId": 3
+      },
+      "lineNbr": 163,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-12-12T01:59:17Z",
+      "side": 1,
+      "message": "please follow \u0027fwk_X\u0027 or \u0027system_X\u0027 naming convention, as we usually name a service by where it is, rather than who its intended caller is",
+      "range": {
+        "startLine": 163,
+        "startChar": 74,
+        "endLine": 163,
+        "endChar": 78
+      },
+      "revId": "05801287175402e9b8b0e7f1887073ad8496d926",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
