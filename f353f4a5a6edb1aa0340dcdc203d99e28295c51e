@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3eb9714c_28bf65f5",
+        "filename": "vendor/file_contexts",
+        "patchSetId": 2
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1165189
+      },
+      "writtenOn": "2024-12-13T00:21:33Z",
+      "side": 1,
+      "message": "I think it\u0027s okay. Just to be more accurate, we can try\n```\nV[1-9][0-9]*\n```",
+      "range": {
+        "startLine": 17,
+        "startChar": 71,
+        "endLine": 17,
+        "endChar": 77
+      },
+      "revId": "f353f4a5a6edb1aa0340dcdc203d99e28295c51e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
