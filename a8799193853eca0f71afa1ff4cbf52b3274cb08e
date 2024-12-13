@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c9552b72_cb8be126",
+        "filename": "private/vold.te",
+        "patchSetId": 4
+      },
+      "lineNbr": 297,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-12-13T23:36:17Z",
+      "side": 1,
+      "message": "remove comment here, since it\u0027s added publicly? but actually prefer to keep this and add publicly?",
+      "range": {
+        "startLine": 297,
+        "startChar": 0,
+        "endLine": 297,
+        "endChar": 37
+      },
+      "revId": "a8799193853eca0f71afa1ff4cbf52b3274cb08e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "069d454e_fca79bb8",
+        "filename": "public/vold.te",
+        "patchSetId": 4
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-12-13T23:36:17Z",
+      "side": 1,
+      "message": "add_service includes this, please add in private",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 61
+      },
+      "revId": "a8799193853eca0f71afa1ff4cbf52b3274cb08e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
