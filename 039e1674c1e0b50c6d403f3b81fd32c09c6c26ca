@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4c75393e_6b86a471",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1042638
+      },
+      "writtenOn": "2024-12-13T17:16:19Z",
+      "side": 1,
+      "message": "Steven,\n\nThis is the same as previously approved aosp/3350769. Added another SELinux rule in a new CL to avoid generating SELinux denials.",
+      "revId": "039e1674c1e0b50c6d403f3b81fd32c09c6c26ca",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
