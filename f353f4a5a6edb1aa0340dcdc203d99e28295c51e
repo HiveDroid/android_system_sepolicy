@@ -63,6 +63,30 @@
       },
       "revId": "f353f4a5a6edb1aa0340dcdc203d99e28295c51e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0749f98f_4644849e",
+        "filename": "vendor/file_contexts",
+        "patchSetId": 2
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-12-13T23:24:03Z",
+      "side": 1,
+      "message": "I\u0027d recommend to remove the version from the service binary name. Then you don\u0027t have to mess with it.",
+      "parentUuid": "eae17c8b_36ac3f40",
+      "range": {
+        "startLine": 17,
+        "startChar": 71,
+        "endLine": 17,
+        "endChar": 77
+      },
+      "revId": "f353f4a5a6edb1aa0340dcdc203d99e28295c51e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
