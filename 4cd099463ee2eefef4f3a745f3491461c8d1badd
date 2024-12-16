@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a2566688_15e493e2",
+        "filename": "private/domain.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 2132,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-12-16T08:14:41Z",
+      "side": 1,
+      "message": "My preference would be to remove this old way of doing things. Much better to have one consistent way of handling this.",
+      "range": {
+        "startLine": 2130,
+        "startChar": 0,
+        "endLine": 2132,
+        "endChar": 13
+      },
+      "revId": "4cd099463ee2eefef4f3a745f3491461c8d1badd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
