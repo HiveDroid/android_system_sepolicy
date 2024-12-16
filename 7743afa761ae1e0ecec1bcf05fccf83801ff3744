@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "270096f1_d8d5e9f5",
+        "filename": "public/te_macros",
+        "patchSetId": 1
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-12-16T12:03:57Z",
+      "side": 1,
+      "message": "I guess this part isn\u0027t needed? (or at least can be donaudit\u0027ed?)",
+      "range": {
+        "startLine": 206,
+        "startChar": 0,
+        "endLine": 206,
+        "endChar": 41
+      },
+      "revId": "7743afa761ae1e0ecec1bcf05fccf83801ff3744",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
