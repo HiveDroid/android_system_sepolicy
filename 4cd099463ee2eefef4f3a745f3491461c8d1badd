@@ -22,6 +22,30 @@
       },
       "revId": "4cd099463ee2eefef4f3a745f3491461c8d1badd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5ec963d3_0aa14e51",
+        "filename": "private/domain.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 2132,
+      "author": {
+        "id": 1128769
+      },
+      "writtenOn": "2024-12-16T17:39:51Z",
+      "side": 1,
+      "message": "Per the email thread, the shared-fd approach doesn\u0027t scale transparently due to the need for synchronisation (and having to add support to these debug-only services).\n\nI am therefore suggesting that we keep the existing approach on debuggable builds, at least until/if we can figure out an fd sharing approach that scales to more services.",
+      "parentUuid": "a2566688_15e493e2",
+      "range": {
+        "startLine": 2130,
+        "startChar": 0,
+        "endLine": 2132,
+        "endChar": 13
+      },
+      "revId": "4cd099463ee2eefef4f3a745f3491461c8d1badd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
