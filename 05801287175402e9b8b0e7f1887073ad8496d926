@@ -48,6 +48,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "06bb9689_141cdb6c",
+        "filename": "build/soong/service_fuzzer_bindings.go",
+        "patchSetId": 3
+      },
+      "lineNbr": 200,
+      "author": {
+        "id": 1962190
+      },
+      "writtenOn": "2024-12-17T17:49:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bd41f8a5_3e8f9a88",
+      "range": {
+        "startLine": 200,
+        "startChar": 73,
+        "endLine": 200,
+        "endChar": 92
+      },
+      "revId": "05801287175402e9b8b0e7f1887073ad8496d926",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "dea75485_e74419b1",
@@ -84,6 +108,30 @@
       "writtenOn": "2024-12-13T23:35:11Z",
       "side": 1,
       "message": "thanks!",
+      "parentUuid": "dea75485_e74419b1",
+      "range": {
+        "startLine": 163,
+        "startChar": 74,
+        "endLine": 163,
+        "endChar": 78
+      },
+      "revId": "05801287175402e9b8b0e7f1887073ad8496d926",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "db67f608_d432c09d",
+        "filename": "private/service_contexts",
+        "patchSetId": 3
+      },
+      "lineNbr": 163,
+      "author": {
+        "id": 1962190
+      },
+      "writtenOn": "2024-12-17T17:49:06Z",
+      "side": 1,
+      "message": "Done",
       "parentUuid": "dea75485_e74419b1",
       "range": {
         "startLine": 163,
