@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5e7a071e_5cd4b1c1",
+        "filename": "private/service.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2024-12-17T00:50:03Z",
+      "side": 1,
+      "message": "Missing a ; at the end here",
+      "revId": "ee1aaa0bc2ce1721d6ae71431804f5c4d80a51c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
