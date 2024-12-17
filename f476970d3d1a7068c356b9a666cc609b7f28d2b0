@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "61176fc5_ad8e98f9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-12-17T08:52:46Z",
+      "side": 1,
+      "message": "I also updated com.android.virt-file_contexts to open libavf.so to vendors. PTAL",
+      "revId": "f476970d3d1a7068c356b9a666cc609b7f28d2b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
