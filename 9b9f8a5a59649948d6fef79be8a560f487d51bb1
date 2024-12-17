@@ -178,6 +178,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7d3fbb20_2e447cf1",
+        "filename": "private/virtual_camera.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1143408
+      },
+      "writtenOn": "2024-12-17T11:35:36Z",
+      "side": 1,
+      "message": "oh! I just understood that 2504 stands for *April* 2025 and not *Q4* 2025. It\u0027s all fine.",
+      "parentUuid": "68f0b78f_c1f07e5f",
+      "range": {
+        "startLine": 4,
+        "startChar": 16,
+        "endLine": 4,
+        "endChar": 22
+      },
+      "revId": "9b9f8a5a59649948d6fef79be8a560f487d51bb1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "be3405fd_e1ee70e7",
