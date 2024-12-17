@@ -16,6 +16,23 @@
       "message": "Android",
       "revId": "29fc85eeab3077a8aa8515e9326b4b39960df939",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5a93132a_bfcad1e8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3741316
+      },
+      "writtenOn": "2024-12-17T00:58:46Z",
+      "side": 1,
+      "message": "534660: Do not audit the fsetid capability for update engine | https://android-review.googlesource.com/c/platform/system/sepolicy/+/534660",
+      "revId": "29fc85eeab3077a8aa8515e9326b4b39960df939",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
