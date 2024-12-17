@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "61555e58_6a388610",
+        "filename": "private/compat/34.0/34.0.ignore.cil",
+        "patchSetId": 4
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-12-17T00:11:41Z",
+      "side": 1,
+      "message": "Move this to `sysfs_202404` in `202404/202404.cil`. \n\n```\n(typeattributeset sysfs_202404 (sysfs sysfs_mem_sleep))\n```",
+      "range": {
+        "startLine": 57,
+        "startChar": 4,
+        "endLine": 57,
+        "endChar": 19
+      },
+      "revId": "05da1bd1d2bfd6c2e8a070ef69230c6f12ab1c95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5a256c02_ef5d55c3",
+        "filename": "private/genfs_contexts",
+        "patchSetId": 4
+      },
+      "lineNbr": 166,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-12-17T00:11:41Z",
+      "side": 1,
+      "message": "Add this entry to `compat/plat_sepolicy_genfs_202504.cil` to make this labelling optional.",
+      "range": {
+        "startLine": 162,
+        "startChar": 0,
+        "endLine": 166,
+        "endChar": 0
+      },
+      "revId": "05da1bd1d2bfd6c2e8a070ef69230c6f12ab1c95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2bc73e93_d12be4a0",
+        "filename": "private/shell.te",
+        "patchSetId": 4
+      },
+      "lineNbr": 445,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-12-17T00:11:41Z",
+      "side": 1,
+      "message": "remove",
+      "range": {
+        "startLine": 445,
+        "startChar": 0,
+        "endLine": 445,
+        "endChar": 31
+      },
+      "revId": "05da1bd1d2bfd6c2e8a070ef69230c6f12ab1c95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fe591e6f_41217f26",
+        "filename": "public/file.te",
+        "patchSetId": 4
+      },
+      "lineNbr": 133,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-12-17T00:11:41Z",
+      "side": 1,
+      "message": "add\n\n```\nuntil_board_api(202504, `\n    type sysfs_mem_sleep, fs_type, sysfs_type;\n\u0027)\n```\n\nto `private/file.te`",
+      "range": {
+        "startLine": 131,
+        "startChar": 0,
+        "endLine": 133,
+        "endChar": 2
+      },
+      "revId": "05da1bd1d2bfd6c2e8a070ef69230c6f12ab1c95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
