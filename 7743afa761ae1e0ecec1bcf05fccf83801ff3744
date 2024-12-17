@@ -46,6 +46,30 @@
       },
       "revId": "7743afa761ae1e0ecec1bcf05fccf83801ff3744",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "72567546_89cf7d30",
+        "filename": "public/te_macros",
+        "patchSetId": 1
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-12-17T00:41:12Z",
+      "side": 1,
+      "message": "I see several cases of `xxx:lnk_file read` without `xxx:file read`. Let me invite Jeff to fully understand this.",
+      "parentUuid": "599051a5_860b1322",
+      "range": {
+        "startLine": 206,
+        "startChar": 0,
+        "endLine": 206,
+        "endChar": 41
+      },
+      "revId": "7743afa761ae1e0ecec1bcf05fccf83801ff3744",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
