@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3903589f_bf59d984",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1944206
+      },
+      "writtenOn": "2024-12-17T02:30:37Z",
+      "side": 1,
+      "message": "Manually tested that `cf_x86_64_only_phone-next-userdebug` builds with this change - to ensure this resolves the presubmit failure on ag/30930267 (https://android-build.corp.google.com/test_investigate/invocation/I06900010345872488/test/TR16429552073254582/?ttab\u003dartifacts\u0026blocking\u003dblocking\u0026status\u003dnone)",
+      "revId": "24addd3553e50537b79f972afb060b65c704454f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
