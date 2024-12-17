@@ -1414,6 +1414,7 @@ ro.vndk.version u:object_r:vndk_prop:s0 exact string
 ro.vts.coverage u:object_r:vts_config_prop:s0 exact int
 
 vts.native_server.on u:object_r:vts_status_prop:s0 exact bool
+vts.native_server.off u:object_r:vts_status_prop:s0 exact bool
 
 wifi.active.interface     u:object_r:wifi_hal_prop:s0 exact string
 wifi.aware.interface      u:object_r:wifi_hal_prop:s0 exact string
