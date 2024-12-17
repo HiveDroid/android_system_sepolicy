@@ -34,6 +34,24 @@
       "parentUuid": "5e7a071e_5cd4b1c1",
       "revId": "ee1aaa0bc2ce1721d6ae71431804f5c4d80a51c2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8e9130b0_93ce5f59",
+        "filename": "private/service.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1944206
+      },
+      "writtenOn": "2024-12-17T00:53:12Z",
+      "side": 1,
+      "message": "was checking the build error locally - ty!",
+      "parentUuid": "93aabc81_34d5f0b6",
+      "revId": "ee1aaa0bc2ce1721d6ae71431804f5c4d80a51c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
