@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3ca0af4b_48aed2cf",
+        "filename": "private/system_server.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 1653,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-12-18T23:26:16Z",
+      "side": 1,
+      "message": "if needed, compliment this with a neverallow rule like this:\n\n```\nneverallow { domain -init -system_server } hint_manager_config_prop:property_service set;\n```",
+      "revId": "d4d3add3e2d7963467f3adbc04fb5faf1852d668",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
