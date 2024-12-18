@@ -22,6 +22,30 @@
       },
       "revId": "57f64813e8834477e454ef34d522239432d48dd5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b78630c8_f2e5e64b",
+        "filename": "prebuilts/api/34.0/private/property_contexts",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-12-18T20:01:25Z",
+      "side": 1,
+      "message": "Agreed. Do not update prebuilts in main. The lint error says as much.",
+      "parentUuid": "c3134fd3_353a3bf3",
+      "range": {
+        "startLine": 0,
+        "startChar": 0,
+        "endLine": 0,
+        "endChar": 0
+      },
+      "revId": "57f64813e8834477e454ef34d522239432d48dd5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
