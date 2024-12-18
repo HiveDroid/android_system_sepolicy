@@ -34,6 +34,24 @@
       "parentUuid": "3ca0af4b_48aed2cf",
       "revId": "d4d3add3e2d7963467f3adbc04fb5faf1852d668",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2a24f6a7_b5a29daa",
+        "filename": "private/system_server.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 1653,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-12-18T23:33:38Z",
+      "side": 1,
+      "message": "if you want shell to be able to write the prop only in debuggable builds, add ```userdebug_or_eng(`-shell\u0027)``` next to `-system_server`.",
+      "parentUuid": "70c6c470_1e3d4da7",
+      "revId": "d4d3add3e2d7963467f3adbc04fb5faf1852d668",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
