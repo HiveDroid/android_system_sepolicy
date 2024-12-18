@@ -70,6 +70,30 @@
       },
       "revId": "7743afa761ae1e0ecec1bcf05fccf83801ff3744",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "28786b82_fba11fdf",
+        "filename": "public/te_macros",
+        "patchSetId": 1
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-12-18T02:28:14Z",
+      "side": 1,
+      "message": "can we merge this as-is? early_virtmgr already does similar, and we can file a bug later if we really need to remove this permission.",
+      "parentUuid": "72567546_89cf7d30",
+      "range": {
+        "startLine": 206,
+        "startChar": 0,
+        "endLine": 206,
+        "endChar": 41
+      },
+      "revId": "7743afa761ae1e0ecec1bcf05fccf83801ff3744",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
