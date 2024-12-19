@@ -22,7 +22,9 @@ allow aconfigd {
     aconfig_storage_flags_metadata_file
 }:file create_file_perms;
 
-allow aconfigd aconfigd_socket:sock_file rw_file_perms;
+is_flag_disabled(RELEASE_DISABLE_SYSTEM_ACONFIGD_SOCKET, `
+  allow aconfigd aconfigd_socket:sock_file rw_file_perms;
+')
 
 # allow aconfigd to log to the kernel.
 allow aconfigd kmsg_device:chr_file w_file_perms;
