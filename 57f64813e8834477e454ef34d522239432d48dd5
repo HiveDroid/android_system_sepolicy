@@ -46,6 +46,30 @@
       },
       "revId": "57f64813e8834477e454ef34d522239432d48dd5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1de7fdd0_31aaacee",
+        "filename": "prebuilts/api/34.0/private/property_contexts",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3607732
+      },
+      "writtenOn": "2024-12-19T06:09:31Z",
+      "side": 1,
+      "message": "Removed prebuilts change on main and only kept private/property_contexts change on main.\nboth prebuilts and private change promoted on android14-tests-dev branch and below is the gerrit\nhttps://android-review.googlesource.com/c/platform/system/sepolicy/+/3425599",
+      "parentUuid": "b78630c8_f2e5e64b",
+      "range": {
+        "startLine": 0,
+        "startChar": 0,
+        "endLine": 0,
+        "endChar": 0
+      },
+      "revId": "57f64813e8834477e454ef34d522239432d48dd5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
