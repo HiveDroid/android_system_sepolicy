@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c82de250_3dd1570b",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1137063
+      },
+      "writtenOn": "2024-12-19T17:28:59Z",
+      "side": 1,
+      "message": "Add `Merged-In: I97cea064a649d8d2cd10dc7f06e82a1ea8b83bcc`",
+      "revId": "a9c567c0ea3ad676c6a86d8f86c314beca732941",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e84b6016_2700feb5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1137063
+      },
+      "writtenOn": "2024-12-19T17:28:59Z",
+      "side": 1,
+      "message": "In the future, please use the same Change-Id as the original change so that it shows up as a cherry-pick.",
+      "revId": "a9c567c0ea3ad676c6a86d8f86c314beca732941",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
