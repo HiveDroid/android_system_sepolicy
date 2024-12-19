@@ -156,7 +156,9 @@ type system_font_fallback_file, system_file_type, file_type;
 type sysfs_uprobe, fs_type, sysfs_type;
 
 # Type for aconfig daemon socket
+is_flag_disabled(RELEASE_DISABLE_SYSTEM_ACONFIGD_SOCKET, `
 type aconfigd_socket, file_type, coredomain_socket, mlstrustedobject;
+')
 
 # Type for aconfig mainline daemon socket
 type aconfigd_mainline_socket, file_type, coredomain_socket,  mlstrustedobject;
