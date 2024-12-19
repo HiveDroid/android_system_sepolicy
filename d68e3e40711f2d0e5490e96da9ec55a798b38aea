@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e3b81628_b5b56275",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-12-19T08:56:10Z",
+      "side": 1,
+      "message": "Minor nit, otherwise LGTM.",
+      "revId": "d68e3e40711f2d0e5490e96da9ec55a798b38aea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c081430b_8731cd30",
+        "filename": "private/property_contexts",
+        "patchSetId": 4
+      },
+      "lineNbr": 806,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2024-12-19T08:56:10Z",
+      "side": 1,
+      "message": "Please move this up to line 798 so we can keep this list alphabetically organized.",
+      "range": {
+        "startLine": 806,
+        "startChar": 10,
+        "endLine": 806,
+        "endChar": 25
+      },
+      "revId": "d68e3e40711f2d0e5490e96da9ec55a798b38aea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
