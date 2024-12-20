@@ -71,6 +71,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "85efadc2_c1555440",
+        "filename": "private/aconfigd.te",
+        "patchSetId": 7
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1882770
+      },
+      "writtenOn": "2024-12-20T22:13:28Z",
+      "side": 0,
+      "message": "Done",
+      "parentUuid": "d7f9192f_1f0efca4",
+      "range": {
+        "startLine": 35,
+        "startChar": 0,
+        "endLine": 35,
+        "endChar": 49
+      },
+      "revId": "5bec5893f09c2a3304019d9ce6f03cd8d014fa43",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "dfe07499_8832fe49",
@@ -84,6 +108,30 @@
       "writtenOn": "2024-12-20T22:10:52Z",
       "side": 0,
       "message": "This line wasn\u0027t deleted in the original and should be kept.",
+      "range": {
+        "startLine": 43,
+        "startChar": 0,
+        "endLine": 43,
+        "endChar": 46
+      },
+      "revId": "5bec5893f09c2a3304019d9ce6f03cd8d014fa43",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "caa737b9_68f223cb",
+        "filename": "private/aconfigd.te",
+        "patchSetId": 7
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1882770
+      },
+      "writtenOn": "2024-12-20T22:13:28Z",
+      "side": 0,
+      "message": "Done",
+      "parentUuid": "dfe07499_8832fe49",
       "range": {
         "startLine": 43,
         "startChar": 0,
