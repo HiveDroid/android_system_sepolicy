@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6d569a13_45260e24",
+        "filename": "private/system_server.te",
+        "patchSetId": 7
+      },
+      "lineNbr": 1568,
+      "author": {
+        "id": 1899520
+      },
+      "writtenOn": "2024-12-20T22:10:52Z",
+      "side": 1,
+      "message": "Could you move this above the previous section to better align with the original?",
+      "range": {
+        "startLine": 1566,
+        "startChar": 0,
+        "endLine": 1568,
+        "endChar": 96
+      },
+      "revId": "9708693ac505c73ec5e88c8af5de4287835cdc4f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
