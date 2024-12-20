@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c5c05207_0fb41c75",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 10
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1899520
+      },
+      "writtenOn": "2024-12-20T22:24:04Z",
+      "side": 1,
+      "message": "This can be removed, since this won\u0027t be automerged anywhere.",
+      "range": {
+        "startLine": 39,
+        "startChar": 0,
+        "endLine": 39,
+        "endChar": 52
+      },
+      "revId": "41d7cd5ee3effecdfec2dabebeed88afa2ee22dd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
