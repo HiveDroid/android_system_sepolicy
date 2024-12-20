@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2185e8b2_1afaebe1",
+        "filename": "private/shell.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 499,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-12-20T08:49:38Z",
+      "side": 1,
+      "message": "This makes me less worried, but I\u0027d like to hear from Jeffv.",
+      "range": {
+        "startLine": 499,
+        "startChar": 12,
+        "endLine": 499,
+        "endChar": 17
+      },
+      "revId": "9f9430b3af5455d539089b85502d871dfd54d33f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
