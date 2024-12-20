@@ -131,8 +131,10 @@ allow gmscore_app checkin_data_file:file create_file_perms;
 allow gmscore_app shell_data_file:file r_file_perms;
 allow gmscore_app shell_data_file:dir r_dir_perms;
 
-# allow gms core app write to aconfigd socket
-unix_socket_connect(gmscore_app, aconfigd, aconfigd);
+is_flag_disabled(RELEASE_DISABLE_SYSTEM_ACONFIGD_SOCKET, `
+  # allow gms core app write to aconfigd socket
+  unix_socket_connect(gmscore_app, aconfigd, aconfigd);
+')
 
 # allow gms core app write to aconfigd_mainline socket
 unix_socket_connect(gmscore_app, aconfigd_mainline, aconfigd_mainline);
