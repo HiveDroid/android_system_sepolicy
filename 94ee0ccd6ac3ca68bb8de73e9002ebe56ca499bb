@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "597b0e8c_844ec256",
+        "filename": "private/aconfigd.te",
+        "patchSetId": 9
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1899520
+      },
+      "writtenOn": "2024-12-20T22:19:21Z",
+      "side": 1,
+      "message": "These two lines should just be `# allow aconfigd to log to the kernel.`",
+      "range": {
+        "startLine": 28,
+        "startChar": 0,
+        "endLine": 29,
+        "endChar": 30
+      },
+      "revId": "94ee0ccd6ac3ca68bb8de73e9002ebe56ca499bb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
