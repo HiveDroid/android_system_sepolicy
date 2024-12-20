@@ -16,6 +16,23 @@
       "message": "Thiébaud could you please provide an owner review.",
       "revId": "22275c17488a3953b60d00566986daeb034dbc70",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9b5246c0_0b22305c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1042638
+      },
+      "writtenOn": "2024-12-20T00:59:07Z",
+      "side": 1,
+      "message": "Checked that `v2/android-virtual-infra/avd/avd_boot_health_check` is passing, there are no extra messages from SELinux during boot.",
+      "revId": "22275c17488a3953b60d00566986daeb034dbc70",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
