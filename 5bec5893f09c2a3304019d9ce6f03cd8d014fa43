@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "28e8002b_bb4d328e",
+        "filename": "private/aconfigd.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1899520
+      },
+      "writtenOn": "2024-12-20T21:33:30Z",
+      "side": 0,
+      "message": "The original CL didn\u0027t delete these lines; they were not present. Should these lines be left in this version unless the CL that removed them is CP\u0027d later?",
+      "range": {
+        "startLine": 24,
+        "startChar": 0,
+        "endLine": 26,
+        "endChar": 55
+      },
+      "revId": "5bec5893f09c2a3304019d9ce6f03cd8d014fa43",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2c519031_0f4afcbc",
+        "filename": "private/system_server.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 1567,
+      "author": {
+        "id": 1899520
+      },
+      "writtenOn": "2024-12-20T21:33:30Z",
+      "side": 0,
+      "message": "Your CL didn\u0027t remove these lines, so you shouldn\u0027t remove them here. It looks like they are for an unrelated service.",
+      "range": {
+        "startLine": 1565,
+        "startChar": 0,
+        "endLine": 1567,
+        "endChar": 96
+      },
+      "revId": "5bec5893f09c2a3304019d9ce6f03cd8d014fa43",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
