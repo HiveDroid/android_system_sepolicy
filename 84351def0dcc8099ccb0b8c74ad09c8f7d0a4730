@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8b882f01_e40bae54",
+        "filename": "apex/com.android.configinfrastructure-file_contexts",
+        "patchSetId": 3
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1882770
+      },
+      "writtenOn": "2024-12-20T21:57:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7009de03_eb886a32",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 50
+      },
+      "revId": "84351def0dcc8099ccb0b8c74ad09c8f7d0a4730",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "91e35156_77b33f61",
@@ -60,6 +84,30 @@
       "writtenOn": "2024-12-20T21:33:30Z",
       "side": 1,
       "message": "The original CL didn\u0027t add these lines.",
+      "range": {
+        "startLine": 37,
+        "startChar": 0,
+        "endLine": 43,
+        "endChar": 44
+      },
+      "revId": "84351def0dcc8099ccb0b8c74ad09c8f7d0a4730",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "41fb0e36_70d31301",
+        "filename": "private/aconfigd.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1882770
+      },
+      "writtenOn": "2024-12-20T21:57:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "268f7712_1c26a0e2",
       "range": {
         "startLine": 37,
         "startChar": 0,
