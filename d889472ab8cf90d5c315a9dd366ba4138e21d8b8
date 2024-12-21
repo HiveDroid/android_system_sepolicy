@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "764c4b07_69328117",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-12-21T01:56:29Z",
+      "side": 1,
+      "message": "Is this needed on hal_bluetooth_default, or could it be added on only some bluetooth HALs?",
+      "revId": "d889472ab8cf90d5c315a9dd366ba4138e21d8b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
