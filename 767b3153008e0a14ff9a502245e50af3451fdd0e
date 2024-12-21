@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4f95753f_92ab4d61",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-12-21T01:29:23Z",
+      "side": 1,
+      "message": "(lgtm, though Inseob knows new conditional style best)",
+      "revId": "767b3153008e0a14ff9a502245e50af3451fdd0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
