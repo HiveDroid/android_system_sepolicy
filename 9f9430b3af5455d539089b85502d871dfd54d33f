@@ -46,6 +46,30 @@
       },
       "revId": "9f9430b3af5455d539089b85502d871dfd54d33f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8cddb0c3_6b1068ce",
+        "filename": "private/shell.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 499,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-12-21T02:01:02Z",
+      "side": 1,
+      "message": "(shell, vendor processes, any other system processes except virtmgr need to avoid vsock until we have better selinux for this. \u0027self\u0027 is not great here, because it can create its own vsock, but it could be to any CID/port, based on Alan\u0027s analysis)",
+      "parentUuid": "4af78ac6_e5f2d665",
+      "range": {
+        "startLine": 499,
+        "startChar": 12,
+        "endLine": 499,
+        "endChar": 17
+      },
+      "revId": "9f9430b3af5455d539089b85502d871dfd54d33f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
