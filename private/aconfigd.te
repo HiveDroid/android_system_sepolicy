@@ -16,9 +16,29 @@ allow aconfigd {
     aconfig_storage_flags_metadata_file
 }:file create_file_perms;
 
+<<<<<<< HEAD   (6c51e3 [automerger skipped] Merge "Sepolicy setting for crosvm virt)
 # allow aconfigd to log to the kernel dmesg via a file descriptor
 # passed from init to aconfigd
 allow aconfigd kmsg_device:chr_file write;
+||||||| BASE
+allow aconfigd aconfigd_socket:unix_stream_socket { accept listen getattr read write };
+allow aconfigd aconfigd_socket:sock_file rw_file_perms;
+
+# allow aconfigd to access shell_data_file for atest
+userdebug_or_eng(`
+    allow aconfigd shell_data_file:dir search;
+    allow aconfigd shell_data_file:file { getattr read open map };
+')
+
+# allow aconfigd to log to the kernel.
+allow aconfigd kmsg_device:chr_file w_file_perms;
+=======
+allow aconfigd aconfigd_socket:unix_stream_socket { accept listen getattr read write };
+allow aconfigd aconfigd_socket:sock_file rw_file_perms;
+
+# allow aconfigd to log to the kernel.
+allow aconfigd kmsg_device:chr_file w_file_perms;
+>>>>>>> BRANCH (41d7cd SELinux update to support aconfigd_mainline process)
 
 # allow aconfigd to read vendor partition storage files
 allow aconfigd vendor_aconfig_storage_file:file r_file_perms;
@@ -27,6 +47,7 @@ allow aconfigd vendor_aconfig_storage_file:dir r_dir_perms;
 # allow aconfigd to read /apex dir
 allow aconfigd apex_mnt_dir:dir r_dir_perms;
 allow aconfigd apex_mnt_dir:file r_file_perms;
+<<<<<<< HEAD   (6c51e3 [automerger skipped] Merge "Sepolicy setting for crosvm virt)
 dontaudit aconfigd apex_info_file:file r_file_perms;
 
 ###
@@ -36,6 +57,9 @@ dontaudit aconfigd apex_info_file:file r_file_perms;
 # only init is allowed to enter the aconfigd domain
 neverallow { domain -init } aconfigd:process transition;
 neverallow * aconfigd:process dyntransition;
+||||||| BASE
+=======
+>>>>>>> BRANCH (41d7cd SELinux update to support aconfigd_mainline process)
 
 # Do not allow write access to boot/map storage files except, aconfigd and aconfigd_mainline.
 # These files are meant to serve flag reads for all processes. They are created by aconfigd (for

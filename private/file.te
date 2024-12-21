@@ -161,6 +161,9 @@ type aconfigd_socket, file_type, coredomain_socket, mlstrustedobject;
 # Type for aconfig mainline daemon socket
 type aconfigd_mainline_socket, file_type, coredomain_socket,  mlstrustedobject;
 
+# Type for aconfig mainline daemon socket
+type aconfigd_mainline_socket, file_type, coredomain_socket,  mlstrustedobject;
+
 # Type for /(system|system_ext|product)/etc/aconfig
 type system_aconfig_storage_file, system_file_type, file_type;
 
