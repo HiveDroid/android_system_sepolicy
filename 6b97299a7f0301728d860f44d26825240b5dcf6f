@@ -1,6 +1,29 @@
 {
   "comments": [
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "2edb210d_d033d91c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-12-21T01:44:58Z",
+      "side": 1,
+      "message": "hey, can you share a bit more details on this? It does copy configurations for quite a large number of things. Why would we not want to go this direction?\n\nI would want the variant, but something else to determine if it gets installed.\n\nWhat causes these to get installed? I see they are \u0027recovery: true\u0027 but nothing includes them in make files",
+      "range": {
+        "startLine": 9,
+        "startChar": 28,
+        "endLine": 9,
+        "endChar": 34
+      },
+      "revId": "6b97299a7f0301728d860f44d26825240b5dcf6f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "91396ada_d5befdb2",
