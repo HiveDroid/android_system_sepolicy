@@ -22,6 +22,30 @@
       },
       "revId": "9f9430b3af5455d539089b85502d871dfd54d33f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4af78ac6_e5f2d665",
+        "filename": "private/shell.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 499,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-12-21T01:59:52Z",
+      "side": 1,
+      "message": "If it\u0027s for VTS, let\u0027s use root. Let\u0027s not open up shell to random vsock. If shell needs a vsock connection to a VM, it should go through virtmgr, rather than using one directly. Very similar to b/310551734, shell should avoid direct access to vsock.",
+      "parentUuid": "2185e8b2_1afaebe1",
+      "range": {
+        "startLine": 499,
+        "startChar": 12,
+        "endLine": 499,
+        "endChar": 17
+      },
+      "revId": "9f9430b3af5455d539089b85502d871dfd54d33f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
