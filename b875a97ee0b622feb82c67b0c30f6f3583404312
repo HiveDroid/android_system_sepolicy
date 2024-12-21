@@ -33,6 +33,24 @@
       "message": "Well, should this be in aosp/main instead? This is the test branch.",
       "revId": "b875a97ee0b622feb82c67b0c30f6f3583404312",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9fb6fa51_3c956834",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-12-21T01:53:02Z",
+      "side": 1,
+      "message": "(partner devices could add this context in their own system sepolicy, right?, it shouldn\u0027t be needed here)",
+      "parentUuid": "a04a57fb_e064eeb9",
+      "revId": "b875a97ee0b622feb82c67b0c30f6f3583404312",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
