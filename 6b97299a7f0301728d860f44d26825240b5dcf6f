@@ -26,6 +26,30 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "9b9e478c_9cd8dc2a",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1962375
+      },
+      "writtenOn": "2024-12-23T18:36:27Z",
+      "side": 1,
+      "message": "These entries are actually listed in the make files, although not as `PRODUCT_PACKAGES`, [here](https://cs.android.com/android/platform/superproject/main/+/main:build/make/core/Makefile;l\u003d2487;drc\u003d66783fca85911af9da48d9b4f35a61b3873023e9). This change does not lead to any differences in the make side, but allows Soong to recognize that this module is installed in the recovery partition. There are [similar changes](https://android-review.git.corp.google.com/c/platform/system/sepolicy/+/2000470/2/contexts/Android.bp) that separates the platform variant and the recovery variant into separate modules, and this change follows the same pattern.\n\nWe may want to consider converting this into `PRODUCT_PACKAGES` in the future.",
+      "parentUuid": "2edb210d_d033d91c",
+      "range": {
+        "startLine": 9,
+        "startChar": 28,
+        "endLine": 9,
+        "endChar": 34
+      },
+      "revId": "6b97299a7f0301728d860f44d26825240b5dcf6f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "91396ada_d5befdb2",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 1
