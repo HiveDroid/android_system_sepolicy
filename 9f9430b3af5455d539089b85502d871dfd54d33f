@@ -70,6 +70,30 @@
       },
       "revId": "9f9430b3af5455d539089b85502d871dfd54d33f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "db2be27a_625d2366",
+        "filename": "private/shell.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 499,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2024-12-23T01:02:01Z",
+      "side": 1,
+      "message": "good to know that I can use root!",
+      "parentUuid": "8cddb0c3_6b1068ce",
+      "range": {
+        "startLine": 499,
+        "startChar": 12,
+        "endLine": 499,
+        "endChar": 17
+      },
+      "revId": "9f9430b3af5455d539089b85502d871dfd54d33f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
