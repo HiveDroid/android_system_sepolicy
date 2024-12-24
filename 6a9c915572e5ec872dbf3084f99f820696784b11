@@ -16,6 +16,24 @@
       "message": "I filed a bug for this, so you can add `Bug: 384777823`",
       "revId": "6a9c915572e5ec872dbf3084f99f820696784b11",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2ec1497d_38a6f962",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1409599
+      },
+      "writtenOn": "2024-12-24T13:59:11Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b5b56b27_b2783ca9",
+      "revId": "6a9c915572e5ec872dbf3084f99f820696784b11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
