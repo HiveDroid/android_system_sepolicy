@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8ad35c38_fe36e83f",
+        "filename": "public/file.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2024-12-25T00:33:55Z",
+      "side": 1,
+      "message": "This can go to private/file.te as you wouldn\u0027t want to make this type available to vendors.",
+      "range": {
+        "startLine": 19,
+        "startChar": 0,
+        "endLine": 19,
+        "endChar": 40
+      },
+      "revId": "d7a403d2d37ec494b30dbb242975770a11d7d9d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
