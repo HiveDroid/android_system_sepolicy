@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b9185aff_64bf6231",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 7
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1446383
+      },
+      "writtenOn": "2025-01-03T23:12:11Z",
+      "side": 1,
+      "message": "Make this a proper sentence maybe? Don\u0027t make it a continuation of the commit oneliner.",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 24
+      },
+      "revId": "31dc573ea4390227621f0d46dcc1d1d5f31962db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
