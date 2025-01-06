@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2949b4bb_ed286c0c",
+        "filename": "private/property.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1115498
+      },
+      "writtenOn": "2025-01-06T16:52:46Z",
+      "side": 1,
+      "message": "This feels a bit too much like duck-typing in SELinux for my taste. Can this be renamed `keystore_diagnostics_prop` or similar?",
+      "range": {
+        "startLine": 33,
+        "startChar": 21,
+        "endLine": 33,
+        "endChar": 40
+      },
+      "revId": "036a580dc9222087d7fb83e63844e42128485a8f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
