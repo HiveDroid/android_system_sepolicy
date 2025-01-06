@@ -46,6 +46,30 @@
       },
       "revId": "91572342c24d0de9a5812fb33269f13fa2fc4600",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "48b07948_75485428",
+        "filename": "build/soong/service_fuzzer_bindings.go",
+        "patchSetId": 4
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1899057
+      },
+      "writtenOn": "2025-01-06T23:28:09Z",
+      "side": 1,
+      "message": "the binding is here (https://android-review.git.corp.google.com/c/platform/packages/modules/Bluetooth/+/3407740/16/offload/leaudio/hci/service.rs).\nThe flow will come from HCI AIDL, declared here (https://android-review.git.corp.google.com/c/platform/hardware/interfaces/+/3343023/20/bluetooth/aidl/default/main.rs#46), and implemented here (https://android-review.git.corp.google.com/c/platform/packages/modules/Bluetooth/+/3407740/16/offload/hal/service.rs).\nThere is only Rust interpreted data going through this interface.",
+      "parentUuid": "751648e7_e01af23a",
+      "range": {
+        "startLine": 56,
+        "startChar": 77,
+        "endLine": 56,
+        "endChar": 96
+      },
+      "revId": "91572342c24d0de9a5812fb33269f13fa2fc4600",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
