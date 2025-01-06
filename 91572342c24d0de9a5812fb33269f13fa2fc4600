@@ -70,6 +70,30 @@
       },
       "revId": "91572342c24d0de9a5812fb33269f13fa2fc4600",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "64798f85_f31418ac",
+        "filename": "build/soong/service_fuzzer_bindings.go",
+        "patchSetId": 4
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2025-01-06T23:39:56Z",
+      "side": 1,
+      "message": "ack, please see last comment on other change, thanks!",
+      "parentUuid": "48b07948_75485428",
+      "range": {
+        "startLine": 56,
+        "startChar": 77,
+        "endLine": 56,
+        "endChar": 96
+      },
+      "revId": "91572342c24d0de9a5812fb33269f13fa2fc4600",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
