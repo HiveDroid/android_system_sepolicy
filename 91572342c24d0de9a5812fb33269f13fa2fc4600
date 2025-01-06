@@ -22,6 +22,30 @@
       },
       "revId": "91572342c24d0de9a5812fb33269f13fa2fc4600",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "751648e7_e01af23a",
+        "filename": "build/soong/service_fuzzer_bindings.go",
+        "patchSetId": 4
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1899057
+      },
+      "writtenOn": "2025-01-06T22:44:26Z",
+      "side": 1,
+      "message": "`IHciProxy` will be full safe Rust.\nExisting `IBluetoothHci` is not enabled (I don\u0027t know why), so I removed it.",
+      "parentUuid": "d1a851ae_7966fa8c",
+      "range": {
+        "startLine": 56,
+        "startChar": 77,
+        "endLine": 56,
+        "endChar": 96
+      },
+      "revId": "91572342c24d0de9a5812fb33269f13fa2fc4600",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
