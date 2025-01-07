@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "415b7e82_3fbd1399",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1951990
+      },
+      "writtenOn": "2025-01-07T23:00:36Z",
+      "side": 1,
+      "message": "Hi, Inseob, we added a new sys prop navigation_gesture to replace old one navigation_guesture to fix the typo. we shall remove the old one in a late release. Thanks",
+      "revId": "9a0417dd9dc1a51531797aae6544f915f129b2c9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
