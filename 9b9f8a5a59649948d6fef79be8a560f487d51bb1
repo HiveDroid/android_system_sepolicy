@@ -225,6 +225,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "587c4a45_ef93b9a8",
+        "filename": "public/virtual_camera.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1143408
+      },
+      "writtenOn": "2025-01-07T14:20:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "be3405fd_e1ee70e7",
+      "range": {
+        "startLine": 3,
+        "startChar": 22,
+        "endLine": 3,
+        "endChar": 28
+      },
+      "revId": "9b9f8a5a59649948d6fef79be8a560f487d51bb1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "edab4fbe_e39b34c8",
@@ -238,6 +262,30 @@
       "writtenOn": "2024-12-04T01:01:35Z",
       "side": 1,
       "message": "you\u0027ll need to edit `private/compat/202404/202404.ignore.cil`.",
+      "range": {
+        "startLine": 4,
+        "startChar": 0,
+        "endLine": 4,
+        "endChar": 44
+      },
+      "revId": "9b9f8a5a59649948d6fef79be8a560f487d51bb1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "536ea210_4e1d2403",
+        "filename": "public/virtual_camera.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1143408
+      },
+      "writtenOn": "2025-01-07T14:20:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "edab4fbe_e39b34c8",
       "range": {
         "startLine": 4,
         "startChar": 0,
