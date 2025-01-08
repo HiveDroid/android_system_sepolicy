@@ -16,6 +16,23 @@
       "message": "Hi, Inseob, we added a new sys prop navigation_gesture to replace old one navigation_guesture to fix the typo. we shall remove the old one in a late release. Thanks",
       "revId": "9a0417dd9dc1a51531797aae6544f915f129b2c9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2aaaf529_9aad2873",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1951990
+      },
+      "writtenOn": "2025-01-08T16:22:25Z",
+      "side": 1,
+      "message": "Hi, Thiebaud, Inseob is on vacation, could you review this CL ?   The accompany CL is ag/31143655.  Thanks",
+      "revId": "9a0417dd9dc1a51531797aae6544f915f129b2c9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
