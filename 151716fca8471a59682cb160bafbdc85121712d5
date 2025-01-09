@@ -22,6 +22,30 @@
       },
       "revId": "151716fca8471a59682cb160bafbdc85121712d5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1722274d_05ce7a6b",
+        "filename": "private/service.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1946972
+      },
+      "writtenOn": "2025-01-09T15:37:04Z",
+      "side": 1,
+      "message": "Yes - regular apps can check advanced protection status, and implement their own advanced protection behaviours.\n\nIt\u0027s install-time permission guarded, and all other APIs are hidden (+permission guarded).",
+      "parentUuid": "95934ddd_640ae284",
+      "range": {
+        "startLine": 67,
+        "startChar": 39,
+        "endLine": 67,
+        "endChar": 54
+      },
+      "revId": "151716fca8471a59682cb160bafbdc85121712d5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
