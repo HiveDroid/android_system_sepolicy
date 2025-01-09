@@ -56,6 +56,30 @@
       },
       "revId": "9a0417dd9dc1a51531797aae6544f915f129b2c9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "48e043c4_ae2b9a25",
+        "filename": "private/property_contexts",
+        "patchSetId": 1
+      },
+      "lineNbr": 1726,
+      "author": {
+        "id": 1951990
+      },
+      "writtenOn": "2025-01-09T15:32:08Z",
+      "side": 1,
+      "message": "Yep (so far, no test uses this prop, no backward compatibility issue)",
+      "parentUuid": "addf80b3_705949d2",
+      "range": {
+        "startLine": 1726,
+        "startChar": 35,
+        "endLine": 1726,
+        "endChar": 54
+      },
+      "revId": "9a0417dd9dc1a51531797aae6544f915f129b2c9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
