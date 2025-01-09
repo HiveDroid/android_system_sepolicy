@@ -119,6 +119,8 @@ def match_path(path: str, matcher: Matcher) -> bool:
             return path.startswith('./bin/') and not path.endswith('/')
         case MatchPred(pred):
             return pred(path)
+        case _:
+            sys.exit(f'unknown matcher: {matcher}')
 
 
 def check_rule(pol, path: str, tcontext: str, rule: Rule) -> List[str]:
@@ -191,7 +193,7 @@ def system_vendor_rule(partition):
     def pred(path):
         return path not in exceptions
 
-    return pred, HasAttr(base_attr_for(partition))
+    return MatchPred(pred), HasAttr(base_attr_for(partition))
 
 
 def check_line(pol: policy.Policy, line: str, rules) -> List[str]:
