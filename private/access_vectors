@@ -726,6 +726,7 @@ class keystore_key # No longer used
 class keystore2
 {
 	add_auth
+	boot_completed
 	change_password
 	change_user
 	clear_ns

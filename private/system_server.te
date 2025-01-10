@@ -1037,6 +1037,7 @@ add_service(system_server, batteryproperties_service)
 
 allow system_server keystore:keystore2 {
 	add_auth
+	boot_completed
 	change_password
 	change_user
 	clear_ns
