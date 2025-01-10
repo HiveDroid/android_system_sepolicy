@@ -22,6 +22,30 @@
       },
       "revId": "91422cd5c4f88f3c7c37e7a8770fd48067dd01a1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3806d227_f4c0aa8f",
+        "filename": "tests/apex_sepolicy_tests.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 196,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2025-01-10T01:25:00Z",
+      "side": 1,
+      "message": "thank you for catching it fast :)",
+      "parentUuid": "86c19b30_f943769f",
+      "range": {
+        "startLine": 196,
+        "startChar": 11,
+        "endLine": 196,
+        "endChar": 20
+      },
+      "revId": "91422cd5c4f88f3c7c37e7a8770fd48067dd01a1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
