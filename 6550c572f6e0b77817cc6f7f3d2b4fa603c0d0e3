@@ -20,6 +20,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "5b93490c_40705572",
+        "filename": "private/virtual_camera.te",
+        "patchSetId": 5
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2025-01-13T13:42:59Z",
+      "side": 1,
+      "message": "This too",
+      "range": {
+        "startLine": 4,
+        "startChar": 16,
+        "endLine": 4,
+        "endChar": 22
+      },
+      "revId": "6550c572f6e0b77817cc6f7f3d2b4fa603c0d0e3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "7f76ed7f_113e24cb",
         "filename": "public/virtual_camera.te",
         "patchSetId": 5
