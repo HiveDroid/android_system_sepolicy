@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2d8a681a_4c59dcc7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2025-01-13T13:42:40Z",
+      "side": 1,
+      "message": "Unfortunately, 202504 finalization is already done (ag/31218926) - submitting this will break 202504 builds.",
+      "revId": "6550c572f6e0b77817cc6f7f3d2b4fa603c0d0e3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7f76ed7f_113e24cb",
+        "filename": "public/virtual_camera.te",
+        "patchSetId": 5
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2025-01-13T13:42:40Z",
+      "side": 1,
+      "message": "This isn\u0027t updated to 202504.",
+      "range": {
+        "startLine": 3,
+        "startChar": 22,
+        "endLine": 3,
+        "endChar": 28
+      },
+      "revId": "6550c572f6e0b77817cc6f7f3d2b4fa603c0d0e3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
