@@ -56,6 +56,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "62815c75_8f3a30a8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2025-01-14T01:07:23Z",
+      "side": 1,
+      "message": "Thanks. We should also make it so that that test happens as part of the build finalization scripts.",
+      "parentUuid": "372173fc_e84b1be0",
+      "revId": "6550c572f6e0b77817cc6f7f3d2b4fa603c0d0e3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "5b93490c_40705572",
         "filename": "private/virtual_camera.te",
         "patchSetId": 5
