@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ec926566_00795a2f",
+        "filename": "private/domain.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 2278,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2025-01-14T17:57:07Z",
+      "side": 1,
+      "message": "TODO - make CF-only b/347661724#comment16",
+      "range": {
+        "startLine": 2278,
+        "startChar": 0,
+        "endLine": 2278,
+        "endChar": 31
+      },
+      "revId": "8abf7e31c84a4e07fad826024b86bb3f743e7a6f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
