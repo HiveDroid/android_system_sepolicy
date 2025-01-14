@@ -38,6 +38,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "372173fc_e84b1be0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2025-01-14T01:06:31Z",
+      "side": 1,
+      "message": "on internal branch we should turn on 202504 freeze test. I\u0027ll be working on it",
+      "parentUuid": "678473df_e8aedff5",
+      "revId": "6550c572f6e0b77817cc6f7f3d2b4fa603c0d0e3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "5b93490c_40705572",
         "filename": "private/virtual_camera.te",
         "patchSetId": 5
