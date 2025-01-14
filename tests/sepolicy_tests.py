@@ -162,18 +162,15 @@ def TestCoredomainViolations(test_policy):
     return ret
 
 def TestViolatorAttribute(test_policy, attribute):
-    # TODO(b/113124961): re-enable once all violator attributes are removed.
-    return ""
+    ret = ""
+    return ret
 
-    # ret = ""
-    # return ret
-
-    # violators = test_policy.DomainsWithAttribute(attribute)
-    # if len(violators) > 0:
-    #    ret += "SELinux: The following domains violate the Treble ban "
-    #    ret += "against use of the " + attribute + " attribute: "
-    #    ret += " ".join(str(x) for x in sorted(violators)) + "\n"
-    # return ret
+    violators = test_policy.DomainsWithAttribute(attribute)
+    if len(violators) > 0:
+       ret += "SELinux: The following domains violate the Treble ban "
+       ret += "against use of the " + attribute + " attribute: "
+       ret += " ".join(str(x) for x in sorted(violators)) + "\n"
+    return ret
 
 def TestViolatorAttributes(test_policy):
     ret = ""
