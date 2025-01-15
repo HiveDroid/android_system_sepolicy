@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "58ac3196_3e882885",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1115498
+      },
+      "writtenOn": "2025-01-15T18:39:38Z",
+      "side": 1,
+      "message": "You\u0027re coming in after the SEPolicy API freeze, so you\u0027ll need to alter the bits in prebuilts/ if you want to check this in.",
+      "revId": "6b0bee4fd2a97339b2e2fff2c2e986dc402f9de1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
