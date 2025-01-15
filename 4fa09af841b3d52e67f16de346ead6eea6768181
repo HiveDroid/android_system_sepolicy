@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ddf8d2fc_0c57b0d8",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1290458
+      },
+      "writtenOn": "2025-01-15T01:36:18Z",
+      "side": 1,
+      "message": "In internal gerrit. https://googleplex-android-review.git.corp.google.com/q/topic:%22tim-testing%22",
+      "parentUuid": "a041c322_680a0e2f",
+      "range": {
+        "startLine": 9,
+        "startChar": 54,
+        "endLine": 10,
+        "endChar": 56
+      },
+      "revId": "4fa09af841b3d52e67f16de346ead6eea6768181",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "25ffe3be_88937ec5",
@@ -61,6 +85,30 @@
       "side": 1,
       "message": "+1",
       "parentUuid": "25ffe3be_88937ec5",
+      "range": {
+        "startLine": 10,
+        "startChar": 0,
+        "endLine": 10,
+        "endChar": 44
+      },
+      "revId": "4fa09af841b3d52e67f16de346ead6eea6768181",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4f283f07_41e6866d",
+        "filename": "private/tradeinmode.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1290458
+      },
+      "writtenOn": "2025-01-15T01:36:18Z",
+      "side": 1,
+      "message": "Unfortunately, it is indeed needed on user builds for CTS/GTS-as-root testing.",
+      "parentUuid": "c684e9e7_5d88f86c",
       "range": {
         "startLine": 10,
         "startChar": 0,
