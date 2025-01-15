@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a0b27887_761820c6",
+        "filename": "microdroid/system/private/adbd.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2025-01-15T23:57:42Z",
+      "side": 1,
+      "message": "microdroid doesn\u0027t support Android apps. Did you add this to fix an actual denial in Microdroid, or just for the symmetry?",
+      "range": {
+        "startLine": 68,
+        "startChar": 0,
+        "endLine": 68,
+        "endChar": 31
+      },
+      "revId": "4eebc5455448d1d49840ca5348b8c972f79dbac4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
