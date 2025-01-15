@@ -63,3 +63,6 @@ dontaudit adbd { ctl_default_prop ctl_start_prop }:property_service set;
 
 # only adbd can transition to su.
 neverallow {domain -adbd} su:process { transition dyntransition };
+
+# allow adbd to check if an app is frozen
+allow adbd cgroup_v2:file read;
