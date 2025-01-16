@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "187f1d64_90462ae7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1882601
+      },
+      "writtenOn": "2025-01-16T01:40:33Z",
+      "side": 1,
+      "message": "Note that this also requires changes in the [rc file](http://ag/31327722).\n\nLet me know if that sounds correct.",
+      "revId": "b2b9995b7c49c0c0d65190fab71bb4e473298e18",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
