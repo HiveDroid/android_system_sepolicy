@@ -22,6 +22,30 @@
       },
       "revId": "0df76460ef3fbbf8b5ca81c2d1df25eee232180a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d1c052db_1ab38f91",
+        "filename": "private/domain.te",
+        "patchSetId": 4
+      },
+      "lineNbr": 2267,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2025-01-17T18:33:01Z",
+      "side": 1,
+      "message": "I wanted to make this independent of the version bump.\n\nNeed to run more ABTD tests today, to make sure everything really is fixed, then will submit.\n\nP.S. do you have cleanup bugs for starting_at_board_api_level?",
+      "parentUuid": "a67b7751_5e623d07",
+      "range": {
+        "startLine": 2267,
+        "startChar": 0,
+        "endLine": 2267,
+        "endChar": 31
+      },
+      "revId": "0df76460ef3fbbf8b5ca81c2d1df25eee232180a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
