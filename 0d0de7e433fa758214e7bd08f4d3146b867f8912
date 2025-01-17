@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "49707758_a6cd3fb7",
+        "filename": "public/ioctl_macros",
+        "patchSetId": 1
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2025-01-17T07:29:41Z",
+      "side": 1,
+      "message": "This change is fine, no action needed, but something to think about...\n\nAre we eventually going to want to targetSdk deprecate some (or all?) of these ioctls? Should we separate those out so that we can start to grant the minimum set needed?",
+      "range": {
+        "startLine": 82,
+        "startChar": 42,
+        "endLine": 82,
+        "endChar": 65
+      },
+      "revId": "0d0de7e433fa758214e7bd08f4d3146b867f8912",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
