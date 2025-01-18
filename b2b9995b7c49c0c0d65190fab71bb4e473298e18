@@ -16,6 +16,29 @@
       "message": "Note that this also requires changes in the [rc file](http://ag/31327722).\n\nLet me know if that sounds correct.",
       "revId": "b2b9995b7c49c0c0d65190fab71bb4e473298e18",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5aafbe31_7d375de1",
+        "filename": "private/wifi_mainline_supplicant.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2025-01-18T15:07:11Z",
+      "side": 1,
+      "message": "I hate to get greedy, but is there any reason why we can\u0027t also start with the proper gids and remove this as well?",
+      "range": {
+        "startLine": 8,
+        "startChar": 66,
+        "endLine": 8,
+        "endChar": 72
+      },
+      "revId": "b2b9995b7c49c0c0d65190fab71bb4e473298e18",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
