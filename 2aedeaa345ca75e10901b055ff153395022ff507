@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ef0a6d04_777b0807",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3838571
+      },
+      "writtenOn": "2025-01-18T06:48:50Z",
+      "side": 1,
+      "message": "https://android-review.googlesource.com/dashboard/self",
+      "revId": "2aedeaa345ca75e10901b055ff153395022ff507",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
