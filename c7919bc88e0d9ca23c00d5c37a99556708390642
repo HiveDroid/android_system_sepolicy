@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5ca3f875_70cdece5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2025-01-20T12:31:22Z",
+      "side": 1,
+      "message": "Pixel or Google-specific sepolicy shouldn\u0027t be here which is common to all Android devices. Could you move this to the sepolicy directory of the device/chipset you are working on?",
+      "revId": "c7919bc88e0d9ca23c00d5c37a99556708390642",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
