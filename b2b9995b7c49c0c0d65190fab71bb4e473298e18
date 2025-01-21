@@ -105,6 +105,30 @@
       },
       "revId": "b2b9995b7c49c0c0d65190fab71bb4e473298e18",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3da3aab8_b5e54679",
+        "filename": "private/wifi_mainline_supplicant.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2025-01-21T19:12:36Z",
+      "side": 1,
+      "message": "Maybe now I\u0027m asking for too much, but what about regular wifi_supplicant?",
+      "parentUuid": "9c169666_f3833001",
+      "range": {
+        "startLine": 8,
+        "startChar": 66,
+        "endLine": 8,
+        "endChar": 72
+      },
+      "revId": "b2b9995b7c49c0c0d65190fab71bb4e473298e18",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
