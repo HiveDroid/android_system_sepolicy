@@ -39,6 +39,30 @@
       },
       "revId": "b2b9995b7c49c0c0d65190fab71bb4e473298e18",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "800eb722_0dc80d21",
+        "filename": "private/wifi_mainline_supplicant.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1882601
+      },
+      "writtenOn": "2025-01-21T18:42:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5aafbe31_7d375de1",
+      "range": {
+        "startLine": 8,
+        "startChar": 66,
+        "endLine": 8,
+        "endChar": 72
+      },
+      "revId": "b2b9995b7c49c0c0d65190fab71bb4e473298e18",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
