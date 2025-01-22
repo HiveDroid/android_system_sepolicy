@@ -34,6 +34,24 @@
       "parentUuid": "09aa273d_cd114ced",
       "revId": "c200caf5e3f9d10ea8b0f26cbf307c80f9db7310",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d19e2261_5aa33091",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2025-01-22T21:26:20Z",
+      "side": 1,
+      "message": "According to the Automerger Linter, this will still merge into main. Should \"DO NOT MERGE ANYWHERE\" be used instead?",
+      "parentUuid": "e89b0c9f_2439fe62",
+      "revId": "c200caf5e3f9d10ea8b0f26cbf307c80f9db7310",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
