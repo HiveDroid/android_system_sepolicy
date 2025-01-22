@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "09aa273d_cd114ced",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2025-01-22T00:32:31Z",
+      "side": 1,
+      "message": "We would need a DO NOT MERGE for this change (i.e., we make sure that CTS supports both cases, but the main branch doesn\u0027t have to). So this change should not trickle down to main. Thanks.",
+      "revId": "c200caf5e3f9d10ea8b0f26cbf307c80f9db7310",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
