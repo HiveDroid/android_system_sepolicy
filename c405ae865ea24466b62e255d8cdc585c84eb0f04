@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c0b5f8e0_72449879",
+        "filename": "tools/sepolicy_generate_compat.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 118,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2025-01-22T09:32:01Z",
+      "side": 1,
+      "message": "tip: this can be simplified if we used `dump` instead of `cat` above.",
+      "range": {
+        "startLine": 115,
+        "startChar": 0,
+        "endLine": 118,
+        "endChar": 41
+      },
+      "revId": "c405ae865ea24466b62e255d8cdc585c84eb0f04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
