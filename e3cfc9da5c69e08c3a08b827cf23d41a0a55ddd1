@@ -94,6 +94,30 @@
       },
       "revId": "e3cfc9da5c69e08c3a08b827cf23d41a0a55ddd1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c5862b24_a6a55eed",
+        "filename": "private/network_stack.te",
+        "patchSetId": 4
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1003247
+      },
+      "writtenOn": "2025-01-22T04:46:54Z",
+      "side": 1,
+      "message": "ok, I think I understand this better now,\nhttps://android-review.git.corp.google.com/c/platform/system/sepolicy/+/3460721\nwill presumably actually fix this for real.",
+      "parentUuid": "55694fcc_4c92457e",
+      "range": {
+        "startLine": 56,
+        "startChar": 0,
+        "endLine": 56,
+        "endChar": 9
+      },
+      "revId": "e3cfc9da5c69e08c3a08b827cf23d41a0a55ddd1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
