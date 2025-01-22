@@ -46,6 +46,30 @@
       },
       "revId": "e3cfc9da5c69e08c3a08b827cf23d41a0a55ddd1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "db745157_a30b3b39",
+        "filename": "private/network_stack.te",
+        "patchSetId": 4
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1003247
+      },
+      "writtenOn": "2025-01-22T04:22:33Z",
+      "side": 1,
+      "message": "I\u0027m guessing the triggering rules are\n\nhttps://source.corp.google.com/search?q\u003dfile:%5B.%5Dte%20auditallow.*proc_net%20-file:prebuilts\u0026sq\u003drepo:android%2Fplatform%2Fsuperproject%2Fmain%20b:main\n\nandroid/platform/superproject/main\nmain\nsystem/sepolicy/private/preopt2cachename.te\n\nuserdebug_or_eng(`\n  auditallow preopt2cachename proc_net_type:{ dir file lnk_file } { getattr open read };\n\u0027)\nandroid/platform/superproject/main\nmain\nsystem/sepolicy/private/platform_app.te\n\nuserdebug_or_eng(`\n  auditallow platform_app proc_net_type:{ dir file lnk_file } { getattr open read };\n\u0027)",
+      "parentUuid": "700cdbc1_2cb399ff",
+      "range": {
+        "startLine": 56,
+        "startChar": 0,
+        "endLine": 56,
+        "endChar": 9
+      },
+      "revId": "e3cfc9da5c69e08c3a08b827cf23d41a0a55ddd1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
