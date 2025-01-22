@@ -52,6 +52,24 @@
       "parentUuid": "8ab99882_c64bc177",
       "revId": "81d819427901e5ddc6e4382a1a7c269de2c20797",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2ca5a4d2_4b9ef3e0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003247
+      },
+      "writtenOn": "2025-01-22T00:56:12Z",
+      "side": 1,
+      "message": "stuff like\n\n[   24.702150] type\u003d1400 audit(1737487536.888:137): avc:  granted  { read } for  comm\u003d\"IpClient.wlan0\" name\u003d\"igmp\" dev\u003d\"proc\" ino\u003d4026532049 scontext\u003du:r:network_stack:s0 tcontext\u003du:object_r:proc_net:s0 tclass\u003dfile\n[   24.703226] type\u003d1400 audit(1737487536.888:137): avc:  granted  { read open } for  comm\u003d\"IpClient.wlan0\" path\u003d\"/proc/2483/net/igmp\" dev\u003d\"proc\" ino\u003d4026532049 scontext\u003du:r:network_stack:s0 tcontext\u003du:object_r:proc_net:s0 tclass\u003dfile\n[   24.705928] type\u003d1400 audit(1737487536.896:138): avc:  granted  { getattr } for  comm\u003d\"IpClient.wlan0\" path\u003d\"/proc/2483/net/igmp\" dev\u003d\"proc\" ino\u003d4026532049 scontext\u003du:r:network_stack:s0 tcontext\u003du:object_r:proc_net:s0 tclass\u003dfile\n\nbut this is *just* about igmp, there\u0027s much more",
+      "parentUuid": "a3690440_6c99db4c",
+      "revId": "81d819427901e5ddc6e4382a1a7c269de2c20797",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
