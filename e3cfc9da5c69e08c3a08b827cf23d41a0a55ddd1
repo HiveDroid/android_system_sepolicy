@@ -1,5 +1,29 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ac7384bc_651f997e",
+        "filename": "private/network_stack.te",
+        "patchSetId": 4
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2025-01-22T03:59:08Z",
+      "side": 1,
+      "message": "this doesn\u0027t grant access to the files. it still denies the access, but in a silent way. \n\nin the commit message, it is said that it \"needs\" to read the files. is reading the files critical for the process?",
+      "range": {
+        "startLine": 56,
+        "startChar": 0,
+        "endLine": 56,
+        "endChar": 9
+      },
+      "revId": "e3cfc9da5c69e08c3a08b827cf23d41a0a55ddd1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
