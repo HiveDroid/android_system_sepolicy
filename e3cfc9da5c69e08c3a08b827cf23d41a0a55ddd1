@@ -70,6 +70,30 @@
       },
       "revId": "e3cfc9da5c69e08c3a08b827cf23d41a0a55ddd1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "55694fcc_4c92457e",
+        "filename": "private/network_stack.te",
+        "patchSetId": 4
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1003247
+      },
+      "writtenOn": "2025-01-22T04:27:42Z",
+      "side": 1,
+      "message": "hmm, and apparently this CL doesn\u0027t actually work... I still see:\n\n$ adbz shell dmesg | egrep \u0027avc: +granted \u0027 | cut -d: -f3-\n avc:  granted  { read } for  comm\u003d\"rkstack.process\" name\u003d\"psched\" dev\u003d\"proc\" ino\u003d4026532021 scontext\u003du:r:network_stack:s0 tcontext\u003du:object_r:proc_net:s0 tclass\u003dfile\n avc:  granted  { read open } for  comm\u003d\"rkstack.process\" path\u003d\"/proc/2458/net/psched\" dev\u003d\"proc\" ino\u003d4026532021 scontext\u003du:r:network_stack:s0 tcontext\u003du:object_r:proc_net:s0 tclass\u003dfile\n avc:  granted  { getattr } for  comm\u003d\"rkstack.process\" path\u003d\"/proc/2458/net/psched\" dev\u003d\"proc\" ino\u003d4026532021 scontext\u003du:r:network_stack:s0 tcontext\u003du:object_r:proc_net:s0 tclass\u003dfile\n avc:  granted  { read } for  comm\u003d\"IpClient.wlan0\" name\u003d\"anycast6\" dev\u003d\"proc\" ino\u003d4026532158 scontext\u003du:r:network_stack:s0 tcontext\u003du:object_r:proc_net:s0 tclass\u003dfile\n avc:  granted  { read open } for  comm\u003d\"IpClient.wlan0\" path\u003d\"/proc/2458/net/anycast6\" dev\u003d\"proc\" ino\u003d4026532158 scontext\u003du:r:network_stack:s0 tcontext\u003du:object_r:proc_net:s0 tclass\u003dfile\n avc:  granted  { read } for  comm\u003d\"IpClient.wlan0\" name\u003d\"anycast6\" dev\u003d\"proc\" ino\u003d4026532158 scontext\u003du:r:network_stack:s0 tcontext\u003du:object_r:proc_net:s0 tclass\u003dfile\n avc:  granted  { read open } for  comm\u003d\"IpClient.wlan0\" path\u003d\"/proc/2458/net/anycast6\" dev\u003d\"proc\" ino\u003d4026532158 scontext\u003du:r:network_stack:s0 tcontext\u003du:object_r:proc_net:s0 tclass\u003dfile\n avc:  granted  { read } for  comm\u003d\"IpClient.wlan0\" name\u003d\"ip_default_ttl\" dev\u003d\"proc\" ino\u003d35686 scontext\u003du:r:network_stack:s0 tcontext\u003du:object_r:proc_net:s0 tclass\u003dfile\n avc:  granted  { read open } for  comm\u003d\"IpClient.wlan0\" path\u003d\"/proc/sys/net/ipv4/ip_default_ttl\" dev\u003d\"proc\" ino\u003d35686 scontext\u003du:r:network_stack:s0 tcontext\u003du:object_r:proc_net:s0 tclass\u003dfile",
+      "parentUuid": "db745157_a30b3b39",
+      "range": {
+        "startLine": 56,
+        "startChar": 0,
+        "endLine": 56,
+        "endChar": 9
+      },
+      "revId": "e3cfc9da5c69e08c3a08b827cf23d41a0a55ddd1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
