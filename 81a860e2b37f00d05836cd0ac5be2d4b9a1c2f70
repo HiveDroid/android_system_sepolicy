@@ -16,6 +16,23 @@
       "message": "adbz shell dmesg | egrep \u0027avc: +granted \u0027 | cut -d: -f3-\n\nis now not seeing avc grants for network_stack proc_net\n\nwhere previously we had various stuff like\n\navc: granted { read } for comm\u003d\"rkstack.process\" name\u003d\"psched\" dev\u003d\"proc\" ino\u003d4026532021 scontext\u003du:r:network_stack:s0 tcontext\u003du:object_r:proc_net:s0 tclass\u003dfile",
       "revId": "81a860e2b37f00d05836cd0ac5be2d4b9a1c2f70",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "58f3cbea_536fb8f6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2025-01-22T05:13:08Z",
+      "side": 1,
+      "message": "This looke fine!",
+      "revId": "81a860e2b37f00d05836cd0ac5be2d4b9a1c2f70",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
