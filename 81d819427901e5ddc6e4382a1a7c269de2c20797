@@ -16,6 +16,24 @@
       "message": "Is it possible to prevent this access in the code instead? As it can be hard to track down why code is failing to access dontaudit files",
       "revId": "81d819427901e5ddc6e4382a1a7c269de2c20797",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8ab99882_c64bc177",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1758351
+      },
+      "writtenOn": "2025-01-22T00:54:04Z",
+      "side": 1,
+      "message": "The code needs to read the procfs to get various kinds of kernel state information to program the APF filter to do offloads correctly.\n\nFor some of this information, the only way to get it is by reading procfs, for example /proc/net/igmp.\n\nI may lacking knowledge, what is the orignally purpose for auditing network stack from accessing /proc/net/* ?",
+      "parentUuid": "e9b62e79_69a86a1e",
+      "revId": "81d819427901e5ddc6e4382a1a7c269de2c20797",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
