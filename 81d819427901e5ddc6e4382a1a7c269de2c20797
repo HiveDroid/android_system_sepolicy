@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e9b62e79_69a86a1e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2025-01-22T00:25:10Z",
+      "side": 1,
+      "message": "Is it possible to prevent this access in the code instead? As it can be hard to track down why code is failing to access dontaudit files",
+      "revId": "81d819427901e5ddc6e4382a1a7c269de2c20797",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
