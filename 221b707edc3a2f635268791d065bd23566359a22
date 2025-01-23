@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a43c7baa_676fb4bb",
+        "filename": "compat/plat_sepolicy_genfs_202604.cil",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2025-01-23T02:05:32Z",
+      "side": 1,
+      "message": "should we make these inherit the previous automatically or no?",
+      "range": {
+        "startLine": 1,
+        "startChar": 35,
+        "endLine": 3,
+        "endChar": 0
+      },
+      "revId": "221b707edc3a2f635268791d065bd23566359a22",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
