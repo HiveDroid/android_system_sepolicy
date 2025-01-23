@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "84befaad_e414552e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2025-01-23T06:44:17Z",
+      "side": 1,
+      "message": "LGTM once the build errors are addressed.",
+      "revId": "9232591e301526f876e24efb07a9f2494965e4f7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5ce3b4b3_d92aa51a",
+        "filename": "public/overlay_remounter.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2025-01-23T06:44:17Z",
+      "side": 1,
+      "message": "There doesn\u0027t appear to be any reason for this to be in public policy.\n\nConveniently, moving it to private policy will fix the (legitimate) build errors that you\u0027re seeing.",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 43
+      },
+      "revId": "9232591e301526f876e24efb07a9f2494965e4f7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
