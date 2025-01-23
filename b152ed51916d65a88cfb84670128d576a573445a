@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9f5d58bd_8e157431",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1531946
+      },
+      "writtenOn": "2025-01-23T19:58:38Z",
+      "side": 1,
+      "message": "Thiébaud, could you please help cr+2 if no further concerns?",
+      "revId": "b152ed51916d65a88cfb84670128d576a573445a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
