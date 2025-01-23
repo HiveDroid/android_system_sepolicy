@@ -521,6 +521,7 @@ coredomainAllowlist = {
         # TODO(b/152813275): need to avoid allowlist for rootdir
         "modprobe",
         "slideshow",
+        "overlay_remounter",
         }
 
 class scontext:
