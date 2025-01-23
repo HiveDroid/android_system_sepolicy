@@ -41,6 +41,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3fa6ef17_e771fb31",
+        "filename": "private/kernel.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 156,
+      "author": {
+        "id": 1044551
+      },
+      "writtenOn": "2025-01-23T18:11:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "677f0980_c17dbd4a",
+      "range": {
+        "startLine": 156,
+        "startChar": 8,
+        "endLine": 156,
+        "endChar": 14
+      },
+      "revId": "9232591e301526f876e24efb07a9f2494965e4f7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5ce3b4b3_d92aa51a",
@@ -78,6 +102,30 @@
       "side": 1,
       "message": "+1",
       "parentUuid": "5ce3b4b3_d92aa51a",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 43
+      },
+      "revId": "9232591e301526f876e24efb07a9f2494965e4f7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7a524f20_6a95433b",
+        "filename": "public/overlay_remounter.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1044551
+      },
+      "writtenOn": "2025-01-23T18:11:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b86d35a3_ddabfd16",
       "range": {
         "startLine": 1,
         "startChar": 0,
