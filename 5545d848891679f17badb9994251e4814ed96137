@@ -1,0 +1,45 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a3dcdfb0_89fe14c8",
+        "filename": "tests/policy.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 524,
+      "author": {
+        "id": 1044551
+      },
+      "writtenOn": "2025-01-23T22:54:24Z",
+      "side": 1,
+      "message": "There was a presubmit failure like this:\n\npaullawrence@paullawrence:~/code/androids/main$ m out/soong/.intermediates/system/sepolicy/sepolicy_test/android_common/gen/sepolicy_test\n\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\nPLATFORM_VERSION_CODENAME\u003dBaklava\nPLATFORM_VERSION\u003dBaklava\nTARGET_PRODUCT\u003dlynx\nTARGET_BUILD_VARIANT\u003duserdebug\nTARGET_ARCH\u003darm64\nTARGET_ARCH_VARIANT\u003darmv8-2a\nTARGET_CPU_VARIANT\u003dcortex-a55\nTARGET_2ND_ARCH\u003darm\nTARGET_2ND_ARCH_VARIANT\u003darmv8-a\nTARGET_2ND_CPU_VARIANT\u003dgeneric\nHOST_OS\u003dlinux\nHOST_OS_EXTRA\u003dLinux-6.10.11-1rodete2-amd64-x86_64-Debian-GNU/Linux-rodete\nHOST_CROSS_OS\u003dwindows\nBUILD_ID\u003dMAIN\nOUT_DIR\u003dout\n\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\n[100% 12/12 8s remaining] //system/sepolicy:sepolicy_test generate sepolicy_test [common]\nFAILED: out/soong/.intermediates/system/sepolicy/sepolicy_test/android_common/gen/sepolicy_test\nout/host/linux-x86/bin/sbox --sandbox-path out/soong/.temp --output-dir out/soong/.intermediates/system/sepolicy/sepolicy_test/android_common/gen --manifest out/soong/.intermediates/system/sepolicy/sepolicy_test/android_common/genrule.sbox.textproto\nThe failing command was run inside an sbox sandbox in temporary directory\nout/soong/.temp/sbox/5ac99d7d5f2e855b88bc8a1c7a0d757dd6444e91\nThe failing command line can be found in\nout/soong/.temp/sbox/5ac99d7d5f2e855b88bc8a1c7a0d757dd6444e91/sbox_command.0.bash\nThe following domain is system and vendor: overlay_remounter\nUnrecognized entrypoint for overlay_remounter at /plat_property_contexts\nUnrecognized entrypoint for overlay_remounter at /mnt/vendor/modem_img(/.*)?\nUnrecognized entrypoint for overlay_remounter at /plat_file_contexts\nUnrecognized entrypoint for overlay_remounter at /plat_tee_service_contexts\nUnrecognized entrypoint for overlay_remounter at /(vendor_dlkm|vendor/vendor_dlkm|system/vendor/vendor_dlkm)/etc(/.*)?\nUnrecognized entrypoint for overlay_remounter at /(odm_dlkm|vendor/odm_dlkm|system/vendor/odm_dlkm)/etc(/.*)?\nUnrecognized entrypoint for overlay_remounter at /adb_keys\nUnrecognized entrypoint for overlay_remounter at /cache/overlay/(system|product)/upper\nUnrecognized entrypoint for overlay_remounter at /mnt/scratch/overlay/(system|product)/upper\nUnrecognized entrypoint for overlay_remounter at /plat_hwservice_contexts\nUnrecognized entrypoint for overlay_remounter at /data/misc/adb(/.*)?\nUnrecognized entrypoint for overlay_remounter at /(vendor_dlkm|vendor/vendor_dlkm|system/vendor/vendor_dlkm)(/.*)?\nUnrecognized entrypoint for overlay_remounter at /(odm_dlkm|vendor/odm_dlkm|system/vendor/odm_dlkm)(/.*)?\nUnrecognized entrypoint for overlay_remounter at /cache/overlay/(vendor|odm)/upper\nUnrecognized entrypoint for overlay_remounter at /cache/overlay/oem/upper\nUnrecognized entrypoint for overlay_remounter at /mnt/scratch/overlay/(vendor|odm)/upper\nUnrecognized entrypoint for overlay_remounter at /mnt/scratch/overlay/oem/upper\nUnrecognized entrypoint for overlay_remounter at /oem/media/bootanimation.zip\nUnrecognized entrypoint for overlay_remounter at /oem/media/shutdownanimation.zip\nUnrecognized entrypoint for overlay_remounter at /oem/media/userspace-reboot.zip\nUnrecognized entrypoint for overlay_remounter at /second_stage_resources/overlay_remounter\nUnrecognized entrypoint for overlay_remounter at /oem/overlay(/.*)?\nUnrecognized entrypoint for overlay_remounter at /mapping_sepolicy\\.cil\nUnrecognized entrypoint for overlay_remounter at /plat_sepolicy\\.cil\nUnrecognized entrypoint for overlay_remounter at /sepolicy\nUnrecognized entrypoint for overlay_remounter at /plat_keystore2_key_contexts\nUnrecognized entrypoint for overlay_remounter at /plat_service_contexts\nUnrecognized entrypoint for overlay_remounter at /seapp_contexts\nUnrecognized entrypoint for overlay_remounter at /plat_seapp_contexts\nThe following domains must not be associated with the \"coredomain\" attribute because they are executed off of /vendor or /system/vendor:\noverlay_remounter\n\nexit status 1\n12:11:00 ninja failed with: exit status 1\n\nRBE Stats: down 0 B, up 0 B, \n\n\n#### failed to build some targets (01:14 (mm:ss)) ####\n\n\nThis change removes this check for this domain. But if there is a better fix for this problem, please let me know. This doesn\u0027t feel great.",
+      "range": {
+        "startLine": 524,
+        "startChar": 9,
+        "endLine": 524,
+        "endChar": 26
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "a598e662_7ad57604",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "tests/policy.py",
+              "range": {
+                "startLine": 524,
+                "startChar": 0,
+                "endLine": 525,
+                "endChar": 0
+              },
+              "replacement": ""
+            }
+          ]
+        }
+      ],
+      "revId": "5545d848891679f17badb9994251e4814ed96137",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
