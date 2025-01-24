@@ -40,6 +40,30 @@
       ],
       "revId": "5545d848891679f17badb9994251e4814ed96137",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b0324a12_540839ec",
+        "filename": "tests/policy.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 524,
+      "author": {
+        "id": 1044551
+      },
+      "writtenOn": "2025-01-24T17:10:15Z",
+      "side": 1,
+      "message": "This is now resolved - mostly by removing entrypoint from the permissions needed by overlay_remounter, but also by /adding second_stage_resources to the prefixes for system transitions",
+      "parentUuid": "a3dcdfb0_89fe14c8",
+      "range": {
+        "startLine": 524,
+        "startChar": 9,
+        "endLine": 524,
+        "endChar": 26
+      },
+      "revId": "5545d848891679f17badb9994251e4814ed96137",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
