@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "95087cdc_141a5d78",
+        "filename": "private/domain.te",
+        "patchSetId": 8
+      },
+      "lineNbr": 680,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2025-01-24T18:55:40Z",
+      "side": 1,
+      "message": "this change should no longer be necessary with your `entrypoint` changes in `overlay_remounter.te`",
+      "range": {
+        "startLine": 677,
+        "startChar": 0,
+        "endLine": 680,
+        "endChar": 61
+      },
+      "revId": "b040ce7204399de91892e9659898d93dae8e0a98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5804bcdf_fe567c30",
+        "filename": "private/domain.te",
+        "patchSetId": 8
+      },
+      "lineNbr": 1201,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2025-01-24T18:55:40Z",
+      "side": 1,
+      "message": "this change should no longer be necessary with your `entrypoint` change in `overlay_remounter.te`.",
+      "range": {
+        "startLine": 1198,
+        "startChar": 0,
+        "endLine": 1201,
+        "endChar": 6
+      },
+      "revId": "b040ce7204399de91892e9659898d93dae8e0a98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6cbd2f28_99718946",
+        "filename": "private/overlay_remounter.te",
+        "patchSetId": 8
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2025-01-24T18:55:40Z",
+      "side": 1,
+      "message": "Can you help me better understand why this is needed? IIRC `/cache` and/or `/mnt` are mounted NODEV, as is `/system` and other overlayed directories. Character devices like `/dev/null` shouldn\u0027t be appearing on these partitions. What breaks if we remove this?",
+      "range": {
+        "startLine": 18,
+        "startChar": 26,
+        "endLine": 18,
+        "endChar": 49
+      },
+      "revId": "b040ce7204399de91892e9659898d93dae8e0a98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "995e11c9_ec65abc4",
+        "filename": "private/overlay_remounter.te",
+        "patchSetId": 8
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2025-01-24T18:55:40Z",
+      "side": 1,
+      "message": "it\u0027s weird that `read` isn\u0027t in this set. These files are only ever written not read?",
+      "range": {
+        "startLine": 20,
+        "startChar": 46,
+        "endLine": 20,
+        "endChar": 81
+      },
+      "revId": "b040ce7204399de91892e9659898d93dae8e0a98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
