@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1bbf4491_98e9bde5",
+        "filename": "private/domain.te",
+        "patchSetId": 8
+      },
+      "lineNbr": 680,
+      "author": {
+        "id": 1044551
+      },
+      "writtenOn": "2025-01-24T20:57:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "95087cdc_141a5d78",
+      "range": {
+        "startLine": 677,
+        "startChar": 0,
+        "endLine": 680,
+        "endChar": 61
+      },
+      "revId": "b040ce7204399de91892e9659898d93dae8e0a98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5804bcdf_fe567c30",
@@ -37,6 +61,30 @@
       "writtenOn": "2025-01-24T18:55:40Z",
       "side": 1,
       "message": "this change should no longer be necessary with your `entrypoint` change in `overlay_remounter.te`.",
+      "range": {
+        "startLine": 1198,
+        "startChar": 0,
+        "endLine": 1201,
+        "endChar": 6
+      },
+      "revId": "b040ce7204399de91892e9659898d93dae8e0a98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cdba46bf_6743b416",
+        "filename": "private/domain.te",
+        "patchSetId": 8
+      },
+      "lineNbr": 1201,
+      "author": {
+        "id": 1044551
+      },
+      "writtenOn": "2025-01-24T20:57:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5804bcdf_fe567c30",
       "range": {
         "startLine": 1198,
         "startChar": 0,
@@ -70,6 +118,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a0c6044c_ff59703b",
+        "filename": "private/overlay_remounter.te",
+        "patchSetId": 8
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1044551
+      },
+      "writtenOn": "2025-01-24T20:57:48Z",
+      "side": 1,
+      "message": "whiteouts and opaque directories\n--------------------------------\n\nIn order to support rm and rmdir without changing the lower\nfilesystem, an overlay filesystem needs to record in the upper filesystem\nthat files have been removed.  This is done using whiteouts and opaque\ndirectories (non-directories are always opaque).\n\nA whiteout is created as a character device with 0/0 device number.\nWhen a whiteout is found in the upper level of a merged directory, any\nmatching name in the lower level is ignored, and the whiteout itself\nis also hidden.",
+      "parentUuid": "6cbd2f28_99718946",
+      "range": {
+        "startLine": 18,
+        "startChar": 26,
+        "endLine": 18,
+        "endChar": 49
+      },
+      "revId": "b040ce7204399de91892e9659898d93dae8e0a98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "995e11c9_ec65abc4",
@@ -83,6 +155,30 @@
       "writtenOn": "2025-01-24T18:55:40Z",
       "side": 1,
       "message": "it\u0027s weird that `read` isn\u0027t in this set. These files are only ever written not read?",
+      "range": {
+        "startLine": 20,
+        "startChar": 46,
+        "endLine": 20,
+        "endChar": 81
+      },
+      "revId": "b040ce7204399de91892e9659898d93dae8e0a98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d09d68e9_525f121b",
+        "filename": "private/overlay_remounter.te",
+        "patchSetId": 8
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1044551
+      },
+      "writtenOn": "2025-01-24T20:57:48Z",
+      "side": 1,
+      "message": "Well, the full test passes, and files can be created, written, read etc. Not quite sure what the path is here, but it definitely needs these permissions and doesn\u0027t seem to need more.",
+      "parentUuid": "995e11c9_ec65abc4",
       "range": {
         "startLine": 20,
         "startChar": 46,
