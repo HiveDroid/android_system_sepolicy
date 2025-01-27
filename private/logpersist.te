@@ -1,8 +1,7 @@
 typeattribute logpersist coredomain;
 
-# android debug log storage in logpersist domains (eng and userdebug only)
-userdebug_or_eng(`
-
+# android debug log storage in logpersist domains
+with_flag_or_userdebug_or_eng(RELEASE_ENABLE_PERSISTENT_LOGGING, `
   r_dir_file(logpersist, cgroup)
   r_dir_file(logpersist, cgroup_v2)
 
@@ -53,12 +52,36 @@ neverallow logpersist { app_data_file_type system_data_file }:dir_file_class_set
 # } logpersist:process transition;
 neverallow * logpersist:process dyntransition;
 
-# logpersist is allowed to write to /data/misc/log for userdebug and eng builds
+# logpersist is allowed to write to /data/misc/log when persistent logging is enabled
 neverallow logpersist {
   file_type
-  userdebug_or_eng(`-misc_logd_file -coredump_file')
+  with_flag_or_userdebug_or_eng(RELEASE_ENABLE_PERSISTENT_LOGGING, `-misc_logd_file')
+  userdebug_or_eng(`-coredump_file')
   with_native_coverage(`-method_trace_data_file')
 }:file { create write append };
-neverallow { domain -init -dumpstate -incidentd userdebug_or_eng(`-logpersist -logd') } misc_logd_file:file no_rw_file_perms;
-neverallow { domain -init userdebug_or_eng(`-logpersist -logd') } misc_logd_file:file no_w_file_perms;
-neverallow { domain -init userdebug_or_eng(`-logpersist -logd') } misc_logd_file:dir { add_name link relabelfrom remove_name rename reparent rmdir write };
+neverallow {
+  domain
+  -init
+  -dumpstate
+  -incidentd
+  with_flag_or_userdebug_or_eng(RELEASE_ENABLE_PERSISTENT_LOGGING, `
+    -logpersist
+    -logd
+  ')
+} misc_logd_file:file no_rw_file_perms;
+neverallow {
+  domain
+  -init
+  with_flag_or_userdebug_or_eng(RELEASE_ENABLE_PERSISTENT_LOGGING, `
+    -logpersist
+    -logd
+  ')
+} misc_logd_file:file no_w_file_perms;
+neverallow {
+  domain
+  -init
+  with_flag_or_userdebug_or_eng(RELEASE_ENABLE_PERSISTENT_LOGGING, `
+    -logpersist
+    -logd
+  ')
+} misc_logd_file:dir { add_name link relabelfrom remove_name rename reparent rmdir write };
