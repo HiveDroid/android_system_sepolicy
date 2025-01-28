@@ -100,7 +100,7 @@ allow untrusted_app_all app_api_service:service_manager find;
 allow untrusted_app_all vr_manager_service:service_manager find;
 
 # gdbserver for ndk-gdb ptrace attaches to app process.
-allow untrusted_app_all self:process ptrace;
+allow { untrusted_app_all -simpleperf } self:process ptrace;
 
 # Android Studio Instant Run has the application connect to a
 # runas_app socket listening in the abstract namespace.
