@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d26001e5_12587ffb",
+        "filename": "private/simpleperf.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1056364
+      },
+      "writtenOn": "2025-01-29T23:32:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5145c751_7b0dcb3b",
+      "revId": "5077a85cf54c4566e6cf1e38b8b682ee94214ac1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d43d743f_84910627",
@@ -31,6 +49,30 @@
       "writtenOn": "2025-01-29T00:59:12Z",
       "side": 1,
       "message": "When the SELinux compiler comes across a negation of an element from an attribute, it usually unrolls the `allow` rule and produce inefficient policy. Eg, if `untrusted_app_all` is 12 domains (including simpleperf), then this would expand to 11 allow rules:\n\n```\nallow untrusted_app_1 self:process ptrace;\nallow untrusted_app_2 self:process ptrace;\nallow untrusted_app_3 self:process ptrace;\n...\n```\n\nRemoving `simpleperf` from `untrusted_app_all`, by deleting line 25 in `simpleperf.te`, would have the same effect but be more efficient.\n\n```\n25: untrusted_app_domain(simpleperf)\n```",
+      "range": {
+        "startLine": 103,
+        "startChar": 8,
+        "endLine": 103,
+        "endChar": 37
+      },
+      "revId": "5077a85cf54c4566e6cf1e38b8b682ee94214ac1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d9488567_a0517e36",
+        "filename": "private/untrusted_app_all.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 1056364
+      },
+      "writtenOn": "2025-01-29T23:32:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d43d743f_84910627",
       "range": {
         "startLine": 103,
         "startChar": 8,
