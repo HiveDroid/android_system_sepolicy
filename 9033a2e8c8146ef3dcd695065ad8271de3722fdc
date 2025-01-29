@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a4703e4e_c3381b4d",
+        "filename": "private/simpleperf.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2025-01-29T23:59:11Z",
+      "side": 1,
+      "message": "does `simpleperf` actually look at application data files? The comment talks about APK files and libraries (`/data/app`), but those would be labeled with `apk_data_file`. These rules allow direct access to app `/data/data` files. What breaks if we don\u0027t include this?",
+      "range": {
+        "startLine": 48,
+        "startChar": 0,
+        "endLine": 49,
+        "endChar": 38
+      },
+      "revId": "9033a2e8c8146ef3dcd695065ad8271de3722fdc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7549fe07_5be1ddc2",
+        "filename": "private/simpleperf.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2025-01-29T23:59:11Z",
+      "side": 1,
+      "message": "We\u0027ve been trying to keep system components from reading directly from /data/local/tmp, instead preferring that file descriptor passing be used. What breaks if this isn\u0027t included?\n\nCan this be modified to:\n\n```\nallow simpleperf shell_data_file:file { read write getattr };\n```",
+      "range": {
+        "startLine": 56,
+        "startChar": 0,
+        "endLine": 58,
+        "endChar": 49
+      },
+      "revId": "9033a2e8c8146ef3dcd695065ad8271de3722fdc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
