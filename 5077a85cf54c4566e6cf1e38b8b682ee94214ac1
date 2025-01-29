@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5145c751_7b0dcb3b",
+        "filename": "private/simpleperf.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2025-01-29T00:59:12Z",
+      "side": 1,
+      "message": "Rather than trying to exclude `simpleperf` from everywhere, would it be possible to delete this line? It seems like simpleperf really shouldn\u0027t be considered \"untrusted\", as it\u0027s based entirely off of platform code we control. Deleting this line would largely have the same impact as the current patchset.\n\nIf there are specific rules from untrusted app which are missing here, you might be able to pull those specific rules in.",
+      "revId": "5077a85cf54c4566e6cf1e38b8b682ee94214ac1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d43d743f_84910627",
+        "filename": "private/untrusted_app_all.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2025-01-29T00:59:12Z",
+      "side": 1,
+      "message": "When the SELinux compiler comes across a negation of an element from an attribute, it usually unrolls the `allow` rule and produce inefficient policy. Eg, if `untrusted_app_all` is 12 domains (including simpleperf), then this would expand to 11 allow rules:\n\n```\nallow untrusted_app_1 self:process ptrace;\nallow untrusted_app_2 self:process ptrace;\nallow untrusted_app_3 self:process ptrace;\n...\n```\n\nRemoving `simpleperf` from `untrusted_app_all`, by deleting line 25 in `simpleperf.te`, would have the same effect but be more efficient.\n\n```\n25: untrusted_app_domain(simpleperf)\n```",
+      "range": {
+        "startLine": 103,
+        "startChar": 8,
+        "endLine": 103,
+        "endChar": 37
+      },
+      "revId": "5077a85cf54c4566e6cf1e38b8b682ee94214ac1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
