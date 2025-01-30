@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "6842d4a3_cc80a64b",
+        "filename": "private/simpleperf.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1056364
+      },
+      "writtenOn": "2025-01-30T01:10:31Z",
+      "side": 1,
+      "message": "simpleperf need to access all executable executed by the app process, in order to unwind and symbolize callstacks through them. app_data_file and privapp_data_file are executable by app (as listed in https://cs.android.com/android/platform/superproject/main/+/main:system/sepolicy/private/untrusted_app_all.te;l\u003d24?q\u003duntrusted_app_all\u0026ss\u003dandroid%2Fplatform%2Fsuperproject%2Fmain)",
+      "parentUuid": "a4703e4e_c3381b4d",
+      "range": {
+        "startLine": 48,
+        "startChar": 0,
+        "endLine": 49,
+        "endChar": 38
+      },
+      "revId": "9033a2e8c8146ef3dcd695065ad8271de3722fdc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "7549fe07_5be1ddc2",
         "filename": "private/simpleperf.te",
         "patchSetId": 2
@@ -37,6 +61,30 @@
       "writtenOn": "2025-01-29T23:59:11Z",
       "side": 1,
       "message": "We\u0027ve been trying to keep system components from reading directly from /data/local/tmp, instead preferring that file descriptor passing be used. What breaks if this isn\u0027t included?\n\nCan this be modified to:\n\n```\nallow simpleperf shell_data_file:file { read write getattr };\n```",
+      "range": {
+        "startLine": 56,
+        "startChar": 0,
+        "endLine": 58,
+        "endChar": 49
+      },
+      "revId": "9033a2e8c8146ef3dcd695065ad8271de3722fdc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6d4466cd_dd411fa5",
+        "filename": "private/simpleperf.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1056364
+      },
+      "writtenOn": "2025-01-30T01:10:31Z",
+      "side": 1,
+      "message": "simpleperf relies on this to pass necessary info of tracepoint events, as in https://cs.android.com/android/platform/superproject/main/+/main:system/extras/simpleperf/environment.cpp;l\u003d591?q\u003denvironment.cpp\u0026ss\u003dandroid%2Fplatform%2Fsuperproject%2Fmain.\nFor other ways:\n1. simpleperf domain can\u0027t read tracepoint events directly. Because reading tracepoint events need readtracefs group id.\n2. pass the file as a file descriptor. But it breaks the use case when running simpleperf from the app process, which can\u0027t read shell data file using file descriptor.\n3. let simpleperf_app_runner copy shell data file to app data dir. I don\u0027t know if it is better than the current solution.",
+      "parentUuid": "7549fe07_5be1ddc2",
       "range": {
         "startLine": 56,
         "startChar": 0,
