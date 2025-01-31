@@ -74,6 +74,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "2062baee_80fbbaac",
+        "filename": "private/simpleperf.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2025-01-31T17:48:45Z",
+      "side": 1,
+      "message": "This line shouldn\u0027t be necessary. domain.te already has the following:\n\n```\nallow domain system_linker_exec:file { execute read open getattr map };\n```",
+      "revId": "9033a2e8c8146ef3dcd695065ad8271de3722fdc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "7549fe07_5be1ddc2",
         "filename": "private/simpleperf.te",
         "patchSetId": 2
