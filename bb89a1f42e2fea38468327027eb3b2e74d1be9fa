@@ -52,6 +52,24 @@
       "parentUuid": "998e4304_f4f9add6",
       "revId": "bb89a1f42e2fea38468327027eb3b2e74d1be9fa",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d329ce8b_97230cd4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3438683
+      },
+      "writtenOn": "2025-02-03T12:14:24Z",
+      "side": 1,
+      "message": "\u003eDo you mind adding a TODO to replace this new macro with is_flag_enabled?\n\nDone\n\n\u003eWhy are we using feature flags for configuring a target?\n\nI\u0027m not sure if there\u0027s a better way of doing this.\nConceptually we want to enable a \"userdebug/eng\" feature on some selected \"user\" build targets. This requries us to adjust build time configuration, i.e. modify Android.bp files, adjust SELinux policies and then set the flag value on some target.\nIMO release flags are the way to go here, since you can easily override the flag value on a per target basis and reference it in the build logic.",
+      "parentUuid": "929ff9f0_9df4e5e7",
+      "revId": "bb89a1f42e2fea38468327027eb3b2e74d1be9fa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
