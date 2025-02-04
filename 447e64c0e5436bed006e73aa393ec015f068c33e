@@ -22,6 +22,30 @@
       },
       "revId": "447e64c0e5436bed006e73aa393ec015f068c33e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7ab3e22d_e7eb284a",
+        "filename": "private/property_contexts",
+        "patchSetId": 3
+      },
+      "lineNbr": 1821,
+      "author": {
+        "id": 1965132
+      },
+      "writtenOn": "2025-02-04T09:06:30Z",
+      "side": 1,
+      "message": "That makes sense. Thanks for the advice. Renamed it to `mmd_status_prop`.",
+      "parentUuid": "3b38a579_2945d1fa",
+      "range": {
+        "startLine": 1821,
+        "startChar": 31,
+        "endLine": 1821,
+        "endChar": 48
+      },
+      "revId": "447e64c0e5436bed006e73aa393ec015f068c33e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
