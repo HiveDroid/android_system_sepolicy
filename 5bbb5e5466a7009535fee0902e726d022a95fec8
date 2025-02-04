@@ -56,6 +56,30 @@
       },
       "revId": "5bbb5e5466a7009535fee0902e726d022a95fec8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "71c44abb_137658b9",
+        "filename": "private/shell.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 176,
+      "author": {
+        "id": 1884365
+      },
+      "writtenOn": "2025-02-04T19:11:27Z",
+      "side": 1,
+      "message": "Yes, I think for know, we would only need for debug builds. Will rename the property to `traced_relay.relay_port`.",
+      "parentUuid": "27cf955f_6733b9b8",
+      "range": {
+        "startLine": 176,
+        "startChar": 0,
+        "endLine": 176,
+        "endChar": 45
+      },
+      "revId": "5bbb5e5466a7009535fee0902e726d022a95fec8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
