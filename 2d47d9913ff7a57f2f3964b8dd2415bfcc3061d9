@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1c067498_62cc1580",
+        "filename": "flagging/flagging_macros",
+        "patchSetId": 2
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2025-02-04T01:03:15Z",
+      "side": 1,
+      "message": "why can\u0027t we just do like this?\n\n```\nis_flag_enabled(RELEASE_FOO_BAR, `\n    userdebug_or_eng(`...\u0027)\n\u0027)\n```\n\nI\u0027m not sure if this is worth adding.\n\nAlso FYI, it\u0027s fine to not flag-gate SEPolicy changes. If using both `userdebug_or_eng` and `is_flag_enabled` makes policy complex (like aosp/3465099), I think we can just skip flag-gating and add permissions regardless of flag values. @jeffv@google.com",
+      "range": {
+        "startLine": 26,
+        "startChar": 0,
+        "endLine": 29,
+        "endChar": 103
+      },
+      "revId": "2d47d9913ff7a57f2f3964b8dd2415bfcc3061d9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
