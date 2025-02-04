@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3b38a579_2945d1fa",
+        "filename": "private/property_contexts",
+        "patchSetId": 3
+      },
+      "lineNbr": 1821,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2025-02-04T08:41:26Z",
+      "side": 1,
+      "message": "I\u0027m going to approve this, since I think this is a naming nit - but it\u0027s generally prefereble that the names for things reflect their purpose and not their access permissions. So this property would generally be called mmd_enabled, or something like that.",
+      "range": {
+        "startLine": 1821,
+        "startChar": 31,
+        "endLine": 1821,
+        "endChar": 48
+      },
+      "revId": "447e64c0e5436bed006e73aa393ec015f068c33e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
