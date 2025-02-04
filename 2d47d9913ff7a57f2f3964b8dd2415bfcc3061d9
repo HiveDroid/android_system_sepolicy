@@ -46,6 +46,30 @@
       },
       "revId": "2d47d9913ff7a57f2f3964b8dd2415bfcc3061d9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ad4262b0_9f4027fb",
+        "filename": "flagging/flagging_macros",
+        "patchSetId": 2
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2025-02-04T04:16:57Z",
+      "side": 1,
+      "message": "\u003e What they need is the OR condition, not AND.\n\nAh! I misread the code. It makes sense then.\n\nBut we can still remove flag-gating as it doesn\u0027t have risks breaking any behavior.",
+      "parentUuid": "af2c9f6f_e116fa4c",
+      "range": {
+        "startLine": 26,
+        "startChar": 0,
+        "endLine": 29,
+        "endChar": 103
+      },
+      "revId": "2d47d9913ff7a57f2f3964b8dd2415bfcc3061d9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
