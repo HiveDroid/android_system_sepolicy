@@ -16,6 +16,46 @@
       "message": "makes sense to me but i\u0027m now an owner here. onto Jeff!",
       "revId": "5bbb5e5466a7009535fee0902e726d022a95fec8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e2326eaa_470f4701",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2025-02-04T18:22:05Z",
+      "side": 1,
+      "message": "Why adb root could be used to set this property, you would need to add permission for something to read it. Perhaps I\u0027m misunderstanding this change, but I don\u0027t understand what should be reading the property, or how it has permission to read it.",
+      "revId": "5bbb5e5466a7009535fee0902e726d022a95fec8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "27cf955f_6733b9b8",
+        "filename": "private/shell.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 176,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2025-02-04T18:22:05Z",
+      "side": 1,
+      "message": "it sounds like this might only be needed on debug builds. You don\u0027t need to add any permission for adb root to set this property. Would that be sufficient?",
+      "range": {
+        "startLine": 176,
+        "startChar": 0,
+        "endLine": 176,
+        "endChar": 45
+      },
+      "revId": "5bbb5e5466a7009535fee0902e726d022a95fec8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
