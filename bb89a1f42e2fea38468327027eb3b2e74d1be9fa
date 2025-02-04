@@ -70,6 +70,24 @@
       "parentUuid": "929ff9f0_9df4e5e7",
       "revId": "bb89a1f42e2fea38468327027eb3b2e74d1be9fa",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5e9987f8_cef3fd85",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2025-02-04T02:18:33Z",
+      "side": 1,
+      "message": "Android already has a variety of product configuring properties (the ones starting with `PRODUCT_`). I thought this could be a new addition to them.",
+      "parentUuid": "d329ce8b_97230cd4",
+      "revId": "bb89a1f42e2fea38468327027eb3b2e74d1be9fa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
