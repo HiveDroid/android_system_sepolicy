@@ -166,6 +166,30 @@
       },
       "revId": "2d47d9913ff7a57f2f3964b8dd2415bfcc3061d9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d378aa18_ed19ce35",
+        "filename": "flagging/flagging_macros",
+        "patchSetId": 2
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1000701
+      },
+      "writtenOn": "2025-02-05T20:14:44Z",
+      "side": 1,
+      "message": "I thought we were going to change all of the places that were looking at the variants to look at flags instead -- and then set those flags differently on userdebug and eng?\n\nIn other words, the userdebug_or_eng macro here should go away.  If someone special needs approval powers in the flagging directories for the variants, that would actually be awesome. It\u0027d be great to have gatekeepers for those differences beyond just the sepolicy.",
+      "parentUuid": "1b28df6d_53759e54",
+      "range": {
+        "startLine": 26,
+        "startChar": 0,
+        "endLine": 29,
+        "endChar": 103
+      },
+      "revId": "2d47d9913ff7a57f2f3964b8dd2415bfcc3061d9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
