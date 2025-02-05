@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b5a3d689_006fe5c2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2025-02-05T07:06:59Z",
+      "side": 1,
+      "message": "Don\u0027t you still need to allow traced to read it. How did you test that this works?\n\nCan you try (on your test build):\n\nadb pull /sys/fs/selinux/policy\nsesearch --allow -s traced -t traced_relay_relay_port_prop\n\nNote that you may need to install sesearch on your workstation.",
+      "revId": "4321ab29651c1b25c95dce61dfa98af43254f8bc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0d177552_1bcfdc7d",
+        "filename": "private/property.te",
+        "patchSetId": 4
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2025-02-05T07:06:59Z",
+      "side": 1,
+      "message": "relay_relay?",
+      "range": {
+        "startLine": 61,
+        "startChar": 28,
+        "endLine": 61,
+        "endChar": 39
+      },
+      "revId": "4321ab29651c1b25c95dce61dfa98af43254f8bc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
