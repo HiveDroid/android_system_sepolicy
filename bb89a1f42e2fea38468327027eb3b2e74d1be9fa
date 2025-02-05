@@ -106,6 +106,24 @@
       "parentUuid": "5e9987f8_cef3fd85",
       "revId": "bb89a1f42e2fea38468327027eb3b2e74d1be9fa",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "637bae77_535f10c3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2025-02-05T07:50:00Z",
+      "side": 1,
+      "message": "yeah, this isn\u0027t actuall a quesion or ask to you, but to the Soong team. So, @colefaust@google.com and @joeo@google.com\n\nHi Cole and Joe, \n\nDo you promote/support using release build flags for configuring products? (i.e. a flag that can never be removed even when it is fully depolyed on the next configuration... because some products want to turn it off)",
+      "parentUuid": "7c01c2f0_8b3e6400",
+      "revId": "bb89a1f42e2fea38468327027eb3b2e74d1be9fa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
