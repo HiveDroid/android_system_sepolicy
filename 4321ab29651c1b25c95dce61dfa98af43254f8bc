@@ -39,6 +39,30 @@
       },
       "revId": "4321ab29651c1b25c95dce61dfa98af43254f8bc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "46f4c52f_779ba6f6",
+        "filename": "private/property.te",
+        "patchSetId": 4
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1884365
+      },
+      "writtenOn": "2025-02-05T17:47:09Z",
+      "side": 1,
+      "message": "Yes, `traced_relay` is the name of the binary and we are setting the `relay_port`.",
+      "parentUuid": "0d177552_1bcfdc7d",
+      "range": {
+        "startLine": 61,
+        "startChar": 28,
+        "endLine": 61,
+        "endChar": 39
+      },
+      "revId": "4321ab29651c1b25c95dce61dfa98af43254f8bc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
