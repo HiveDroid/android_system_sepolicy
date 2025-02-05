@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d65850a3_8987806c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1884365
+      },
+      "writtenOn": "2025-02-05T17:50:02Z",
+      "side": 1,
+      "message": "I flashed my virtualized image, set the property, started traced_relay and connected traced_relay to another traced instance running in the hypervisor. Everything connected fine. If traced_relay doesn\u0027t read the relay_port it crashes but it was running fine.",
+      "parentUuid": "b5a3d689_006fe5c2",
+      "revId": "4321ab29651c1b25c95dce61dfa98af43254f8bc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0d177552_1bcfdc7d",
