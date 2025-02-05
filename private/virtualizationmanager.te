@@ -3,6 +3,8 @@ until_board_api(202504, `
     type virtualizationmanager_exec, system_file_type, exec_type, file_type;
 ')
 
+allow virtualizationmanager self:global_capability_class_set { dac_override };
+
 # Allow virtualizationmanager to communicate use, read and write over the adb connection.
 allow virtualizationmanager adbd:fd use;
 allow virtualizationmanager adbd:unix_stream_socket { getattr read write };
