@@ -160,6 +160,24 @@
       "parentUuid": "1dc1698f_e57e6162",
       "revId": "bb89a1f42e2fea38468327027eb3b2e74d1be9fa",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "87a84a1b_30db7980",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2025-02-06T00:52:41Z",
+      "side": 1,
+      "message": "Cole, my question is about how we should guard code (build system, runtime code, .. whatever) if `PRODUCT_FOO :\u003d $(RELEASE_FOO)`.\n\n1. `if PRODUCT_FOO do_something endif`\n2. `if RELEASE_FOO do_something endif`\n\nI thought we would pursue 1 over 2, right?",
+      "parentUuid": "f6924118_3579604b",
+      "revId": "bb89a1f42e2fea38468327027eb3b2e74d1be9fa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
