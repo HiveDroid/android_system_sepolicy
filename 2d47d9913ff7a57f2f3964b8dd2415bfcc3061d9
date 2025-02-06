@@ -190,6 +190,30 @@
       },
       "revId": "2d47d9913ff7a57f2f3964b8dd2415bfcc3061d9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5195c47f_e46221c6",
+        "filename": "flagging/flagging_macros",
+        "patchSetId": 2
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2025-02-06T05:00:56Z",
+      "side": 1,
+      "message": "\u003e I\u0027d need to convert userdebug_or_eng rules to be enabled unconditionally.\n\nSorry if there\u0027s a confusion, but what I meant wasn\u0027t \"let\u0027s enable all `userdebug_or_eng` depending on the flag\", but \"let\u0027s remove the `userdebug_or_eng` guard of required rules like `domain_auto_trans(init, logcat_exec, logpersist)`\".",
+      "parentUuid": "d378aa18_ed19ce35",
+      "range": {
+        "startLine": 26,
+        "startChar": 0,
+        "endLine": 29,
+        "endChar": 103
+      },
+      "revId": "2d47d9913ff7a57f2f3964b8dd2415bfcc3061d9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
