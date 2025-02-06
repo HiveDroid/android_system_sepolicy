@@ -16,6 +16,40 @@
       "message": "I\u0027ll leave it for Hasini to +2.",
       "revId": "b9e04748f71e7ca20a148ca9656cd5101077f617",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "967d1e21_f46b4f1e",
+        "filename": "build/soong/service_fuzzer_bindings.go",
+        "patchSetId": 11
+      },
+      "lineNbr": 128,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2025-02-06T01:59:45Z",
+      "side": 1,
+      "message": "can you confirm how this fuzzer fuzzes this, I might be missing where in http://r.android.com/3267580",
+      "revId": "b9e04748f71e7ca20a148ca9656cd5101077f617",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9deac5c2_e1c96359",
+        "filename": "private/service_contexts",
+        "patchSetId": 11
+      },
+      "lineNbr": 107,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2025-02-06T01:59:45Z",
+      "side": 1,
+      "message": "are these needed by different clients, and that\u0027s why we have a separate type for hal_authgraph_mgmt_service?",
+      "revId": "b9e04748f71e7ca20a148ca9656cd5101077f617",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
