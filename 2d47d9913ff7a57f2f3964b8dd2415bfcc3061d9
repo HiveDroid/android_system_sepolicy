@@ -262,6 +262,30 @@
       },
       "revId": "2d47d9913ff7a57f2f3964b8dd2415bfcc3061d9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7e942d05_50119fa9",
+        "filename": "flagging/flagging_macros",
+        "patchSetId": 2
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 3438683
+      },
+      "writtenOn": "2025-02-07T14:17:40Z",
+      "side": 1,
+      "message": "Well, as Jeffrey said we don\u0027t really want to enable `userdebug_or_eng` rules unconditionally on _every_ build target. Instead the idea here is to take existing `userdebug_or_eng` rules, and enable them conditionally, only on the targets that explicitly want that.\nOf course apart from selinux rules that same flag will gate the relevant code.",
+      "parentUuid": "c4d03eda_a42c41d2",
+      "range": {
+        "startLine": 26,
+        "startChar": 0,
+        "endLine": 29,
+        "endChar": 103
+      },
+      "revId": "2d47d9913ff7a57f2f3964b8dd2415bfcc3061d9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
