@@ -1260,18 +1260,29 @@ phony {
         soong_config_variable("ANDROID", "ASAN_ENABLED"),
         product_variable("selinux_ignore_neverallows"),
     ), {
-        (true, true): [
-        ],
+        (true, true): [],
+        (default, default): ["sepolicy_compat_test"],
+    }) + select(soong_config_variable("ANDROID", "RELEASE_BOARD_API_LEVEL_FROZEN"), {
+        true: ["se_freeze_test"],
+        default: [],
+    }) + select(release_flag("RELEASE_AVF_ENABLE_VM_TO_TEE_SERVICES_ALLOWLIST"), {
+        true: ["plat_tee_service_contexts"],
+        default: [],
+    }),
+    additional_deps: select((
+        soong_config_variable("ANDROID", "ASAN_ENABLED"),
+        product_variable("selinux_ignore_neverallows"),
+    ), {
+        (true, true): [],
         (default, default): [
-            "sepolicy_compat_test",
-            "sepolicy_test",
-            "sepolicy_dev_type_test",
-            "treble_sepolicy_tests_29.0",
-            "treble_sepolicy_tests_30.0",
-            "treble_sepolicy_tests_31.0",
-            "treble_sepolicy_tests_32.0",
-            "treble_sepolicy_tests_33.0",
-            "treble_sepolicy_tests_34.0",
+            ":sepolicy_test",
+            ":sepolicy_dev_type_test",
+            ":treble_sepolicy_tests_29.0",
+            ":treble_sepolicy_tests_30.0",
+            ":treble_sepolicy_tests_31.0",
+            ":treble_sepolicy_tests_32.0",
+            ":treble_sepolicy_tests_33.0",
+            ":treble_sepolicy_tests_34.0",
         ],
     }) + select((
         soong_config_variable("ANDROID", "PLATFORM_SEPOLICY_VERSION"),
@@ -1280,9 +1291,7 @@ phony {
     ), {
         ("202404", true, true): [],
         (default, true, true): [],
-        (default, default, default): [
-            "treble_sepolicy_tests_202404",
-        ],
+        (default, default, default): [":treble_sepolicy_tests_202404"],
     }) + select((
         soong_config_variable("ANDROID", "PLATFORM_SEPOLICY_VERSION"),
         soong_config_variable("ANDROID", "ASAN_ENABLED"),
@@ -1291,15 +1300,7 @@ phony {
         ("202404", default, default): [], // TODO(b/391513934): clean up once we can simplify complex select statements.
         ("202504", true, true): [],
         (default, true, true): [],
-        (default, default, default): [
-            "treble_sepolicy_tests_202504",
-        ],
-    }) + select(soong_config_variable("ANDROID", "RELEASE_BOARD_API_LEVEL_FROZEN"), {
-        true: ["se_freeze_test"],
-        default: [],
-    }) + select(release_flag("RELEASE_AVF_ENABLE_VM_TO_TEE_SERVICES_ALLOWLIST"), {
-        true: ["plat_tee_service_contexts"],
-        default: [],
+        (default, default, default): [":treble_sepolicy_tests_202504"],
     }),
 }
 
