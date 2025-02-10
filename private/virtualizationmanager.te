@@ -150,3 +150,5 @@ allow virtualizationmanager tee_service_contexts_file:file r_file_perms;
 # virtualizationmanager uses libselinux to check if VM is allowed to access requested
 # tee services.
 selinux_check_access(virtualizationmanager)
+
+hal_client_domain(virtualizationmanager, hal_vm_capabilities);
