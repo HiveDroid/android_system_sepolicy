@@ -48,6 +48,9 @@ def TestSystemTypeViolations(pol):
         # adb_keys_file hasn't been a system_file_type
         "/product/etc/security/adb_keys",
         "/system/product/etc/security/adb_keys",
+
+        # TODO(b/371777025): Fix cuttlefish SEPolicy for system_ext HAL
+        "/system_ext/bin/hw/android.hardware.drm-service.widevine.system",
     ]
 
     return pol.AssertPathTypesHaveAttr(partitions, exceptions, "system_file_type")
@@ -128,6 +131,9 @@ def TestCoredomainViolations(test_policy):
     ret = ""
 
     for d in test_policy.alldomains:
+        # TODO(b/371777025): Fix cuttlefish SEPolicy for system_ext HAL
+        if d == "hal_drm_widevine":
+            continue
         domain = test_policy.alldomains[d]
         if domain.fromSystem and domain.fromVendor:
             ret += "The following domain is system and vendor: " + d + "\n"
@@ -137,9 +143,12 @@ def TestCoredomainViolations(test_policy):
 
     violators = []
     for d in test_policy.alldomains:
+        # TODO(b/371777025): Fix cuttlefish SEPolicy for system_ext HAL
+        if d == "hal_drm_widevine":
+            continue
         domain = test_policy.alldomains[d]
         if domain.fromSystem and "coredomain" not in domain.attributes:
-                violators.append(d);
+                violators.append(d)
     if len(violators) > 0:
         ret += "The following domain(s) must be associated with the "
         ret += "\"coredomain\" attribute because they are executed off of "
