@@ -1,6 +1,7 @@
 # encryptedstore is a program that provides (encrypted) storage solution in a VM based on dm-crypt
 
 type encryptedstore, domain, coredomain;
+type fsck, domain;
 type encryptedstore_exec, exec_type, file_type, system_file_type;
 
 # encryptedstore is using bootstrap bionic
@@ -20,6 +21,10 @@ allow encryptedstore self:global_capability_class_set sys_admin;
 
 # encryptedstore is forked from microdroid_manager
 allow encryptedstore microdroid_manager:fd use;
+
+domain_auto_trans(encryptedstore, fsck_exec, fsck);
+# encryptedstore runs e2fsck and resize2fs to expand encrypted storage device
+allow encryptedstore fsck_exec:file { rx_file_perms };
 
 # For formatting encrypted storage device
 allow encryptedstore e2fs_exec:file { rx_file_perms };
