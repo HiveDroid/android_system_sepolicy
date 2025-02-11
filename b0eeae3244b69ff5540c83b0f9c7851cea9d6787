@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "314c58bf_c7906764",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1170070
+      },
+      "writtenOn": "2025-02-11T00:54:27Z",
+      "side": 1,
+      "message": "I think a good test would be to verify that this fully works alongside the filesystem permissions changes you mentioned in the bug.",
+      "range": {
+        "startLine": 11,
+        "startChar": 0,
+        "endLine": 11,
+        "endChar": 5
+      },
+      "revId": "b0eeae3244b69ff5540c83b0f9c7851cea9d6787",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "12510d08_588d0472",
+        "filename": "private/adbd.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 181,
+      "author": {
+        "id": 1170070
+      },
+      "writtenOn": "2025-02-11T00:54:27Z",
+      "side": 1,
+      "message": "Perfetto Profiling is pretty vague (how does this differ from the above) - can you be more specific that this is related to the ProfilingManager traces in the comment?",
+      "range": {
+        "startLine": 181,
+        "startChar": 0,
+        "endLine": 181,
+        "endChar": 42
+      },
+      "revId": "b0eeae3244b69ff5540c83b0f9c7851cea9d6787",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
