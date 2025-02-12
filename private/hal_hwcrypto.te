@@ -1,0 +1,4 @@
+binder_call(hal_hwcrypto_client, hal_hwcrypto_server)
+
+hal_attribute_service(hal_hwcrypto, hal_hwcrypto_service)
+binder_call(hal_hwcrypto_server, servicemanager)

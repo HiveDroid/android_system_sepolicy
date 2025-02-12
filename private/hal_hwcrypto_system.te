@@ -1,0 +1,7 @@
+type hal_hwcrypto_system, domain, coredomain;
+hal_server_domain(hal_hwcrypto_system, hal_hwcrypto)
+
+type hal_hwcrypto_system_exec, exec_type, system_file_type, file_type;
+init_daemon_domain(hal_hwcrypto_system)
+
+allow hal_hwcrypto_system self:vsock_socket { create_socket_perms_no_ioctl };
