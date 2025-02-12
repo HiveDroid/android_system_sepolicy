@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "99342f6e_b7d2b34a",
+        "filename": "private/hal_hwcrypto_system.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2025-02-12T14:40:07Z",
+      "side": 1,
+      "message": "what is the system implementation? no file context is assigned this domain.",
+      "range": {
+        "startLine": 1,
+        "startChar": 5,
+        "endLine": 1,
+        "endChar": 24
+      },
+      "revId": "60fc5a8f0d143f6414e8316bb52231b0aaadfcba",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
