@@ -232,6 +232,24 @@
       "parentUuid": "aaa6f0c0_f0d176ef",
       "revId": "bb89a1f42e2fea38468327027eb3b2e74d1be9fa",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ceaaa8dd_9ecc0bdb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2025-02-14T12:43:31Z",
+      "side": 1,
+      "message": "This is an example for `PRODUCT_REQUIRES_INSECURE_EXECMEM_FOR_SWIFTSHADER`\n\n[1] https://cs.android.com/android/platform/superproject/main/+/main:build/make/core/soong_config.mk;drc\u003d6c51360b188f3a69fb44b53863120acaa4d01f68;l\u003d313\n\n[2] https://cs.android.com/android/platform/superproject/main/+/main:build/soong/android/config.go;drc\u003d6d8fc1058d81e2e989c82b8e1e0c53278a3fb8f1;l\u003d2072\n\n[3] https://cs.android.com/android/platform/superproject/main/+/main:system/sepolicy/build/soong/policy.go;drc\u003d7f32d14dbba6373e9d80a446898abaa5b4bf72df;l\u003d265\n\n[4] https://cs.android.com/android/platform/superproject/main/+/main:system/sepolicy/private/system_server.te;drc\u003d22d720122f06ba9050909bb6a2b205cc748c9618;l\u003d1464",
+      "parentUuid": "01ded727_2c00ced6",
+      "revId": "bb89a1f42e2fea38468327027eb3b2e74d1be9fa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
