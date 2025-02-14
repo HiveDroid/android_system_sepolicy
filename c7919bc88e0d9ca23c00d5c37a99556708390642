@@ -16,6 +16,24 @@
       "message": "Pixel or Google-specific sepolicy shouldn\u0027t be here which is common to all Android devices. Could you move this to the sepolicy directory of the device/chipset you are working on?",
       "revId": "c7919bc88e0d9ca23c00d5c37a99556708390642",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "aa7b7679_2433fd8b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1115498
+      },
+      "writtenOn": "2025-02-14T19:04:19Z",
+      "side": 1,
+      "message": "This still needs to be fixed before this patch can be reviewed, unresolving this comment.",
+      "parentUuid": "5ca3f875_70cdece5",
+      "revId": "c7919bc88e0d9ca23c00d5c37a99556708390642",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
