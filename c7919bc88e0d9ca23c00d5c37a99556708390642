@@ -34,6 +34,24 @@
       "parentUuid": "5ca3f875_70cdece5",
       "revId": "c7919bc88e0d9ca23c00d5c37a99556708390642",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "01736f1b_bdbdb326",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3266290
+      },
+      "writtenOn": "2025-02-17T10:57:56Z",
+      "side": 1,
+      "message": "Jiyong left that comment for patchset 1 where I was adding vendor.google.hardware.graphics.composer.IPictureProfileApplier to sepolicy. This was a vendor specific service. Now I am adding android.hardware.tv.mediaquality.IPictureProfileChangedListener so does the comment still apply?",
+      "parentUuid": "aa7b7679_2433fd8b",
+      "revId": "c7919bc88e0d9ca23c00d5c37a99556708390642",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
