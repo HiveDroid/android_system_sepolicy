@@ -1,0 +1,38 @@
+# Allow init to launch processes in this context.
+init_daemon_domain(network_camera)
+
+# Allow base permissions to access the network. Please see system/sepolicy/private/net.te
+# for more details of permissions granted by net_domain() macro.
+net_domain(network_camera)
+
+# Only network_camera is allowed to add a network_camera_service.
+add_service(network_camera, network_camera_service)
+
+# Because network_camera is not a real HAL that represents local camera hardware
+# to the camera service, we do not initialize the server domain for hal_camera domain; instead
+# we add rules that are necessary to interact with hal_camera_server domain.
+binder_use(network_camera)
+binder_call(network_camera, cameraserver)
+binder_call(network_camera, system_server)
+
+# Allow to manipulate graphics buffers.
+hal_client_domain(network_camera, hal_configstore)
+hal_client_domain(network_camera, hal_graphics_allocator)
+hal_client_domain(network_camera, hal_graphics_composer)
+
+# Allow to access data from surfaceflinger.
+allow network_camera surfaceflinger:fd use;
+allow network_camera surfaceflinger:binder call;
+
+# Allow to use GPU / EGL.
+allow network_camera gpu_device:chr_file rw_file_perms;
+allow network_camera gpu_device:dir r_dir_perms;
+r_dir_file(network_camera, sysfs_gpu)
+
+# allow to access graphics related properties
+get_prop(network_camera, graphics_config_prop);
+get_prop(network_camera, graphics_config_writable_prop)
+
+# Allow to use media codecs.
+hal_client_domain(network_camera, hal_codec2)
+hal_client_domain(network_camera, hal_omx)
