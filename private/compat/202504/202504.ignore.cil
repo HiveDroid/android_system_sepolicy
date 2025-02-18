@@ -6,4 +6,7 @@
 (typeattributeset new_objects
   ( new_objects
     pbtombstone_exec
+    network_camera
+    network_camera_service
+    network_camera_exec
   ))
