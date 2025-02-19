@@ -90,6 +90,7 @@ system_restricted_prop(persist_sysui_builder_extras_prop)
 system_restricted_prop(persist_sysui_ranking_update_prop)
 system_restricted_prop(page_size_prop)
 system_restricted_prop(pm_16kb_app_compat_prop)
+system_restricted_prop(device_config_binder_observer_native_prop)
 
 
 # Properties with no restrictions
