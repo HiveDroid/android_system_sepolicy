@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "df9e629b_046a0c06",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1936656
+      },
+      "writtenOn": "2025-02-19T22:25:55Z",
+      "side": 1,
+      "message": "Hi Inseob, Android BT team asked me to rename the sysprop in aosp/3459840. Thus far no one is using the sysprop yet.",
+      "revId": "e1e102cc98dc1938209f052eca3e541bdc1688b1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
