@@ -4,6 +4,10 @@ hal_server_domain(hal_camera_default, hal_camera)
 type hal_camera_default_exec, exec_type, vendor_file_type, file_type;
 init_daemon_domain(hal_camera_default)
 
+type hal_camera_default_tmpfs, file_type;
+typeattribute hal_camera_default_tmpfs hal_camera_server_tmpfs_type;
+tmpfs_domain(hal_camera_default)
+
 # HIDL sensorservice
 allow hal_camera_default fwk_sensor_hwservice:hwservice_manager find;
 # AIDL sensorservice

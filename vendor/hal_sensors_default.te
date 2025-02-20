@@ -21,3 +21,4 @@ wakelock_use(hal_sensors_default);
 
 # allow sensor hal to use ashmem fd from system_server.
 allow hal_sensors_default system_server:fd use;
+allow hal_sensors_default system_server_tmpfs:file rw_file_perms;
