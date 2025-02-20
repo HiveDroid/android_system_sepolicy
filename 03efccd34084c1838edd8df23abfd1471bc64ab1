@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "59153643_22498c86",
+        "filename": "private/app.te",
+        "patchSetId": 5
+      },
+      "lineNbr": 698,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2025-02-20T09:32:40Z",
+      "side": 1,
+      "message": "no_rw_file_perms",
+      "range": {
+        "startLine": 698,
+        "startChar": 35,
+        "endLine": 698,
+        "endChar": 52
+      },
+      "revId": "03efccd34084c1838edd8df23abfd1471bc64ab1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "45ad094e_6c7cc5ce",
+        "filename": "private/compat/202504/202504.ignore.cil",
+        "patchSetId": 5
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2025-02-20T09:32:40Z",
+      "side": 1,
+      "message": "no need",
+      "range": {
+        "startLine": 9,
+        "startChar": 4,
+        "endLine": 9,
+        "endChar": 27
+      },
+      "revId": "03efccd34084c1838edd8df23abfd1471bc64ab1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "170199ef_f3dfdd56",
+        "filename": "private/property.te",
+        "patchSetId": 5
+      },
+      "lineNbr": 96,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2025-02-20T09:32:40Z",
+      "side": 1,
+      "message": "system_internal_prop",
+      "range": {
+        "startLine": 96,
+        "startChar": 0,
+        "endLine": 96,
+        "endChar": 18
+      },
+      "revId": "03efccd34084c1838edd8df23abfd1471bc64ab1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "af9bc3fc_aeb36886",
+        "filename": "private/system_app.te",
+        "patchSetId": 5
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2025-02-20T09:32:40Z",
+      "side": 1,
+      "message": "no need (set_prop includes get_prop)",
+      "range": {
+        "startLine": 65,
+        "startChar": 0,
+        "endLine": 65,
+        "endChar": 45
+      },
+      "revId": "03efccd34084c1838edd8df23abfd1471bc64ab1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
