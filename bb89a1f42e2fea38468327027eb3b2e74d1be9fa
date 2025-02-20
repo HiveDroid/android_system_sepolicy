@@ -250,6 +250,24 @@
       "parentUuid": "01ded727_2c00ced6",
       "revId": "bb89a1f42e2fea38468327027eb3b2e74d1be9fa",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7b148c3a_1e169b53",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3438683
+      },
+      "writtenOn": "2025-02-20T13:34:22Z",
+      "side": 1,
+      "message": "Thanks, I\u0027m abandoning this in facvor of the `PRODUCT_FOO` approach.",
+      "parentUuid": "ceaaa8dd_9ecc0bdb",
+      "revId": "bb89a1f42e2fea38468327027eb3b2e74d1be9fa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
