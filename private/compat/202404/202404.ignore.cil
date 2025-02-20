@@ -9,6 +9,7 @@
     binderfs_logs_transaction_history
     binderfs_logs_transactions
     bluetooth_finder_prop
+    bluetooth_lea_mode_prop
     crosvm
     early_virtmgr
     early_virtmgr_exec
