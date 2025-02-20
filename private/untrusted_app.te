@@ -20,4 +20,6 @@ bluetooth_domain(untrusted_app)
 allow untrusted_app sdk_sandbox_data_file:fd use;
 allow untrusted_app sdk_sandbox_data_file:file write;
 
+allow untrusted_app mediaswcodec_tmpfs:file rw_file_perms;
+
 neverallow untrusted_app sdk_sandbox_data_file:file { open create };

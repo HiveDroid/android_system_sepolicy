@@ -37,6 +37,9 @@ allow platform_app mnt_media_rw_file:dir r_dir_perms;
 allow platform_app sdcard_type:dir create_dir_perms;
 allow platform_app sdcard_type:file create_file_perms;
 
+allow platform_app mediaswcodec_tmpfs:file rw_file_perms;
+allow platform_app audioserver_tmpfs:file rw_file_perms;
+
 # com.android.systemui
 allow platform_app rootfs:dir getattr;
 get_prop(platform_app, radio_cdma_ecm_prop)
