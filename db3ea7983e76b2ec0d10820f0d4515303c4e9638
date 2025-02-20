@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "100503fa_c29ae3bb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1137063
+      },
+      "writtenOn": "2025-02-20T21:06:20Z",
+      "side": 1,
+      "message": "I don\u0027t yet see a clear story for how your planned use of fs-verity achieves something useful for your feature.  Please see the comments I left on your design doc.",
+      "revId": "db3ea7983e76b2ec0d10820f0d4515303c4e9638",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
