@@ -93,6 +93,7 @@ system_restricted_prop(pm_16kb_app_compat_prop)
 
 
 # Properties with no restrictions
+system_public_prop(bluetooth_lea_mode_prop)
 until_board_api(202504, `
     system_public_prop(bluetooth_finder_prop)
     system_public_prop(virtual_fingerprint_prop)
