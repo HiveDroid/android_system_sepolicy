@@ -35,10 +35,11 @@ allow webview_zygote dalvikcache_data_file:lnk_file r_file_perms;
 allow webview_zygote { apex_art_data_file dalvikcache_data_file }:file { r_file_perms execute };
 allow webview_zygote apex_module_data_file:dir search;
 
-# Allow ART to get the digest of an ".sdm" file, to check against the digest
-# stored in the corresponding ".sdc" file.
+# Allow ART to get the fs-verity digest or incremental-fs signature of an ".sdm"
+# file, to check against the value stored in the corresponding ".sdc" file.
 allowxperm webview_zygote apk_data_file:file ioctl {
   FS_IOC_MEASURE_VERITY
+  INCFS_IOCTL_READ_SIGNATURE
 };
 
 # To load overlay from /apex (vendor APEXes)

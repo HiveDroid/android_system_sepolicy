@@ -37,12 +37,16 @@ userfaultfd_use(artd)
 # Read access to primary dex'es on writable partitions
 # ({/data,/mnt/expand/<volume-uuid>}/app/...).
 # Also allow creating the "oat" directory before restorecon.
-# Also allow adding ".sdm" files to fs-verity and getting digests.
+# Also allow adding ".sdm" files to fs-verity and getting digests fs-verity
+# digest or incremental-fs signature.
 allow artd mnt_expand_file:dir { getattr search };
 allow artd apk_data_file:dir { rw_dir_perms create setattr relabelfrom };
 allow artd apk_data_file:file rw_file_perms;
 allowxperm artd apk_data_file:file ioctl {
-  FS_IOC_ENABLE_VERITY FS_IOC_MEASURE_VERITY FS_IOC_GETFLAGS
+  FS_IOC_ENABLE_VERITY
+  FS_IOC_GETFLAGS
+  FS_IOC_MEASURE_VERITY
+  INCFS_IOCTL_READ_SIGNATURE
 };
 allow artd apk_tmp_file:dir { rw_dir_perms create setattr relabelfrom };
 allow artd apk_tmp_file:file r_file_perms;
