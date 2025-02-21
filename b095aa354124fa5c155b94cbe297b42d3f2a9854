@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c8b303a5_8f26ed1c",
+        "filename": "private/hal_drm.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2025-02-21T20:45:45Z",
+      "side": 1,
+      "message": "nit; probably you want to be more specific (`-hal_widevine_system`) for this neverallow and below two, as declaring coredomain as HAL isn\u0027t surely common.",
+      "range": {
+        "startLine": 36,
+        "startChar": 17,
+        "endLine": 36,
+        "endChar": 27
+      },
+      "revId": "b095aa354124fa5c155b94cbe297b42d3f2a9854",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0d927198_cbd7843b",
+        "filename": "private/hal_widevine_system.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2025-02-21T20:45:45Z",
+      "side": 1,
+      "message": "I can\u0027t find this on `system/sepolicy/private/file_contexts`, I would expect this entry also to be under `system/sepolicy` if you want types to be there.",
+      "range": {
+        "startLine": 4,
+        "startChar": 5,
+        "endLine": 4,
+        "endChar": 29
+      },
+      "revId": "b095aa354124fa5c155b94cbe297b42d3f2a9854",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
