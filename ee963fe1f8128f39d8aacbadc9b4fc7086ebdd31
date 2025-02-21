@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "372e4f19_e1270b53",
+        "filename": "private/app.te",
+        "patchSetId": 6
+      },
+      "lineNbr": 699,
+      "author": {
+        "id": 2051151
+      },
+      "writtenOn": "2025-02-21T06:47:10Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "284abf76_e53bb0c4",
+      "range": {
+        "startLine": 693,
+        "startChar": 0,
+        "endLine": 699,
+        "endChar": 0
+      },
+      "revId": "ee963fe1f8128f39d8aacbadc9b4fc7086ebdd31",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a7705d44_bc190fd8",
@@ -37,6 +61,30 @@
       "writtenOn": "2025-02-21T04:01:29Z",
       "side": 1,
       "message": "which values are possible? have you considered enum?",
+      "range": {
+        "startLine": 637,
+        "startChar": 0,
+        "endLine": 637,
+        "endChar": 110
+      },
+      "revId": "ee963fe1f8128f39d8aacbadc9b4fc7086ebdd31",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ec197a00_767fa10d",
+        "filename": "private/property_contexts",
+        "patchSetId": 6
+      },
+      "lineNbr": 637,
+      "author": {
+        "id": 2051151
+      },
+      "writtenOn": "2025-02-21T06:47:10Z",
+      "side": 1,
+      "message": "The follow are the possible value. This property will be used in the developer option to set the le audio mode using the string. \n - \"disabled\"  - All LE audio feature off.\n - \"unicast\"   - Unicast enabled only.\n - \"broadcast\" - Unicast + broadcast enabled.",
+      "parentUuid": "a7705d44_bc190fd8",
       "range": {
         "startLine": 637,
         "startChar": 0,
