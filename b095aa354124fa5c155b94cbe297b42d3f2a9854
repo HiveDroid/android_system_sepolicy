@@ -45,6 +45,30 @@
       },
       "revId": "b095aa354124fa5c155b94cbe297b42d3f2a9854",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4cf0873b_04b3fbfc",
+        "filename": "private/hal_widevine_system.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1856745
+      },
+      "writtenOn": "2025-02-22T10:37:23Z",
+      "side": 1,
+      "message": "oh ok,I have file_contexts under system_ext/private on my device\nsee ag/31882965.\nsince the service is not aosp, should we instead move hal_widevince_system.te to the device\u0027s system_ext sepolicy?",
+      "parentUuid": "0d927198_cbd7843b",
+      "range": {
+        "startLine": 4,
+        "startChar": 5,
+        "endLine": 4,
+        "endChar": 29
+      },
+      "revId": "b095aa354124fa5c155b94cbe297b42d3f2a9854",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
