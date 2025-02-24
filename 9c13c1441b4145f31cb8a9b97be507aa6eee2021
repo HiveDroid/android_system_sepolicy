@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "12ae39ca_549a39ee",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1042276
+      },
+      "writtenOn": "2025-02-24T15:57:40Z",
+      "side": 1,
+      "message": "inc-fs does support fs-verity ioctls.  Did you see any error? It\u0027d be nicer to avoid an extra, incfs specific ioctl (fs-verity is more generic and supported by multiple filesystem, including inc-fs).",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 57
+      },
+      "revId": "9c13c1441b4145f31cb8a9b97be507aa6eee2021",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
