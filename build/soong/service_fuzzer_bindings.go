@@ -463,6 +463,7 @@ var (
 		"sdk_sandbox":                            EXCEPTION_NO_FUZZER,
 		"SurfaceFlinger":                         EXCEPTION_NO_FUZZER,
 		"SurfaceFlingerAIDL":                     EXCEPTION_NO_FUZZER,
+		"hello.world.IHello/default":             []string{"hello-world-fuzzer"},
 		"suspend_control":                        []string{"suspend_service_fuzzer"},
 		"suspend_control_internal":               []string{"suspend_service_internal_fuzzer"},
 		"supervision":                            EXCEPTION_NO_FUZZER,

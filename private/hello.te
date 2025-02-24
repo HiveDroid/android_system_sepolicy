@@ -1,0 +1,13 @@
+type hello, domain;
+typeattribute hello coredomain;
+
+type hello_exec, system_file_type, exec_type, file_type;
+init_daemon_domain(hello)
+
+binder_service(hello)
+binder_use(hello)
+binder_call(hello, binderservicedomain)
+
+allow hello hello_service:service_manager { add find };
+
+

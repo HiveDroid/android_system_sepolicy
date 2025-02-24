@@ -342,6 +342,7 @@
 /system/bin/pbtombstone                                           pbtombstone_exec
 /system/bin/servicemanager                                        servicemanager_exec
 /system/bin/surfaceflinger                                        surfaceflinger_exec
+/system/bin/hello-world-service-test                              hello_exec
 /system/bin/gpuservice                                            gpuservice_exec
 /system/bin/bufferhubd                                            bufferhubd_exec
 /system/bin/performanced                                          performanced_exec
