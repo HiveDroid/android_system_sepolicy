@@ -41,6 +41,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "909885d8_25e0d21e",
+        "filename": "private/file_contexts",
+        "patchSetId": 3
+      },
+      "lineNbr": 558,
+      "author": {
+        "id": 1856745
+      },
+      "writtenOn": "2025-02-24T09:34:19Z",
+      "side": 1,
+      "message": "ag/31906388 merged!",
+      "parentUuid": "4b2472f0_0625279f",
+      "range": {
+        "startLine": 558,
+        "startChar": 0,
+        "endLine": 558,
+        "endChar": 128
+      },
+      "revId": "ea494f23bdc82ea546affd669a1ed7157b7dfa43",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "042ee6b8_35101715",
@@ -54,6 +78,30 @@
       "writtenOn": "2025-02-24T07:07:14Z",
       "side": 1,
       "message": "ditto",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 8,
+        "endChar": 0
+      },
+      "revId": "ea494f23bdc82ea546affd669a1ed7157b7dfa43",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "977f23a6_3bab41ba",
+        "filename": "private/hal_widevine_system.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1856745
+      },
+      "writtenOn": "2025-02-24T09:34:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "042ee6b8_35101715",
       "range": {
         "startLine": 1,
         "startChar": 0,
