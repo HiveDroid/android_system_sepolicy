@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "26abd859_23ef45f4",
+        "filename": "private/app.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 441,
+      "author": {
+        "id": 1042276
+      },
+      "writtenOn": "2025-02-24T15:56:39Z",
+      "side": 1,
+      "message": "This looks similar (but different) to L267.  Would it be better to add there instead? (note that this capability isn\u0027t specific to ART components)",
+      "range": {
+        "startLine": 439,
+        "startChar": 0,
+        "endLine": 441,
+        "endChar": 2
+      },
+      "revId": "78f6737e4ab3bb56e180fda6babb5f25f2616792",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4c1fb229_6f31d117",
+        "filename": "private/artd.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1042276
+      },
+      "writtenOn": "2025-02-24T15:56:39Z",
+      "side": 1,
+      "message": "I don\u0027t think write is necessary?",
+      "range": {
+        "startLine": 43,
+        "startChar": 31,
+        "endLine": 43,
+        "endChar": 32
+      },
+      "revId": "78f6737e4ab3bb56e180fda6babb5f25f2616792",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
