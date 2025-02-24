@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c3d0b616_f33c34ce",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2025-02-24T07:07:14Z",
+      "side": 1,
+      "message": "v",
+      "revId": "ea494f23bdc82ea546affd669a1ed7157b7dfa43",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4b2472f0_0625279f",
+        "filename": "private/file_contexts",
+        "patchSetId": 3
+      },
+      "lineNbr": 558,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2025-02-24T07:07:14Z",
+      "side": 1,
+      "message": "have you verified that this doesn\u0027t conflict with your internal change ag/31882965 ? if it does, please upload this to the internal branch first with a partial revert change of ag/31882965.",
+      "range": {
+        "startLine": 558,
+        "startChar": 0,
+        "endLine": 558,
+        "endChar": 128
+      },
+      "revId": "ea494f23bdc82ea546affd669a1ed7157b7dfa43",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "042ee6b8_35101715",
+        "filename": "private/hal_widevine_system.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2025-02-24T07:07:14Z",
+      "side": 1,
+      "message": "ditto",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 8,
+        "endChar": 0
+      },
+      "revId": "ea494f23bdc82ea546affd669a1ed7157b7dfa43",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
