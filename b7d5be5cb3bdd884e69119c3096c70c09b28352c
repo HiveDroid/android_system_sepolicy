@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f2073559_db322b09",
+        "filename": "private/vold.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 475,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2025-02-25T23:07:36Z",
+      "side": 1,
+      "message": "IIUC, tee is a vendor domain. Why isn\u0027t this implemented via a HAL to avoid compatibility issues?",
+      "revId": "b7d5be5cb3bdd884e69119c3096c70c09b28352c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
