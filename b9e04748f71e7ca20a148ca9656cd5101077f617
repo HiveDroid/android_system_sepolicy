@@ -35,6 +35,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "cd59a080_db18d3f1",
+        "filename": "build/soong/service_fuzzer_bindings.go",
+        "patchSetId": 11
+      },
+      "lineNbr": 128,
+      "author": {
+        "id": 1647128
+      },
+      "writtenOn": "2025-02-25T20:19:55Z",
+      "side": 1,
+      "message": "I will change this.",
+      "parentUuid": "967d1e21_f46b4f1e",
+      "revId": "b9e04748f71e7ca20a148ca9656cd5101077f617",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9deac5c2_e1c96359",
@@ -48,6 +66,24 @@
       "writtenOn": "2025-02-06T01:59:45Z",
       "side": 1,
       "message": "are these needed by different clients, and that\u0027s why we have a separate type for hal_authgraph_mgmt_service?",
+      "revId": "b9e04748f71e7ca20a148ca9656cd5101077f617",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4c1860bc_97f48d71",
+        "filename": "private/service_contexts",
+        "patchSetId": 11
+      },
+      "lineNbr": 107,
+      "author": {
+        "id": 1647128
+      },
+      "writtenOn": "2025-02-25T20:19:55Z",
+      "side": 1,
+      "message": "I will change this.",
+      "parentUuid": "9deac5c2_e1c96359",
       "revId": "b9e04748f71e7ca20a148ca9656cd5101077f617",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
