@@ -34,6 +34,24 @@
       "parentUuid": "f2073559_db322b09",
       "revId": "b7d5be5cb3bdd884e69119c3096c70c09b28352c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6138b0f1_eab0a47d",
+        "filename": "private/vold.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 475,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2025-02-26T22:02:02Z",
+      "side": 1,
+      "message": "Ack, thanks for that. I don\u0027t mind either way, up to the system team to decide if this is worth pursuing. LGTM from a policy\u0027s perspective.",
+      "parentUuid": "b6294c05_6745852e",
+      "revId": "b7d5be5cb3bdd884e69119c3096c70c09b28352c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
