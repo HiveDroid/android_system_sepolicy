@@ -16,6 +16,24 @@
       "message": "IIUC, tee is a vendor domain. Why isn\u0027t this implemented via a HAL to avoid compatibility issues?",
       "revId": "b7d5be5cb3bdd884e69119c3096c70c09b28352c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b6294c05_6745852e",
+        "filename": "private/vold.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 475,
+      "author": {
+        "id": 1962190
+      },
+      "writtenOn": "2025-02-26T19:58:17Z",
+      "side": 1,
+      "message": "Talked about this via email with @inseob@google.com and @smoreland@google.com.\n\nWe couldn\u0027t use a `hal_attribute` exactly because there\u0027s a bunch of `neverallows` for HAL servers that `vold` doesn\u0027t abide by. We could manually do something similar to what `hal_attribute` does to create a `fwk_vold_client` attribute and add that to this `neverallow` instead. However, that would require adding new public attributes and Trusty wants to be able to use this interface in 2025O4, which is already frozen. Also, we don\u0027t currently have any non-tee use cases in mind.\n \nWhat do you think of adding `tee` now and changing to `fwk_vold_client` in the future?",
+      "parentUuid": "f2073559_db322b09",
+      "revId": "b7d5be5cb3bdd884e69119c3096c70c09b28352c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
