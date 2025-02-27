@@ -361,6 +361,7 @@ hal_attribute(face);
 hal_attribute(fastboot);
 hal_attribute(fingerprint);
 hal_attribute(gatekeeper);
+hal_attribute(gateweaver);
 hal_attribute(gnss);
 hal_attribute(graphics_allocator);
 hal_attribute(graphics_composer);
