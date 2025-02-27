@@ -1,0 +1,13 @@
+# Domains for the Gateweaver HAL, which provides secure generation/storage of protector key
+# associated with user's LSKF. This protector key is used to protect synthetic password
+# in lock setting sevice.
+binder_call(hal_gateweaver_client, hal_gateweaver_server)
+
+hal_attribute_service(hal_gateweaver, hal_gateweaver_service)
+
+binder_use(hal_gateweaver_server)
+binder_use(hal_gateweaver_client)
+
+# The Gateweaver HAL service may need to communicate with a trusted application running
+# in the TEE, which is represented by the tee_device permission.
+allow hal_Gatekeeper_server tee_device:chr_file rw_file_perms;
