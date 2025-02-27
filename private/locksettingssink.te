@@ -1,0 +1,8 @@
+typeattribute locksettingssink coredomain;
+
+init_daemon_domain(locksettingssink)
+
+binder_use(locksettingssink)
+binder_service(locksettingssink)
+
+add_service(locksettingssink, locksettingssink_service)

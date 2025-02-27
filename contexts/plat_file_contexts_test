@@ -393,6 +393,7 @@
 /system/bin/linker64                                              system_linker_exec
 /system/bin/linker63                                              system_file
 /system/bin/linkerconfig                                          linkerconfig_exec
+/system/bin/locksettingssink	                                    locksettingssink_exec
 /system/bin/bootstrap/linker                                      system_linker_exec
 /system/bin/bootstrap/linker64                                    system_linker_exec
 /system/bin/bootstrap/linker63                                    system_file

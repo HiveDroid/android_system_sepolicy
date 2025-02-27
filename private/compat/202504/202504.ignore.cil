@@ -5,5 +5,8 @@
 (typeattribute new_objects)
 (typeattributeset new_objects
   ( new_objects
+    gateweaver_data_file
+    hal_gateweaver_service
+    locksettingssink_service
     pbtombstone_exec
   ))
