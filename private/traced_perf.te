@@ -51,6 +51,10 @@ userdebug_or_eng(`
   allow traced_perf debugfs_tracing_debug:file r_file_perms;
 ')
 
+# Allow reading /sysfs/devices files to get pmu event configs.
+allow traced_perf sysfs_devices_block:dir r_dir_perms;
+allow traced_perf sysfs_devices_block:file r_file_perms;
+
 # Do not audit the cases where traced_perf attempts to access /proc/[pid] for
 # domains that it cannot read.
 dontaudit traced_perf domain:dir { search getattr open };
