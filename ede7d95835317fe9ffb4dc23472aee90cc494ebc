@@ -1,5 +1,23 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1f6a230e_f81c205a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1962190
+      },
+      "writtenOn": "2025-02-28T18:00:37Z",
+      "side": 1,
+      "message": "Performance regression looks like it was due to a change between the last build the regressing test was run for and the build used as a base for the presubmit.",
+      "revId": "ede7d95835317fe9ffb4dc23472aee90cc494ebc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
