@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0b7f631f_6311ecc5",
+        "filename": "private/system_server.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 704,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2025-03-03T23:25:49Z",
+      "side": 1,
+      "message": "\u0027dontaudit\u0027 should be sufficient btw, if the file returns a permission error, you know it exists.",
+      "range": {
+        "startLine": 704,
+        "startChar": 55,
+        "endLine": 704,
+        "endChar": 62
+      },
+      "revId": "3921407f041431ae8ce3635e661b2883d857e83b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
