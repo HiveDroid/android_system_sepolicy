@@ -1323,6 +1323,9 @@ get_prop(system_server, wifi_config_prop)
 # Only system server can access BINDER_FREEZE and BINDER_GET_FROZEN_INFO
 allowxperm system_server binder_device:chr_file ioctl { BINDER_FREEZE BINDER_GET_FROZEN_INFO };
 
+# Only system server can set up binder netlink reports
+allow system_server self:binder setup_report;
+
 # Watchdog prints debugging log to /dev/kmsg_debug.
 userdebug_or_eng(`
   allow system_server kmsg_debug_device:chr_file { open append getattr };
