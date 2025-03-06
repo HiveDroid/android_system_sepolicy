@@ -660,7 +660,6 @@ bluetooth.framework.adapter_address_validation       u:object_r:bluetooth_config
 bluetooth.core.gap.le.privacy.enabled                u:object_r:bluetooth_config_prop:s0 exact bool
 bluetooth.core.gap.le.conn.min.limit                 u:object_r:bluetooth_config_prop:s0 exact int
 bluetooth.core.gap.le.conn.only_init_1m_phy.enabled  u:object_r:bluetooth_config_prop:s0 exact bool
-bluetooth.core.le_audio.inband_ringtone.supported    u:object_r:bluetooth_config_prop:s0 exact bool
 
 bluetooth.device.default_name                        u:object_r:bluetooth_config_prop:s0 exact string
 bluetooth.device.class_of_device                     u:object_r:bluetooth_config_prop:s0 exact string
@@ -708,6 +707,8 @@ bluetooth.core.classic.sniff_min_intervals           u:object_r:bluetooth_config
 bluetooth.core.classic.sniff_attempts                u:object_r:bluetooth_config_prop:s0 exact string
 bluetooth.core.classic.sniff_timeouts                u:object_r:bluetooth_config_prop:s0 exact string
 
+bluetooth.core.le_audio.inband_ringtone.supported    u:object_r:bluetooth_config_prop:s0 exact bool
+bluetooth.core.le_audio.codec_extension_aidl.enabled u:object_r:bluetooth_config_prop:s0 exact bool
 bluetooth.core.le.min_connection_interval            u:object_r:bluetooth_config_prop:s0 exact uint
 bluetooth.core.le.max_connection_interval            u:object_r:bluetooth_config_prop:s0 exact uint
 bluetooth.core.le.min_connection_interval_relaxed    u:object_r:bluetooth_config_prop:s0 exact uint
