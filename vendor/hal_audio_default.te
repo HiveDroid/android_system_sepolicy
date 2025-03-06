@@ -4,6 +4,10 @@ hal_server_domain(hal_audio_default, hal_audio)
 type hal_audio_default_exec, exec_type, vendor_file_type, file_type;
 init_daemon_domain(hal_audio_default)
 
+type hal_audio_default_tmpfs, file_type;
+typeattribute hal_audio_default_tmpfs hal_audio_server_tmpfs_type;
+tmpfs_domain(hal_audio_default)
+
 hal_client_domain(hal_audio_default, hal_allocator)
 
 # android.frameworks.sensorservice through libsensorndkbridge
