@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2371f9dd_8270f893",
+        "filename": "private/bug_map",
+        "patchSetId": 1
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2025-03-07T01:53:18Z",
+      "side": 1,
+      "message": "Consider using `dontaudit` if this denial is intended.",
+      "range": {
+        "startLine": 6,
+        "startChar": 0,
+        "endLine": 6,
+        "endChar": 52
+      },
+      "revId": "4ed1b6afe9c5bfdd36c881fdfd7bb06e5aef382a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
