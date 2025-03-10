@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e135cebf_dc785bf4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1899520
+      },
+      "writtenOn": "2025-03-10T18:32:02Z",
+      "side": 1,
+      "message": "I don\u0027t see how this policy update, which makes the policy strictly more permissive, would result in new denials.",
+      "revId": "5930eed07729962e963f6e8153a856921dfead51",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
