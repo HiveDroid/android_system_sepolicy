@@ -2,6 +2,7 @@
 # network capabilities
 neverallow {
   halserverdomain
+  -hal_bluetooth_client
   -hal_bluetooth_server
   -hal_can_controller_server
   -hal_wifi_server
