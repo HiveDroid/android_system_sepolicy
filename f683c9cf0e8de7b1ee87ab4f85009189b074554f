@@ -22,6 +22,30 @@
       },
       "revId": "f683c9cf0e8de7b1ee87ab4f85009189b074554f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9845d7a7_a5d1e744",
+        "filename": "private/vmlauncher_app.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1019013
+      },
+      "writtenOn": "2025-03-11T06:33:24Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9d02ac90_9b7b7e7e",
+      "range": {
+        "startLine": 8,
+        "startChar": 0,
+        "endLine": 8,
+        "endChar": 63
+      },
+      "revId": "f683c9cf0e8de7b1ee87ab4f85009189b074554f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
