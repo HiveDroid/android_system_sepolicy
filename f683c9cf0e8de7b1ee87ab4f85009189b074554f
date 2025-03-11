@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9d02ac90_9b7b7e7e",
+        "filename": "private/vmlauncher_app.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2025-03-11T04:58:45Z",
+      "side": 1,
+      "message": "please file a bug to webview team and then add TODO here.",
+      "range": {
+        "startLine": 8,
+        "startChar": 0,
+        "endLine": 8,
+        "endChar": 63
+      },
+      "revId": "f683c9cf0e8de7b1ee87ab4f85009189b074554f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
