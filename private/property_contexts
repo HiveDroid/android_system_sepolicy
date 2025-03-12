@@ -1835,3 +1835,6 @@ mmd. u:object_r:mmd_prop:s0
 mmd.zram.enabled u:object_r:mmd_shared_prop:s0 exact bool
 mmd.enabled_aconfig u:object_r:mmd_shared_status_prop:s0 exact bool
 mmd.status. u:object_r:mmd_status_prop:s0
+
+# Properties for disabling unused system services in desktop
+config.disable_desktop_incompatibles_services_prop u:object_r:disable_desktop_incompatibles_services_prop:s0 exact bool
