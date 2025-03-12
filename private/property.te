@@ -111,6 +111,7 @@ until_board_api(202504, `
 # These types will be public starting at board api 202504
 until_board_api(202504, `
     system_vendor_config_prop(trusty_security_vm_sys_vendor_prop)
+    system_vendor_config_prop(vendor_sensors_prop)
 ')
 
 # Properties which should only be written by vendor_init
