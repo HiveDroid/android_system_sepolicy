@@ -1732,3 +1732,6 @@ neverallow {
   -system_server
   -shell
 } power_debug_prop:property_service set;
+
+# Allow system_server to read prop for disabling desktop services
+get_prop(system_server, disable_desktop_incompatibles_services_prop)
