@@ -119,6 +119,7 @@ system_vendor_config_prop(high_barometer_quality_prop)
 system_vendor_config_prop(mmd_prop)
 system_vendor_config_prop(mmd_shared_prop)
 system_vendor_config_prop(prefetch_boot_prop)
+system_vendor_config_prop(vendor_sensors_hal_prop)
 until_board_api(202504, `
     system_vendor_config_prop(drm_config_prop)
 ')
