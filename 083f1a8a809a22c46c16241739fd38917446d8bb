@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fbb859eb_10633824",
+        "filename": "private/property_contexts",
+        "patchSetId": 4
+      },
+      "lineNbr": 1840,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2025-03-13T00:21:16Z",
+      "side": 1,
+      "message": "can you use a more structured namespace?\n\nSee [1] https://source.android.com/docs/core/architecture/configuration/add-system-properties#property-name as a reference.",
+      "range": {
+        "startLine": 1840,
+        "startChar": 0,
+        "endLine": 1840,
+        "endChar": 50
+      },
+      "revId": "083f1a8a809a22c46c16241739fd38917446d8bb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
