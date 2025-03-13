@@ -188,6 +188,30 @@
       },
       "revId": "070e661c000b25e6086445f95fa2ba25dd904fa7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "69130790_b67b9826",
+        "filename": "vendor/hal_audio_default.te",
+        "patchSetId": 4
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2025-03-13T14:47:32Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "bab00262_be2f5b16",
+      "range": {
+        "startLine": 8,
+        "startChar": 0,
+        "endLine": 8,
+        "endChar": 66
+      },
+      "revId": "070e661c000b25e6086445f95fa2ba25dd904fa7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
