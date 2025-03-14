@@ -530,7 +530,11 @@ neverallow { domain -dumpstate -init -vendor_init -system_server } binderfs_logs
 
 # Needed for loading kernel modules.
 # TODO(384942085): Reduce the scope.
+# 12-18 17:10:56.060  root   511   511 I auditd  : type=1400 audit(0.0:5): avc:  denied  { search } for  comm="modprobe" scontext=u:r:insmod-sh:s0 tcontext=u:r:kernel:s0 tclass=key permissive=0
+# 12-18 17:10:56.060  root   511   511 W modprobe: type=1400 audit(0.0:5): avc:  denied  { search } for  scontext=u:r:insmod-sh:s0 tcontext=u:r:kernel:s0 tclass=key permissive=0
+is_flag_disabled(RELEASE_SEPOLICY_RESTRICT_KERNEL_KEYRING_SEARCH, `
 allow domain kernel:key search;
+')
 
 # Allow access to linkerconfig file
 allow domain linkerconfig_file:dir search;
