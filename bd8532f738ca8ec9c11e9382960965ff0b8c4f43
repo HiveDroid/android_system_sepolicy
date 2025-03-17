@@ -22,6 +22,30 @@
       },
       "revId": "bd8532f738ca8ec9c11e9382960965ff0b8c4f43",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1f9eef7c_51cbdcd9",
+        "filename": "private/domain.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 534,
+      "author": {
+        "id": 1042276
+      },
+      "writtenOn": "2025-03-17T14:59:12Z",
+      "side": 1,
+      "message": "Removed.  I didn\u0027t intend to include them... Thanks for catching!",
+      "parentUuid": "6e2c31ca_a895227e",
+      "range": {
+        "startLine": 533,
+        "startChar": 0,
+        "endLine": 534,
+        "endChar": 177
+      },
+      "revId": "bd8532f738ca8ec9c11e9382960965ff0b8c4f43",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
