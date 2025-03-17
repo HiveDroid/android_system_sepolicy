@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5d1ed89c_ac0dbbb9",
+        "filename": "build/file_utils.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2025-03-17T12:31:09Z",
+      "side": 1,
+      "message": "what are these lmx, lms, and lme? Would you mind adding a short description about this in the source code?",
+      "range": {
+        "startLine": 48,
+        "startChar": 32,
+        "endLine": 48,
+        "endChar": 35
+      },
+      "revId": "b36574eb70e086ef4e948bda244aeb66e9a7ffc6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "45bdd1c8_6eb26a06",
+        "filename": "build/file_utils_test.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2025-03-17T12:31:09Z",
+      "side": 1,
+      "message": "Does this mean these two rules are from bar.te?",
+      "range": {
+        "startLine": 35,
+        "startChar": 0,
+        "endLine": 37,
+        "endChar": 51
+      },
+      "revId": "b36574eb70e086ef4e948bda244aeb66e9a7ffc6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2fa07771_898e0400",
+        "filename": "build/file_utils_test.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2025-03-17T12:31:09Z",
+      "side": 1,
+      "message": "What do these mean?",
+      "range": {
+        "startLine": 38,
+        "startChar": 0,
+        "endLine": 39,
+        "endChar": 48
+      },
+      "revId": "b36574eb70e086ef4e948bda244aeb66e9a7ffc6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
