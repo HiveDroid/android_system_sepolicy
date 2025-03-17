@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6e2c31ca_a895227e",
+        "filename": "private/domain.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 534,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2025-03-17T00:53:44Z",
+      "side": 1,
+      "message": "This log seems verbose, can you write a description comment instead?",
+      "range": {
+        "startLine": 533,
+        "startChar": 0,
+        "endLine": 534,
+        "endChar": 177
+      },
+      "revId": "bd8532f738ca8ec9c11e9382960965ff0b8c4f43",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
