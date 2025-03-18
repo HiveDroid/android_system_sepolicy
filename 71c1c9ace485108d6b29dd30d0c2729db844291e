@@ -34,6 +34,75 @@
       "parentUuid": "2249d590_25f1296a",
       "revId": "71c1c9ace485108d6b29dd30d0c2729db844291e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "af78c2b7_58ad2091",
+        "filename": "private/prefetch.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2025-03-18T08:31:32Z",
+      "side": 1,
+      "message": "What is this for?",
+      "range": {
+        "startLine": 27,
+        "startChar": 0,
+        "endLine": 27,
+        "endChar": 55
+      },
+      "revId": "71c1c9ace485108d6b29dd30d0c2729db844291e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "810c2552_f4d203b1",
+        "filename": "private/prefetch.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2025-03-18T08:31:32Z",
+      "side": 1,
+      "message": "Is this needed? coredomain (where `prefetch` belongs to) has [1]\n\n[1] https://cs.android.com/android/platform/superproject/main/+/main:system/sepolicy/private/domain.te;drc\u003dbf074d25a43ed8b762bc2f76f842612c5078a98e;l\u003d148",
+      "range": {
+        "startLine": 31,
+        "startChar": 0,
+        "endLine": 31,
+        "endChar": 45
+      },
+      "revId": "71c1c9ace485108d6b29dd30d0c2729db844291e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9e443242_68f03a26",
+        "filename": "private/prefetch.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2025-03-18T08:31:32Z",
+      "side": 1,
+      "message": "Is this needed? \n\nhttps://cs.android.com/android/platform/superproject/main/+/main:system/sepolicy/private/domain.te;drc\u003dbf074d25a43ed8b762bc2f76f842612c5078a98e;l\u003d141",
+      "range": {
+        "startLine": 35,
+        "startChar": 0,
+        "endLine": 35,
+        "endChar": 49
+      },
+      "revId": "71c1c9ace485108d6b29dd30d0c2729db844291e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
