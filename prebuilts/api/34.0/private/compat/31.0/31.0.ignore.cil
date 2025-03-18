@@ -49,4 +49,6 @@
     vendor_vm_file
     vendor_vm_data_file
     virtual_device_service
+    dmabuf_codecmm_heap_device
+    dmabuf_codecmm_secure_heap_device
   ))
