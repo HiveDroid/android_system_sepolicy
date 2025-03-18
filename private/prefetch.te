@@ -22,3 +22,14 @@ neverallow {
   -init
   -shell
 } ctl_prefetch_prop:property_service set;
+
+# Allow prefetch an access to rootfs
+allow prefetch rootfs:dir { open read search getattr };
+
+# Allow prefetch to preload system critical files
+allow prefetch system_file:dir { open read search getattr };
+allow prefetch system_file:file r_file_perms;
+
+# Allow prefetch to preload system critical libraries
+allow prefetch system_lib_file:dir { open read search getattr };
+allow prefetch system_lib_file:file r_file_perms;
