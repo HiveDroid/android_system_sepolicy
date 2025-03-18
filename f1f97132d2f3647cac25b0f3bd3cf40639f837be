@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "53493fc0_afeaed6b",
+        "filename": "private/hal_neverallows.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2025-03-18T02:23:29Z",
+      "side": 1,
+      "message": "(sorry for delay, I was out)\n\nOkay, so the #1 preference would be:\n\nChange:\n```\n-allow hal_bluetooth self:global_capability_class_set net_admin;\n+allow hal_bluetooth_server self:global_capability_class_set net_admin;\n```\n\nOnly the server needs this permission, and the client hopefully doesn\u0027t. If that works, we should merge that instead of adding an exception.\n\n---\n\nOtherwise, secondarily, if we add an exception, I\u0027d like jeffv@ or tweek@ to take a look since I\u0027m less familiar with \u0027net_admin\u0027 and the security story around these permissions. However, you should s/hal_bluetooth_client/hal_audio_server/g here, so that we remove restrictions from fewer processes.",
+      "range": {
+        "startLine": 5,
+        "startChar": 3,
+        "endLine": 5,
+        "endChar": 23
+      },
+      "revId": "f1f97132d2f3647cac25b0f3bd3cf40639f837be",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
