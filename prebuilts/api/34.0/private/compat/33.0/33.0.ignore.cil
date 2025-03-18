@@ -83,4 +83,6 @@
     zoned_block_device
     future_pm_prop
     vfio_device
+    dmabuf_codecmm_heap_device
+    dmabuf_codecmm_secure_heap_device
   ))

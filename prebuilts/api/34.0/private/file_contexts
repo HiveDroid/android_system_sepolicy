@@ -95,6 +95,9 @@
 /dev/dma_heap/system    u:object_r:dmabuf_system_heap_device:s0
 /dev/dma_heap/system-uncached    u:object_r:dmabuf_system_heap_device:s0
 /dev/dma_heap/system-secure(.*)	 u:object_r:dmabuf_system_secure_heap_device:s0
+/dev/dma_heap/heap-cached-codecmm  u:object_r:dmabuf_codecmm_heap_device:s0
+/dev/dma_heap/heap-codecmm  u:object_r:dmabuf_codecmm_heap_device:s0
+/dev/dma_heap/heap-secure-codecmm  u:object_r:dmabuf_codecmm_secure_heap_device:s0
 /dev/dm-user(/.*)?	u:object_r:dm_user_device:s0
 /dev/ublk-control	u:object_r:ublk_control_device:s0
 /dev/device-mapper	u:object_r:dm_device:s0

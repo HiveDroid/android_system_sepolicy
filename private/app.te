@@ -460,6 +460,8 @@ allowxperm { appdomain -bluetooth } self:{ rawip_socket tcp_socket udp_socket }
 allow { appdomain -isolated_app_all } ion_device:chr_file r_file_perms;
 allow { appdomain -isolated_app_all } dmabuf_system_heap_device:chr_file r_file_perms;
 allow { appdomain -isolated_app_all } dmabuf_system_secure_heap_device:chr_file r_file_perms;
+allow { appdomain -isolated_app_all } dmabuf_codecmm_heap_device:chr_file r_file_perms;
+allow { appdomain -isolated_app_all } dmabuf_codecmm_secure_heap_device:chr_file r_file_perms;
 
 # Allow AAudio apps to use shared memory file descriptors from the HAL
 allow { appdomain -isolated_app_all } hal_audio:fd use;
