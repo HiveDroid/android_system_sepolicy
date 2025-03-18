@@ -36,6 +36,23 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f509d6d9_180e7a09",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2025-03-18T09:15:56Z",
+      "side": 1,
+      "message": "It would be helpful to include the selinux denials that you\u0027re addressing in the commit message. As Jiyong mentioned, these permissions seem to be largely or perhaps entirely already granted, so including denials will help us understand what\u0027s actually needed.",
+      "revId": "71c1c9ace485108d6b29dd30d0c2729db844291e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "af78c2b7_58ad2091",
