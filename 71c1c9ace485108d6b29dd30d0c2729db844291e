@@ -16,6 +16,24 @@
       "message": "Just in case, do you also check that replay was working without SELinux errors?",
       "revId": "71c1c9ace485108d6b29dd30d0c2729db844291e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9abf9e51_36282025",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 3594307
+      },
+      "writtenOn": "2025-03-18T08:23:44Z",
+      "side": 1,
+      "message": "I explicitly invoked `prefetch replay` and confirmed that selinux does not report an error. let me reflect that on CL message.",
+      "parentUuid": "2249d590_25f1296a",
+      "revId": "71c1c9ace485108d6b29dd30d0c2729db844291e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
