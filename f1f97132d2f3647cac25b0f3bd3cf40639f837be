@@ -22,6 +22,30 @@
       },
       "revId": "f1f97132d2f3647cac25b0f3bd3cf40639f837be",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7a277636_9ce4ed90",
+        "filename": "private/hal_neverallows.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2025-03-18T02:24:33Z",
+      "side": 1,
+      "message": "Okay, wait, in the middle of both of those, you could also consider:\n\n```\n# permission should only be for bluetooth server, but it\u0027s accidentally for the client as well\nallow { hal_bluetooth -hal_audio_server } self:global_capability_class_set net_admin;\n```",
+      "parentUuid": "53493fc0_afeaed6b",
+      "range": {
+        "startLine": 5,
+        "startChar": 3,
+        "endLine": 5,
+        "endChar": 23
+      },
+      "revId": "f1f97132d2f3647cac25b0f3bd3cf40639f837be",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
