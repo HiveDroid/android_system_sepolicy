@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2249d590_25f1296a",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1981075
+      },
+      "writtenOn": "2025-03-18T08:10:30Z",
+      "side": 1,
+      "message": "Just in case, do you also check that replay was working without SELinux errors?",
+      "revId": "71c1c9ace485108d6b29dd30d0c2729db844291e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
