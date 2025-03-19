@@ -118,6 +118,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ed597663_e61e8a4f",
+        "filename": "private/prefetch.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2025-03-19T09:31:44Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "b891c269_6f44cab6",
+      "range": {
+        "startLine": 27,
+        "startChar": 0,
+        "endLine": 27,
+        "endChar": 55
+      },
+      "revId": "71c1c9ace485108d6b29dd30d0c2729db844291e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "810c2552_f4d203b1",
