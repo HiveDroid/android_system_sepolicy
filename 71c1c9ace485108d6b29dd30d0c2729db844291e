@@ -53,6 +53,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1c65b253_0d0f0ba8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3594307
+      },
+      "writtenOn": "2025-03-19T09:29:55Z",
+      "side": 1,
+      "message": "Hello, I have tested the current label and I narrowed the labels down to `rootfs:dir` for prefetch to work correctly.\n\nPrefetch gathers ftrace events for page cache addition to",
+      "parentUuid": "f509d6d9_180e7a09",
+      "revId": "71c1c9ace485108d6b29dd30d0c2729db844291e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "af78c2b7_58ad2091",
@@ -66,6 +84,30 @@
       "writtenOn": "2025-03-18T08:31:32Z",
       "side": 1,
       "message": "What is this for?",
+      "range": {
+        "startLine": 27,
+        "startChar": 0,
+        "endLine": 27,
+        "endChar": 55
+      },
+      "revId": "71c1c9ace485108d6b29dd30d0c2729db844291e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b891c269_6f44cab6",
+        "filename": "private/prefetch.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 3594307
+      },
+      "writtenOn": "2025-03-19T09:29:55Z",
+      "side": 1,
+      "message": "prefetch walks through the directory tree to gather a map of inodes for resolving file path. paths such as `/system/lib64` are blocked behind `rootfs` since tree walking starts from `/`.",
+      "parentUuid": "af78c2b7_58ad2091",
       "range": {
         "startLine": 27,
         "startChar": 0,
@@ -99,6 +141,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f713f35b_d5ee7405",
+        "filename": "private/prefetch.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 3594307
+      },
+      "writtenOn": "2025-03-19T09:29:55Z",
+      "side": 1,
+      "message": "I did not know this, thank you! I tested removing it and confirmed they are redundant.",
+      "parentUuid": "810c2552_f4d203b1",
+      "range": {
+        "startLine": 31,
+        "startChar": 0,
+        "endLine": 31,
+        "endChar": 45
+      },
+      "revId": "71c1c9ace485108d6b29dd30d0c2729db844291e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9e443242_68f03a26",
@@ -112,6 +178,30 @@
       "writtenOn": "2025-03-18T08:31:32Z",
       "side": 1,
       "message": "Is this needed? \n\nhttps://cs.android.com/android/platform/superproject/main/+/main:system/sepolicy/private/domain.te;drc\u003dbf074d25a43ed8b762bc2f76f842612c5078a98e;l\u003d141",
+      "range": {
+        "startLine": 35,
+        "startChar": 0,
+        "endLine": 35,
+        "endChar": 49
+      },
+      "revId": "71c1c9ace485108d6b29dd30d0c2729db844291e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c3790ed6_366910ba",
+        "filename": "private/prefetch.te",
+        "patchSetId": 3
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 3594307
+      },
+      "writtenOn": "2025-03-19T09:29:55Z",
+      "side": 1,
+      "message": "I tested removing it and confirmed they are redundant.",
+      "parentUuid": "9e443242_68f03a26",
       "range": {
         "startLine": 35,
         "startChar": 0,
