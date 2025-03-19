@@ -16,6 +16,29 @@
       "message": "looks fine to me. thanks!",
       "revId": "97b3e8a52d31f0b6914ce388773431e040d88619",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d8f5358f_6400c4d3",
+        "filename": "private/prefetch.te",
+        "patchSetId": 4
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2025-03-19T09:57:11Z",
+      "side": 1,
+      "message": "r_dir_perms can be used instead. But that\u0027s just a nit. LGTM.",
+      "range": {
+        "startLine": 28,
+        "startChar": 26,
+        "endLine": 28,
+        "endChar": 54
+      },
+      "revId": "97b3e8a52d31f0b6914ce388773431e040d88619",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
