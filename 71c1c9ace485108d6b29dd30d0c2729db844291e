@@ -71,6 +71,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6b729662_5979cb44",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3594307
+      },
+      "writtenOn": "2025-03-19T09:32:34Z",
+      "side": 1,
+      "message": "(half-finished message, my apologies)\nPrefetch gathers ftrace events for page cache addition to identify files to preload for next boot, but ftrace reports the file in a form of inodes instead of file path.\nPrefetch needs to walk through the directory from `/` to re-map list of inodes into a file path, but this is blocked by `rootfs:dir`.",
+      "parentUuid": "1c65b253_0d0f0ba8",
+      "revId": "71c1c9ace485108d6b29dd30d0c2729db844291e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "af78c2b7_58ad2091",
