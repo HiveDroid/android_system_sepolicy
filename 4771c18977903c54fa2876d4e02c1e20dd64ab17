@@ -1,0 +1,39 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9876822e_a00bfca8",
+        "filename": "private/property_contexts",
+        "patchSetId": 2
+      },
+      "lineNbr": 511,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2025-03-21T00:36:10Z",
+      "side": 1,
+      "message": "Should this be an `int` if this represents a size?",
+      "fixSuggestions": [
+        {
+          "fixId": "7392922c_5c44594f",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "private/property_contexts",
+              "range": {
+                "startLine": 511,
+                "startChar": 0,
+                "endLine": 512,
+                "endChar": 0
+              },
+              "replacement": "ro.camera.resultFmqSize             u:object_r:camera_config_prop:s0 exact int\n"
+            }
+          ]
+        }
+      ],
+      "revId": "4771c18977903c54fa2876d4e02c1e20dd64ab17",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
