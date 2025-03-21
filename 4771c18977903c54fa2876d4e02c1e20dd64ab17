@@ -34,6 +34,24 @@
       ],
       "revId": "4771c18977903c54fa2876d4e02c1e20dd64ab17",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "13af6331_d47c2aa1",
+        "filename": "private/property_contexts",
+        "patchSetId": 2
+      },
+      "lineNbr": 511,
+      "author": {
+        "id": 1121338
+      },
+      "writtenOn": "2025-03-21T05:09:02Z",
+      "side": 1,
+      "message": "Right, I agree that does seem natural.\n\nThough, I was looking at https://cs.android.com/android/platform/superproject/main/+/main:system/core/libcutils/properties.cpp;l\u003d64;drc\u003d118b0803594c21065509c5ae6802f629c9a9c1a5?q\u003dfile:libcutils%20property_get_int32 and we\u0027re using strtoi here, and I also see `dalvik.vm.heapsize ` set as a string, so there was some confusion.\n\nChanged to int, since that seems more natural.",
+      "parentUuid": "9876822e_a00bfca8",
+      "revId": "4771c18977903c54fa2876d4e02c1e20dd64ab17",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
