@@ -1,0 +1,39 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e1ec6365_c661d502",
+        "filename": "public/te_macros",
+        "patchSetId": 1
+      },
+      "lineNbr": 616,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2025-03-21T14:36:05Z",
+      "side": 1,
+      "message": "nit: Since `userdebug_or_eng` blocks can occur outside of of `neverallow` assertions, someone seeing this string may be confused by the meaning here. I would suggest changing it to `SUPPRESSED_BY_USERDEBUG_OR_ENG`. That\u0027s not a great name either, but to me, it more accurately represents what the macro is doing.",
+      "fixSuggestions": [
+        {
+          "fixId": "274d5de2_9cfc4006",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "public/te_macros",
+              "range": {
+                "startLine": 616,
+                "startChar": 0,
+                "endLine": 617,
+                "endChar": 0
+              },
+              "replacement": "# SUPPRESSED_BY_USER\n"
+            }
+          ]
+        }
+      ],
+      "revId": "9f3eac42bd39c236223b5c74af25ca2684df8292",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
