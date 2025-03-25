@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f775f294_2c96a8dd",
+        "filename": "private/platform_app.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2025-03-25T00:05:23Z",
+      "side": 1,
+      "message": "note - this one will want to be `{ appdomain -isolated_app_all }` probably. A lot of app ones - you would want all apps to be able to do these things.",
+      "range": {
+        "startLine": 40,
+        "startChar": 0,
+        "endLine": 40,
+        "endChar": 57
+      },
+      "revId": "b08b704ea338120991d1f4dedc712d1d3db7aed1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
