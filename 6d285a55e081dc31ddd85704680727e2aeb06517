@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0239805e_0f39ef1b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3970037
+      },
+      "writtenOn": "2025-03-26T07:36:49Z",
+      "side": 1,
+      "message": "Hi, just a small cleanup removing a duplicate type label.\nPTAL when you get a chance 😊",
+      "revId": "6d285a55e081dc31ddd85704680727e2aeb06517",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
