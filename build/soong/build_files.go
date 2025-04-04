@@ -103,10 +103,17 @@ func (b *buildFiles) GenerateAndroidBuildActions(ctx android.ModuleContext) {
 		ver := path.Base(dir)
 		b.srcs[".plat_public_"+ver] = b.findSrcsInDirs(ctx, filepath.Join("system", "sepolicy", "prebuilts", "api", ver, "public"))
 		b.srcs[".plat_private_"+ver] = b.findSrcsInDirs(ctx, filepath.Join("system", "sepolicy", "prebuilts", "api", ver, "private"))
-		b.srcs[".system_ext_public_"+ver] = b.findSrcsInDirs(ctx, filepath.Join(ctx.DeviceConfig().SystemExtSepolicyPrebuiltApiDir(), "prebuilts", "api", ver, "public"))
-		b.srcs[".system_ext_private_"+ver] = b.findSrcsInDirs(ctx, filepath.Join(ctx.DeviceConfig().SystemExtSepolicyPrebuiltApiDir(), "prebuilts", "api", ver, "private"))
-		b.srcs[".product_public_"+ver] = b.findSrcsInDirs(ctx, filepath.Join(ctx.DeviceConfig().ProductSepolicyPrebuiltApiDir(), "prebuilts", "api", ver, "public"))
-		b.srcs[".product_private_"+ver] = b.findSrcsInDirs(ctx, filepath.Join(ctx.DeviceConfig().ProductSepolicyPrebuiltApiDir(), "prebuilts", "api", ver, "private"))
+
+                systemextdirs := ctx.DeviceConfig().SystemExtSepolicyPrebuiltApiDirs()
+                for _, dir := range systemextdirs {
+                    b.srcs[".system_ext_public_" + ver] = append(b.srcs[".system_ext_public_" + ver], b.findSrcsInDirs(ctx, filepath.Join(dir, "prebuilts", "api", ver, "public"))...)
+                    b.srcs[".system_ext_private_" + ver] = append(b.srcs[".system_ext_private_" + ver], b.findSrcsInDirs(ctx, filepath.Join(dir, "prebuilts", "api", ver, "private"))...)
+                }
+                productdirs := ctx.DeviceConfig().ProductSepolicyPrebuiltApiDirs()
+                for _, dir := range productdirs {
+                    b.srcs[".product_public_" + ver] = append(b.srcs[".product_public_" + ver], b.findSrcsInDirs(ctx, filepath.Join(dir, "prebuilts", "api", ver, "public"))...)
+                    b.srcs[".product_private_" + ver] = append(b.srcs[".product_private_" + ver], b.findSrcsInDirs(ctx, filepath.Join(dir, "prebuilts", "api", ver, "private"))...)
+                }
 	}
 
 	b.setOutputFiles(ctx)
