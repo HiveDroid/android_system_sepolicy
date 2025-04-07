@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "29d2648c_d5f51cee",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2025-04-07T05:24:20Z",
+      "side": 1,
+      "message": "From @tweek@google.com: Any chance we could reword the commit message a bit? Just to make it more readable. Thanks\n\nKarthik, can you shorten the commit title (possibly writing more description below the title)?",
+      "revId": "bf330f830b419bbb3820670a9a91f5d5cfaec0b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
