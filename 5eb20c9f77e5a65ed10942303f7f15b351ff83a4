@@ -16,6 +16,24 @@
       "message": "I don\u0027t think Android supports user namespaces.",
       "revId": "5eb20c9f77e5a65ed10942303f7f15b351ff83a4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b8447e1a_6d632a0d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1206463
+      },
+      "writtenOn": "2025-04-09T08:04:16Z",
+      "side": 1,
+      "message": "Hi Jiyong,\n\nWe will call ```unshare()``` in the libcamera can we will have below selinux denial:\n```10-23 07:03:06.903  2197  2197 I binder:2193_2: type\u003d1400 audit(0.0:78): avc:  denied  { create } for  scontext\u003du:r:hal_camera_default:s0 tcontext\u003du:r:hal_camera_default:s0 tclass\u003duser_namespace permissive\u003d1```\n\nYou can find more details in this ticket: https://issuetracker.google.com/issues/383380977",
+      "parentUuid": "2accd029_c0b6363b",
+      "revId": "5eb20c9f77e5a65ed10942303f7f15b351ff83a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
