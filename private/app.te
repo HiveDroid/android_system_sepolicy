@@ -51,6 +51,10 @@ get_prop(appdomain, persist_wm_debug_prop)
 get_prop(appdomain, persist_sysui_builder_extras_prop)
 get_prop(appdomain, persist_sysui_ranking_update_prop)
 
+# Allow settings (media router) to read audio properties such as
+# ro.audio.same_type_multi_device_allowed.
+get_prop(appdomain, audio_config_prop)
+
 # Allow the heap dump ART plugin to the count of sessions waiting for OOME
 get_prop(appdomain, traced_oome_heap_session_count_prop)
 
