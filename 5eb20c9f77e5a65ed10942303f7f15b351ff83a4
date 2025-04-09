@@ -70,6 +70,24 @@
       "parentUuid": "2dc5f41f_bf8dc71f",
       "revId": "5eb20c9f77e5a65ed10942303f7f15b351ff83a4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e4868ab6_42def426",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2025-04-09T09:16:25Z",
+      "side": 1,
+      "message": "\u003e Is requesting a waiver the only way to handle this situation for android 15?\n\nI am not sure if this can be waived. \n\nwhy can\u0027t you stop calling unshare?",
+      "parentUuid": "4a09c521_7946ebf2",
+      "revId": "5eb20c9f77e5a65ed10942303f7f15b351ff83a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
