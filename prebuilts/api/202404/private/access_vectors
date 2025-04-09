@@ -797,3 +797,8 @@ class io_uring
 	sqpoll
 	cmd
 }
+
+class user_namespace
+{
+	create
+}
