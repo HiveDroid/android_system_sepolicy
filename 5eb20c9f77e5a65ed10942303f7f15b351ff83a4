@@ -88,6 +88,24 @@
       "parentUuid": "4a09c521_7946ebf2",
       "revId": "5eb20c9f77e5a65ed10942303f7f15b351ff83a4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5e2ceccf_caba13d6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1130869
+      },
+      "writtenOn": "2025-04-09T09:45:30Z",
+      "side": 1,
+      "message": "When use 3rd party IPA(image process algorithm), since no signature file, the IPA will run isolated(in a single process). The process will call unshare().\n\nRef https://git.libcamera.org/libcamera/libcamera.git/tree/src/libcamera/process.cpp\n\nint Process::start(const std::string \u0026path,\n\t\t   const std::vector\u003cstd::string\u003e \u0026args,\n\t\t   const std::vector\u003cint\u003e \u0026fds) {\n......\n\t\tif (isolate())\n......\t\t\n}\n\nint Process::isolate()\n{\n\tint ret \u003d unshare(CLONE_NEWUSER | CLONE_NEWNET);\n\tif (ret) {\n\t\tret \u003d -errno;\n\t\tLOG(Process, Error) \u003c\u003c \"Failed to unshare execution context: \"\n\t\t\t\t    \u003c\u003c strerror(-ret);\n\t\treturn ret;\n\t}\n\n\treturn 0;\n}",
+      "parentUuid": "e4868ab6_42def426",
+      "revId": "5eb20c9f77e5a65ed10942303f7f15b351ff83a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
