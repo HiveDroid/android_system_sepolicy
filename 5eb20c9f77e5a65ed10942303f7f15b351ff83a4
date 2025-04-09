@@ -106,6 +106,24 @@
       "parentUuid": "e4868ab6_42def426",
       "revId": "5eb20c9f77e5a65ed10942303f7f15b351ff83a4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9083db0c_7145a931",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2025-04-09T12:00:35Z",
+      "side": 1,
+      "message": "I am sorry, but I think it\u0027s the issue of the library itself, or you not signing the modules.\n\nthe libcamera homepage says\n\n```\n for IPA module signing: [recommended]\nEither libgnutls28-dev or libssl-dev, openssl\n\nWithout IPA module signing, all IPA modules will be isolated in a separate process. This adds an unnecessary extra overhead at runtime.\n```",
+      "parentUuid": "5e2ceccf_caba13d6",
+      "revId": "5eb20c9f77e5a65ed10942303f7f15b351ff83a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
