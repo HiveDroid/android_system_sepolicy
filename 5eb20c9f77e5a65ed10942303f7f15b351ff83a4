@@ -178,6 +178,24 @@
       "parentUuid": "313d3bf9_989ceb82",
       "revId": "5eb20c9f77e5a65ed10942303f7f15b351ff83a4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c9f3abf5_cedb6f46",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2025-04-16T15:02:40Z",
+      "side": 1,
+      "message": "Ji,\n\nnot sure if android 16 will actually supper user_ns. GKI (android16-6.12) doesn\u0027t have CONFIG_USER_NS set. See [1].\n\nIf you are looking at aosp/3088167 where the security class `user_namespace` was added, I guess it wasn\u0027t mean to actually support user_ns in Android, but just to update the selinux vocabulary to be in sync with the kernel.\n\n[1] https://android.googlesource.com/kernel/common/+/refs/heads/android16-6.12/arch/arm64/configs/gki_defconfig",
+      "parentUuid": "c8bf5286_a0c51d77",
+      "revId": "5eb20c9f77e5a65ed10942303f7f15b351ff83a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
