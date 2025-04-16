@@ -124,6 +124,24 @@
       "parentUuid": "5e2ceccf_caba13d6",
       "revId": "5eb20c9f77e5a65ed10942303f7f15b351ff83a4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8d0ac7d9_86a392d1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4006396
+      },
+      "writtenOn": "2025-04-16T12:51:28Z",
+      "side": 1,
+      "message": "Hi @jiyong@google.com\nProblem is that when running IPA from 3rd party company, it is considered as untrusted binary. We cannot sign IPA on behalf or an external source.\nIn such case, library expects to run it \"isolated\" with restricted access (refer https://libcamera.org/faq.html).\nWe can sign only trusted binaries.",
+      "parentUuid": "9083db0c_7145a931",
+      "revId": "5eb20c9f77e5a65ed10942303f7f15b351ff83a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
