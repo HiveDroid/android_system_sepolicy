@@ -160,6 +160,24 @@
       "parentUuid": "8d0ac7d9_86a392d1",
       "revId": "5eb20c9f77e5a65ed10942303f7f15b351ff83a4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c8bf5286_a0c51d77",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1206463
+      },
+      "writtenOn": "2025-04-16T13:58:40Z",
+      "side": 1,
+      "message": "\u003e As Jiyong mentioned, Android doesn\u0027t support user namespaces. So adding the permissions isn\u0027t going to help actually accomplish your goal.\n\nThe user_namespace selinux class would be added in android16, so I guess android is going to support it. This commit is actually doing the backporting from android 16 to android 15.",
+      "parentUuid": "313d3bf9_989ceb82",
+      "revId": "5eb20c9f77e5a65ed10942303f7f15b351ff83a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
