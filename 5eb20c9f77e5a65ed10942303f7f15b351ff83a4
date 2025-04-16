@@ -142,6 +142,24 @@
       "parentUuid": "9083db0c_7145a931",
       "revId": "5eb20c9f77e5a65ed10942303f7f15b351ff83a4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "313d3bf9_989ceb82",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2025-04-16T13:01:01Z",
+      "side": 1,
+      "message": "As Jiyong mentioned, Android doesn\u0027t support user namespaces. So adding the permissions isn\u0027t going to help actually accomplish your goal. \n\nIf you need to isolate some code in a separate sandbox, then you should do that the Android way - with a new selinux sandbox.\n\n\u003e Without this fix, we will have many cts cases fail under module CtsSecurityHostTestCases. Is requesting a waiver the only way to handle this situation for android 15?\n\nWe do not grant waivers for these tests.",
+      "parentUuid": "8d0ac7d9_86a392d1",
+      "revId": "5eb20c9f77e5a65ed10942303f7f15b351ff83a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
