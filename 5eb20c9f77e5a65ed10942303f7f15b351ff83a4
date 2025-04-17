@@ -196,6 +196,23 @@
       "parentUuid": "c8bf5286_a0c51d77",
       "revId": "5eb20c9f77e5a65ed10942303f7f15b351ff83a4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8f603dcf_1008861e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1130869
+      },
+      "writtenOn": "2025-04-17T05:09:08Z",
+      "side": 1,
+      "message": "BTW, to use GKI for IPA isolation, need also add CONFIG_USER_NS\u003dy in GKI config, ref https://issuetracker.google.com/issues/375317737.",
+      "revId": "5eb20c9f77e5a65ed10942303f7f15b351ff83a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
