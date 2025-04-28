@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c158d404_5f23550e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2025-04-28T00:13:36Z",
+      "side": 1,
+      "message": "Thanks. A similar fix has already been applied to the main branch. It will be available in the next release.",
+      "revId": "81982afd44fa7fde3d326b19942810a796d6e1c5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
