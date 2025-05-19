@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "45ce35cc_659f3552",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2025-05-19T23:27:26Z",
+      "side": 1,
+      "message": "Is this primarily to support `memfd_create(..., MFD_HUGETLB)`?\n\nIs there a usage in AOSP which requires this functionality? Usually we want to avoid accepting sepolicy changes which don\u0027t have a corresponding use in AOSP, as we can\u0027t test and maintain this patch. Additionally, it opens up attack surface which would be closed without this patch.",
+      "revId": "4bec5638ddfd8ef304c195b9c9aa95b1826b2bf1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d605e734_ef1b1dd4",
+        "filename": "private/fs_use",
+        "patchSetId": 1
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2025-05-19T23:27:26Z",
+      "side": 1,
+      "message": "From a security point of view, I suspect we\u0027ll want `hugetlbfs` to be treated similarly to `tmpfs`. I\u0027d recommend replacing this line with:\n\n```\nfs_use_trans hugetlbfs u:object_r:tmpfs:s0;\n```\n\nand eliminate the rest of this change. In my mind, `tmpfs` is in the same security equivalence class as `hugetlbfs`.",
+      "revId": "4bec5638ddfd8ef304c195b9c9aa95b1826b2bf1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
