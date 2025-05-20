@@ -51,6 +51,24 @@
       "message": "From a security point of view, I suspect we\u0027ll want `hugetlbfs` to be treated similarly to `tmpfs`. I\u0027d recommend replacing this line with:\n\n```\nfs_use_trans hugetlbfs u:object_r:tmpfs:s0;\n```\n\nand eliminate the rest of this change. In my mind, `tmpfs` is in the same security equivalence class as `hugetlbfs`.",
       "revId": "4bec5638ddfd8ef304c195b9c9aa95b1826b2bf1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "af689f56_34d83cce",
+        "filename": "private/fs_use",
+        "patchSetId": 1
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2025-05-20T01:44:21Z",
+      "side": 1,
+      "message": "+1",
+      "parentUuid": "d605e734_ef1b1dd4",
+      "revId": "4bec5638ddfd8ef304c195b9c9aa95b1826b2bf1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
