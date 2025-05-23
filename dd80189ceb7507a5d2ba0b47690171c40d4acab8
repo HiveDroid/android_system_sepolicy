@@ -33,6 +33,24 @@
       "message": "Tim and Philip, long time now see :) Wanted to check if there is something we can do on our side to move forward and merge this diff?",
       "revId": "dd80189ceb7507a5d2ba0b47690171c40d4acab8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "df321f7c_06d38ae0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1113714
+      },
+      "writtenOn": "2025-05-23T21:08:15Z",
+      "side": 1,
+      "message": "Hi Svet, can you clarify the use case(s) for this?",
+      "parentUuid": "6e25de91_620edf09",
+      "revId": "dd80189ceb7507a5d2ba0b47690171c40d4acab8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
