@@ -1,0 +1,136 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b6ded156_21673b07",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1415877
+      },
+      "writtenOn": "2025-06-18T03:54:36Z",
+      "side": 1,
+      "message": "Thank you Sheng Yong for the patch. since aosp gerrit is shut down, I\u0027ll merge this internally after review is done.",
+      "revId": "7754d64983206e3d0da96ccd1da32f4c264f5d78",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c1e9e866_5e880540",
+        "filename": "private/apexd.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 185,
+      "author": {
+        "id": 1415877
+      },
+      "writtenOn": "2025-06-18T03:54:36Z",
+      "side": 1,
+      "message": "nit: `r_dir_file`?",
+      "range": {
+        "startLine": 184,
+        "startChar": 0,
+        "endLine": 185,
+        "endChar": 60
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "ad77ae50_8f4a4eca",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "private/apexd.te",
+              "range": {
+                "startLine": 184,
+                "startChar": 0,
+                "endLine": 185,
+                "endChar": 0
+              },
+              "replacement": "r_dir_file(apexd, system_apex_file)\n"
+            }
+          ]
+        }
+      ],
+      "revId": "7754d64983206e3d0da96ccd1da32f4c264f5d78",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f89fef87_edc9f5bb",
+        "filename": "private/file_contexts",
+        "patchSetId": 1
+      },
+      "lineNbr": 419,
+      "author": {
+        "id": 1415877
+      },
+      "writtenOn": "2025-06-18T03:54:36Z",
+      "side": 1,
+      "message": "Not common, but there might be `.capex` files. Please update this to cover .capex files.",
+      "range": {
+        "startLine": 419,
+        "startChar": 12,
+        "endLine": 419,
+        "endChar": 24
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "64a6318c_6a466cbd",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "private/file_contexts",
+              "range": {
+                "startLine": 419,
+                "startChar": 0,
+                "endLine": 420,
+                "endChar": 0
+              },
+              "replacement": "/system/apex(/.*(\\.apex|\\.capex))?          u:object_r:system_apex_file:s0\n"
+            },
+            {
+              "path": "private/file_contexts",
+              "range": {
+                "startLine": 560,
+                "startChar": 0,
+                "endLine": 561,
+                "endChar": 0
+              },
+              "replacement": "/(system_ext|system/system_ext)/apex(/.*(\\.apex|\\.capex))?    u:object_r:system_apex_file:s0\n"
+            }
+          ]
+        }
+      ],
+      "revId": "7754d64983206e3d0da96ccd1da32f4c264f5d78",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f6b7807e_29643565",
+        "filename": "private/file_contexts",
+        "patchSetId": 1
+      },
+      "lineNbr": 560,
+      "author": {
+        "id": 1415877
+      },
+      "writtenOn": "2025-06-18T03:54:36Z",
+      "side": 1,
+      "message": "nit: how about moving this to L535?",
+      "range": {
+        "startLine": 560,
+        "startChar": 0,
+        "endLine": 560,
+        "endChar": 82
+      },
+      "revId": "7754d64983206e3d0da96ccd1da32f4c264f5d78",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
