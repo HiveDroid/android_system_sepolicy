@@ -180,6 +180,10 @@ allow apexd postinstall_apex_mnt_dir:file { create_file_perms relabelfrom };
 allow apexd postinstall_apex_mnt_dir:lnk_file create;
 allow apexd proc_filesystems:file r_file_perms;
 
+# Allow for use in /system/apex and /system_ext/apex
+allow apexd system_apex_file:dir { open read search };
+allow apexd system_apex_file:file { open read getattr map };
+
 # Allow for use in Pre-reboot Dexopt.
 allow apexd dexopt_chroot_setup:fd use;
 
