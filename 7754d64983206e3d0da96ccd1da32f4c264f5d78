@@ -151,6 +151,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "22784df8_1b0ddeca",
+        "filename": "private/file_contexts",
+        "patchSetId": 1
+      },
+      "lineNbr": 419,
+      "author": {
+        "id": 1415877
+      },
+      "writtenOn": "2025-06-19T04:38:23Z",
+      "side": 1,
+      "message": "Yes, please. This is not only for file-backed mount but to cover all system-side APEX files under /system/apex or /system_ext/apex.\n\nAnd note that compressed apexes may have .apex extension as well.",
+      "parentUuid": "cd649128_9c8c5bea",
+      "range": {
+        "startLine": 419,
+        "startChar": 12,
+        "endLine": 419,
+        "endChar": 24
+      },
+      "revId": "7754d64983206e3d0da96ccd1da32f4c264f5d78",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "f6b7807e_29643565",
