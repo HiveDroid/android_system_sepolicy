@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2dd3a92d_e53709f9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1415877
+      },
+      "writtenOn": "2025-06-20T07:16:24Z",
+      "side": 1,
+      "message": "The change looks good to me. I\u0027ll cherry-pick this to the internal repo. Thanks Sheng Yong.",
+      "revId": "fe4aa17ffc8e1b9896be43db2bc4c3313b4fd78f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

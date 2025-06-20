@@ -76,6 +76,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8f262cbe_513848ce",
+        "filename": "private/apexd.te",
+        "patchSetId": 1
+      },
+      "lineNbr": 185,
+      "author": {
+        "id": 1415877
+      },
+      "writtenOn": "2025-06-20T07:16:24Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "c1e9e866_5e880540",
+      "range": {
+        "startLine": 184,
+        "startChar": 0,
+        "endLine": 185,
+        "endChar": 60
+      },
+      "revId": "7754d64983206e3d0da96ccd1da32f4c264f5d78",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f89fef87_edc9f5bb",
@@ -189,6 +213,30 @@
       "side": 1,
       "message": "OK. Patch version 2 is already committed, please review. Thanks :-)",
       "parentUuid": "22784df8_1b0ddeca",
+      "range": {
+        "startLine": 419,
+        "startChar": 12,
+        "endLine": 419,
+        "endChar": 24
+      },
+      "revId": "7754d64983206e3d0da96ccd1da32f4c264f5d78",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c42895bf_4cba6b6d",
+        "filename": "private/file_contexts",
+        "patchSetId": 1
+      },
+      "lineNbr": 419,
+      "author": {
+        "id": 1415877
+      },
+      "writtenOn": "2025-06-20T07:16:24Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "c1975d1f_4e820d62",
       "range": {
         "startLine": 419,
         "startChar": 12,
