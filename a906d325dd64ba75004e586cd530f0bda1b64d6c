@@ -16,6 +16,24 @@
       "message": "Please fix this WARNING reported by SELinuxLint: Prebuilt policies must not be changed outside the release cycle.\n\nAnalyzer Description: Linter for SELinux policies\nOwner: android-security-selinux@google.com\n\nPrebuilt policies must not be changed outside the release cycle.",
       "revId": "a906d325dd64ba75004e586cd530f0bda1b64d6c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5315c779_b4c77765",
+        "filename": "prebuilts/api/202504/private/property_contexts",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1061057
+      },
+      "writtenOn": "2025-06-25T06:17:12Z",
+      "side": 1,
+      "message": "Can we make an exception on this?\nThis change should be backward compatible.\nOr can this be added when the CL is cherry picked to Android 16 GSI branch (partner-android16-tests-dev)?",
+      "parentUuid": "3a832f67_6748533a",
+      "revId": "a906d325dd64ba75004e586cd530f0bda1b64d6c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
