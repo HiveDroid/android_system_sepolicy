@@ -124,6 +124,24 @@
       "parentUuid": "35c0c204_2a573054",
       "revId": "a906d325dd64ba75004e586cd530f0bda1b64d6c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d29280d6_b6650947",
+        "filename": "prebuilts/api/202504/private/property_contexts",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1291338
+      },
+      "writtenOn": "2025-06-25T06:55:33Z",
+      "side": 1,
+      "message": "yes, please land it on the internal main first, and then cherry-pick to partner-android16-tests-dev",
+      "parentUuid": "b9bfc27e_ac54427e",
+      "revId": "a906d325dd64ba75004e586cd530f0bda1b64d6c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
