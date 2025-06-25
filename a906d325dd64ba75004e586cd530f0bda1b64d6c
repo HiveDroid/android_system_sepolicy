@@ -88,6 +88,24 @@
       "parentUuid": "5d5916dd_7da48b0f",
       "revId": "a906d325dd64ba75004e586cd530f0bda1b64d6c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "35c0c204_2a573054",
+        "filename": "prebuilts/api/202504/private/property_contexts",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1061057
+      },
+      "writtenOn": "2025-06-25T06:38:36Z",
+      "side": 1,
+      "message": "Got it, thanks for clarification.",
+      "parentUuid": "63527c7d_438bf53d",
+      "revId": "a906d325dd64ba75004e586cd530f0bda1b64d6c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
