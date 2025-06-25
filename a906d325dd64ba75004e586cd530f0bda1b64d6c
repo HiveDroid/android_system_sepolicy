@@ -106,6 +106,24 @@
       "parentUuid": "63527c7d_438bf53d",
       "revId": "a906d325dd64ba75004e586cd530f0bda1b64d6c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b9bfc27e_ac54427e",
+        "filename": "prebuilts/api/202504/private/property_contexts",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1886738
+      },
+      "writtenOn": "2025-06-25T06:44:16Z",
+      "side": 1,
+      "message": "Should i need to merge this on the master first ?",
+      "parentUuid": "35c0c204_2a573054",
+      "revId": "a906d325dd64ba75004e586cd530f0bda1b64d6c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
