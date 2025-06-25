@@ -52,6 +52,24 @@
       "parentUuid": "5315c779_b4c77765",
       "revId": "a906d325dd64ba75004e586cd530f0bda1b64d6c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "454d4a1d_4fcf8e5a",
+        "filename": "prebuilts/api/202504/private/property_contexts",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1061057
+      },
+      "writtenOn": "2025-06-25T06:35:14Z",
+      "side": 1,
+      "message": "Would it work if partner\u0027s vendor is frozen at Android 16?",
+      "parentUuid": "5d5916dd_7da48b0f",
+      "revId": "a906d325dd64ba75004e586cd530f0bda1b64d6c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
