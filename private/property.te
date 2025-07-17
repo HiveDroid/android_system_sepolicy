@@ -129,6 +129,8 @@ typeattribute wifi_log_prop log_property_type;
 
 allow property_type tmpfs:filesystem associate;
 
+system_vendor_config_prop(arm64_memtag_bootctl_prop)
+
 # core_property_type should not be used for new properties or
 # device specific properties. Properties with this attribute
 # are readable to everyone, which is overly broad and should
