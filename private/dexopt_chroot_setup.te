@@ -78,6 +78,7 @@ allow dexopt_chroot_setup {
   tmpfs
   vendor_configs_file
   vendor_file
+  recovery_data_file
 }:dir mounton;
 
 allow dexopt_chroot_setup { tmpfs labeledfs }:filesystem mount;
@@ -135,6 +136,9 @@ set_prop(dexopt_chroot_setup, snapshotctl_prop)
 
 # Allow accessing /data/app/..., to bind-mount dirs for incremental apps.
 allow dexopt_chroot_setup apk_data_file:dir { getattr search };
+
+# Allow /data/misc/recovery
+r_dir_file(dexopt_chroot_setup, recovery_data_file)
 
 # Neverallow rules.
 
