@@ -45,6 +45,9 @@ recovery_only(`
 
   get_prop(recovery, recovery_config_prop)
 
+  # Allow recovery access cold_boot_done_prop for rescan input event
+  get_prop(recovery, cold_boot_done_prop)
+
   # Needed to read bootconfig parameters through libfs_mgr
   allow recovery proc_bootconfig:file r_file_perms;
 
