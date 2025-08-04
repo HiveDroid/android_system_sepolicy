@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "03f92907_9d20cee9",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1956494
+      },
+      "writtenOn": "2025-08-04T07:49:21Z",
+      "side": 1,
+      "message": "This bind-mounting is happened on only Realtek device.\nIf it so, we will consider to apply it to our own repository.\nThanks.",
+      "parentUuid": "1294645a_dfa72d4c",
+      "revId": "aa2d2f40c7065db0907a5c079c410ee426b27068",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f455128e_d863f989",
@@ -59,6 +77,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6abb451d_21c14671",
+        "filename": "private/dexopt_chroot_setup.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 140,
+      "author": {
+        "id": 1956494
+      },
+      "writtenOn": "2025-08-04T07:49:21Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f455128e_d863f989",
+      "range": {
+        "startLine": 140,
+        "startChar": 0,
+        "endLine": 140,
+        "endChar": 27
+      },
+      "revId": "aa2d2f40c7065db0907a5c079c410ee426b27068",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a3dc8ac1_ffbc86fd",
@@ -90,6 +132,24 @@
           ]
         }
       ],
+      "revId": "aa2d2f40c7065db0907a5c079c410ee426b27068",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6c1a237a_c14a3cda",
+        "filename": "private/dexopt_chroot_setup.te",
+        "patchSetId": 2
+      },
+      "lineNbr": 141,
+      "author": {
+        "id": 1956494
+      },
+      "writtenOn": "2025-08-04T07:49:21Z",
+      "side": 1,
+      "message": "It works well with your proposed permissions. It\u0027s been applied. Thanks",
+      "parentUuid": "a3dc8ac1_ffbc86fd",
       "revId": "aa2d2f40c7065db0907a5c079c410ee426b27068",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
