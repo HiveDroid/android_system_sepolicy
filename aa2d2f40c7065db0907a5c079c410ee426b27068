@@ -36,6 +36,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d171abca_1a482048",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1884045
+      },
+      "writtenOn": "2025-08-04T09:08:15Z",
+      "side": 1,
+      "message": "OK, in this case, we recommend keeping this SELinux policy change on your side.",
+      "parentUuid": "03f92907_9d20cee9",
+      "revId": "aa2d2f40c7065db0907a5c079c410ee426b27068",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f455128e_d863f989",
