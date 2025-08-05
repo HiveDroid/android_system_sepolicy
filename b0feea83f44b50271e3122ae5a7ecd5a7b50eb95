@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bfeb9db1_f80c6311",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2025-08-05T18:05:48Z",
+      "side": 1,
+      "message": "This should not be needed for a CTS failure, though maybe on CTS-on-GSI. Is this CL needed upstream? If we don\u0027t need the permission, we should avoid adding it here if possible.",
+      "revId": "b0feea83f44b50271e3122ae5a7ecd5a7b50eb95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
