@@ -16,6 +16,24 @@
       "message": "This should not be needed for a CTS failure, though maybe on CTS-on-GSI. Is this CL needed upstream? If we don\u0027t need the permission, we should avoid adding it here if possible.",
       "revId": "b0feea83f44b50271e3122ae5a7ecd5a7b50eb95",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6eb2648a_2690d9ff",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1956494
+      },
+      "writtenOn": "2025-08-06T07:02:13Z",
+      "side": 1,
+      "message": "This CL will move on to our repository.",
+      "parentUuid": "bfeb9db1_f80c6311",
+      "revId": "b0feea83f44b50271e3122ae5a7ecd5a7b50eb95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
