@@ -1841,3 +1841,6 @@ mmd. u:object_r:mmd_prop:s0
 mmd.zram.enabled u:object_r:mmd_shared_prop:s0 exact bool
 mmd.enabled_aconfig u:object_r:mmd_shared_status_prop:s0 exact bool
 mmd.status. u:object_r:mmd_status_prop:s0
+
+#used to enable adb over tcpip on port 5555 from Settings app
+persist.adb.tcp.enable     u:object_r:system_prop:s0
