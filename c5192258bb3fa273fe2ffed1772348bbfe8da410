@@ -16,6 +16,23 @@
       "message": "Yes, but I think `init` and `dumpstate` should be the *only* tasks that actually require this via `removeAllEmptyProcessGroups` and `dump_frozen_cgroupfs`.\n\nSo I think we can remove this line entirely.",
       "revId": "c5192258bb3fa273fe2ffed1772348bbfe8da410",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2551051e_810ab4c2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1930620
+      },
+      "writtenOn": "2025-08-29T15:24:59Z",
+      "side": 1,
+      "message": "This has been merged internally, with modifications under the same `Change-Id`. It will be released with 25Q4. Thank you for the patch!",
+      "revId": "c5192258bb3fa273fe2ffed1772348bbfe8da410",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
