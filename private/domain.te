@@ -1322,10 +1322,13 @@ neverallow {
 neverallow { domain userdebug_or_eng(`-dumpstate -shell -su -overlay_remounter') } su_exec:file no_x_file_perms;
 
 # Do not allow the introduction of new execmod rules. Text relocations
-# and modification of executable pages are unsafe.
-# The only exceptions are for NDK text relocations associated with
-# https://code.google.com/p/android/issues/detail?id=23203
-# which, long term, need to go away.
+# and modification of executable pages can be used as part of an attack
+# chain to perform code injection, and are generally considered unsafe.
+# For compatibility reasons, we exempt NDK text relocations associated with
+# https://code.google.com/p/android/issues/detail?id=23203 . We also exempt
+# vendor supplied in-place decryptable shared libraries used for intellectual
+# property protection, which by design perform in-place modification of
+# executable code.
 neverallow {
   domain
   userdebug_or_eng(`-overlay_remounter')
@@ -1334,6 +1337,7 @@ neverallow {
   -apk_data_file
   -app_data_file
   -asec_public_file
+  -vendor_encrypted_lib_file
 }:file execmod;
 
 # Do not allow making the stack or heap executable.
@@ -1342,13 +1346,19 @@ neverallow {
 neverallow * self:process { execstack execheap };
 
 # Do not allow the introduction of new execmod rules. Text relocations
-# and modification of executable pages are unsafe.
+# and modification of executable pages can be used as part of an attack
+# chain to perform code injection, and are generally considered unsafe.
+# For compatibility, applications targeting API version 27 or lower are
+# exempt from these checks. Additionally, we exempt vendor supplied
+# in-place decryptable shared libraries used for intellectual
+# property protection, which by design perform in-place modification
+# of executable code.
 neverallow {
   domain
   -untrusted_app_25
   -untrusted_app_27
   userdebug_or_eng(`-overlay_remounter')
-} file_type:file execmod;
+} { file_type -vendor_encrypted_lib_file }:file execmod;
 
 # Ensure that all types assigned to processes are included
 # in the domain attribute, so that all allow and neverallow rules

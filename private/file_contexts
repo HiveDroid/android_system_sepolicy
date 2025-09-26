@@ -433,6 +433,8 @@
 
 /(vendor|system/vendor)/lib(64)?/vndk-sp(/.*)? u:object_r:vndk_sp_file:s0
 
+/(vendor|system/vendor)/lib(64)?/encrypted(/.*)? u:object_r:vendor_encrypted_lib_file:s0
+
 /(vendor|system/vendor)/manifest\.xml           u:object_r:vendor_configs_file:s0
 /(vendor|system/vendor)/compatibility_matrix\.xml u:object_r:vendor_configs_file:s0
 /(vendor|system/vendor)/etc/vintf(/.*)?        u:object_r:vendor_configs_file:s0
