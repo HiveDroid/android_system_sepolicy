@@ -1033,6 +1033,7 @@ full_treble_only(`
     -data_between_core_and_vendor_violators
     -init
     -vold_prepare_subdirs
+    -vold
   } {
     data_file_type
     -core_data_file_type
@@ -1046,6 +1047,7 @@ full_treble_only(`
     -data_between_core_and_vendor_violators
     -init
     -vold_prepare_subdirs
+    -vold
     } {
       data_file_type
       -core_data_file_type
@@ -2029,6 +2031,7 @@ neverallow {
   -init
   -installd
   -zygote
+  -vold
 } mirror_data_file:dir *;
 
 # This property is being removed. Remove remaining access.
