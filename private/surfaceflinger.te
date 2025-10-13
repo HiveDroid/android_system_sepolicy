@@ -164,3 +164,7 @@ neverallow surfaceflinger { sdcard_type fuse }:file rw_file_perms;
 
 # b/68864350
 dontaudit surfaceflinger unlabeled:dir search;
+
+# Binder IPC to CarDisplayProxy, presently runs in automotive_display_service domain
+binder_call(surfaceflinger, automotive_display_service)
+r_dir_file(surfaceflinger, automotive_display_service)
