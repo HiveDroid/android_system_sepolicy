@@ -1087,6 +1087,7 @@ ro.build.display.id                       u:object_r:build_prop:s0 exact string
 ro.build.flavor                           u:object_r:build_prop:s0 exact string
 ro.build.host                             u:object_r:build_prop:s0 exact string
 ro.build.id                               u:object_r:build_prop:s0 exact string
+ro.build.is_emulator                      u:object_r:build_prop:s0 exact bool
 ro.build.product                          u:object_r:build_prop:s0 exact string
 ro.build.system_root_image                u:object_r:build_prop:s0 exact bool
 ro.build.tags                             u:object_r:build_prop:s0 exact string
