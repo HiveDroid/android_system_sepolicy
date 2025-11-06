@@ -38,6 +38,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "3ecca625_373519f9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1344949
+      },
+      "writtenOn": "2025-11-06T18:17:48Z",
+      "side": 1,
+      "message": "We wanted to include this patch in AOSP, so that a vendor.img using hugetlbfs will function correctly with GSI images.\n\nIf the simpler patch with fs_use would work in vendor sepolicy, we can keep it out of AOSP. However, keeping it in AOSP might be a reasonable thing to enforce, to prevent vendors from bypassing any restrictions that AOSP imposes on tmpfs use.",
+      "parentUuid": "d77dbf02_56d99bb7",
+      "revId": "4bec5638ddfd8ef304c195b9c9aa95b1826b2bf1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "d605e734_ef1b1dd4",
         "filename": "private/fs_use",
         "patchSetId": 1
@@ -67,6 +85,24 @@
       "side": 1,
       "message": "+1",
       "parentUuid": "d605e734_ef1b1dd4",
+      "revId": "4bec5638ddfd8ef304c195b9c9aa95b1826b2bf1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2b1e146b_1b31807b",
+        "filename": "private/fs_use",
+        "patchSetId": 1
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1344949
+      },
+      "writtenOn": "2025-11-06T18:17:48Z",
+      "side": 1,
+      "message": "I apologize for the delay. Yes, I agree, this would be simpler solution. I\u0027ll update the patch.",
+      "parentUuid": "af689f56_34d83cce",
       "revId": "4bec5638ddfd8ef304c195b9c9aa95b1826b2bf1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
