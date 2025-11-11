@@ -37,3 +37,6 @@ userdebug_or_eng(`
   auditallow untrusted_app_32 apk_data_file:dir { watch watch_reads };
   auditallow untrusted_app_32 apk_data_file:file { watch watch_reads };
 ')
+
+# For ATS test
+allow untrusted_app_32 statsmanager_service:service_manager find;
