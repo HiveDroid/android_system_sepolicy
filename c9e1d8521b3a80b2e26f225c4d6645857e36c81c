@@ -16,6 +16,24 @@
       "message": "I can\u0027t +2 here, but this change makes sense. The code that uses this system property is in the common part (system/core), therefore the sepolicy for that access should be in the common part here. \n\nIn our internal repository, the sepolicy rule was added under /device/google/*, which is wrong.",
       "revId": "c9e1d8521b3a80b2e26f225c4d6645857e36c81c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "71b9b722_c2fb9abb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1054468
+      },
+      "writtenOn": "2025-11-18T09:27:11Z",
+      "side": 1,
+      "message": "Thanks for the fix Ryan! I\u0027ve file b/461695804 for the responsible team to pick this up.",
+      "parentUuid": "f77d8d27_8ad3b8b2",
+      "revId": "c9e1d8521b3a80b2e26f225c4d6645857e36c81c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
