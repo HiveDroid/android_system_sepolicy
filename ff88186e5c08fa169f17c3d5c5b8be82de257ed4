@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cceb3be8_15717750",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1561651
+      },
+      "writtenOn": "2025-12-01T16:20:12Z",
+      "side": 1,
+      "message": "No objection from the policy point of view. @hychao could you confirm if this property is required at the platform level? If so, could you cherry-pick internally? Thanks",
+      "revId": "ff88186e5c08fa169f17c3d5c5b8be82de257ed4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
