@@ -26,6 +26,30 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "b1d7e26f_58256708",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 3820435
+      },
+      "writtenOn": "2025-12-03T08:34:23Z",
+      "side": 1,
+      "message": "QSSI Code changes related to SEPolicy change: https://android-review.googlesource.com/c/platform/packages/modules/Bluetooth/+/3862389\n\nBuginizer: https://partnerissuetracker.corp.google.com/issues/462629040",
+      "parentUuid": "d6c890c6_1440e82c",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 51
+      },
+      "revId": "ff88186e5c08fa169f17c3d5c5b8be82de257ed4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "cceb3be8_15717750",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 3
@@ -55,6 +79,24 @@
       "side": 1,
       "message": "sorry I have no idea what\u0027s the purpose of this property is by reading its name. Would be great to have know the actual code using it.",
       "parentUuid": "cceb3be8_15717750",
+      "revId": "ff88186e5c08fa169f17c3d5c5b8be82de257ed4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0d8ef19e_bb3320dd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3820435
+      },
+      "writtenOn": "2025-12-03T08:34:23Z",
+      "side": 1,
+      "message": "QSSI Code changes related to SEPolicy change: https://android-review.googlesource.com/c/platform/packages/modules/Bluetooth/+/3862389\n\nBuginizer: https://partnerissuetracker.corp.google.com/issues/462629040",
+      "parentUuid": "20245773_ec51fc1c",
       "revId": "ff88186e5c08fa169f17c3d5c5b8be82de257ed4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
