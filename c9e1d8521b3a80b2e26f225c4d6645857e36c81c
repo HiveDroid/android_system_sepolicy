@@ -52,6 +52,24 @@
       "parentUuid": "71b9b722_c2fb9abb",
       "revId": "c9e1d8521b3a80b2e26f225c4d6645857e36c81c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "81078027_1f309771",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4460286
+      },
+      "writtenOn": "2025-12-13T00:04:09Z",
+      "side": 1,
+      "message": "May I know the next step of this diff?",
+      "parentUuid": "26d051f3_da1fd7c5",
+      "revId": "c9e1d8521b3a80b2e26f225c4d6645857e36c81c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
