@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a6b06d75_d5c8cde5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 19
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4606816
+      },
+      "writtenOn": "2026-01-28T08:19:43Z",
+      "side": 1,
+      "message": "1123492: Moving recovery resources from /system to /vendor | https://android-review.googlesource.com/c/platform/system/sepolicy/+/1123492",
+      "revId": "d0dc1a057d57324bf09fa788c88727a4cee0b1f0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
