@@ -230,3 +230,6 @@ neverallow {
 
   is_flag_enabled(RELEASE_AVF_ENABLE_EARLY_VM, `-early_virtmgr')
 } crosvm_exec:file no_x_file_perms;
+
+allow crosvm vendor_vm_data_file:file { create open };
+allow crosvm vendor_vm_data_file:dir { add_name create search write };
